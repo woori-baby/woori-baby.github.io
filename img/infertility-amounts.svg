@@ -51,12 +51,12 @@
     <text class="t amt2" x="980" y="372" text-anchor="middle">회당 최대 (본인부담의 90%)</text>
   </g>
 
-  <rect x="40" y="452" width="1120" height="152" rx="22" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
-  <text class="t band-t" x="76" y="494">상한과 별도로 함께 지원되는 것</text>
-  <text class="t item" x="76" y="534">· 배아동결비 — 시술당 최대 30만 원 (동결과 최대 1년 보관 포함)</text>
-  <text class="t item" x="616" y="534">· 유산방지제·착상보조제 — 각 최대 20만 원</text>
-  <text class="t item" x="76" y="570">· 냉동난자 해동비 — 시술당 최대 30만 원 (2026년 1월부터 이 사업에서 지원)</text>
-  <text class="t item" x="616" y="570">· 원외처방 약제비 — 회차별 잔액이 남을 때 한도 안에서</text>
+  <rect x="40" y="446" width="1120" height="176" rx="22" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+  <text class="t band-t" x="76" y="486">상한과 별도로 함께 지원되는 것</text>
+  <text class="t item" x="76" y="520">· 배아동결비 — 시술당 최대 30만 원 (동결과 최대 1년 보관 포함)</text>
+  <text class="t item" x="76" y="548">· 유산방지제·착상보조제 — 각 최대 20만 원</text>
+  <text class="t item" x="76" y="576">· 냉동난자 해동비 — 시술당 최대 30만 원 (2026년 1월부터 이 사업에서 지원)</text>
+  <text class="t item" x="76" y="604">· 원외처방 약제비 — 회차별 잔액이 남을 때 한도 안에서</text>
 
   <text class="t note" x="600" y="640" text-anchor="middle">유전자검사·면역력검사·선택유산 시술비는 지원되지 않습니다. 2026년 모자보건사업 안내 기준.</text>
 </svg>
