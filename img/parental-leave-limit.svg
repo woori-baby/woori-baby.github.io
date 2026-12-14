@@ -10,10 +10,10 @@
   <text x="60" y="102" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="21" fill="#7E6E66">단위: 만 원. 통상임금이 상한보다 많을 때 실제로 받는 금액입니다.</text>
 
   <g font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="19" fill="#5A4A44">
-    <rect x="640" y="80" width="20" height="20" rx="5" fill="#7BB6DA"/>
-    <text x="670" y="97">일반 육아휴직</text>
-    <rect x="830" y="80" width="20" height="20" rx="5" fill="#EF8C74"/>
-    <text x="860" y="97">6+6 부모육아휴직제(부모 각각)</text>
+    <rect x="640" y="118" width="20" height="20" rx="5" fill="#7BB6DA"/>
+    <text x="670" y="135">일반 육아휴직</text>
+    <rect x="830" y="118" width="20" height="20" rx="5" fill="#EF8C74"/>
+    <text x="860" y="135">6+6 부모육아휴직제(부모 각각)</text>
   </g>
 
   <!-- 눈금선 -->
