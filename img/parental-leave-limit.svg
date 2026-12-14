@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="plT plD">
+  <title id="plT">육아휴직 급여 월별 상한 — 일반과 6+6 부모육아휴직제</title>
+  <desc id="plD">2026년 기준 육아휴직 급여의 월 상한을 막대로 비교한 도표. 일반 육아휴직은 1~3개월 250만 원, 4~6개월 200만 원, 7~12개월 160만 원입니다. 6+6 부모육아휴직제를 적용하면 부모 각각 첫 6개월 상한이 250만, 250만, 300만, 350만, 400만, 450만 원으로 올라갑니다.</desc>
+
+  <rect width="1200" height="675" fill="#FFFDF9"/>
+  <circle cx="1120" cy="70" r="130" fill="#EAF7F4"/>
+  <circle cx="80" cy="620" r="120" fill="#FFF1EC"/>
+
+  <text x="60" y="64" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="34" font-weight="700" fill="#3A2E2A">육아휴직 급여 월 상한 — 2026년</text>
+  <text x="60" y="102" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="21" fill="#7E6E66">단위: 만 원. 통상임금이 상한보다 많을 때 실제로 받는 금액입니다.</text>
+
+  <g font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="19" fill="#5A4A44">
+    <rect x="640" y="80" width="20" height="20" rx="5" fill="#7BB6DA"/>
+    <text x="670" y="97">일반 육아휴직</text>
+    <rect x="830" y="80" width="20" height="20" rx="5" fill="#EF8C74"/>
+    <text x="860" y="97">6+6 부모육아휴직제(부모 각각)</text>
+  </g>
+
+  <!-- 눈금선 -->
+  <g stroke="#EFE3DA" stroke-width="2">
+    <line x1="92" y1="540" x2="1150" y2="540"/>
+    <line x1="92" y1="458" x2="1150" y2="458"/>
+    <line x1="92" y1="376" x2="1150" y2="376"/>
+    <line x1="92" y1="294" x2="1150" y2="294"/>
+    <line x1="92" y1="212" x2="1150" y2="212"/>
+  </g>
+  <g font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#7E6E66" text-anchor="end">
+    <text x="80" y="546">0</text>
+    <text x="80" y="464">100</text>
+    <text x="80" y="382">200</text>
+    <text x="80" y="300">300</text>
+    <text x="80" y="218">400</text>
+  </g>
+
+  <!-- 1개월: 일반 250 / 6+6 250 -->
+  <g>
+    <rect x="112" y="334" width="30" height="206" rx="6" fill="#7BB6DA"/>
+    <text x="127" y="324" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">250</text>
+    <rect x="146" y="334" width="30" height="206" rx="6" fill="#EF8C74"/>
+    <text x="161" y="324" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#A8482F">250</text>
+    <text x="144" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">1개월</text>
+  </g>
+
+  <!-- 2개월: 250 / 250 -->
+  <g>
+    <rect x="199" y="334" width="30" height="206" rx="6" fill="#7BB6DA"/>
+    <text x="214" y="324" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">250</text>
+    <rect x="233" y="334" width="30" height="206" rx="6" fill="#EF8C74"/>
+    <text x="248" y="324" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#A8482F">250</text>
+    <text x="231" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">2개월</text>
+  </g>
+
+  <!-- 3개월: 250 / 300 -->
+  <g>
+    <rect x="287" y="334" width="30" height="206" rx="6" fill="#7BB6DA"/>
+    <text x="302" y="324" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">250</text>
+    <rect x="321" y="293" width="30" height="247" rx="6" fill="#EF8C74"/>
+    <text x="336" y="283" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#A8482F">300</text>
+    <text x="319" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">3개월</text>
+  </g>
+
+  <!-- 4개월: 200 / 350 -->
+  <g>
+    <rect x="374" y="376" width="30" height="164" rx="6" fill="#7BB6DA"/>
+    <text x="389" y="366" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">200</text>
+    <rect x="408" y="252" width="30" height="288" rx="6" fill="#EF8C74"/>
+    <text x="423" y="242" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#A8482F">350</text>
+    <text x="406" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">4개월</text>
+  </g>
+
+  <!-- 5개월: 200 / 400 -->
+  <g>
+    <rect x="462" y="376" width="30" height="164" rx="6" fill="#7BB6DA"/>
+    <text x="477" y="366" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">200</text>
+    <rect x="496" y="211" width="30" height="329" rx="6" fill="#EF8C74"/>
+    <text x="511" y="201" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#A8482F">400</text>
+    <text x="494" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">5개월</text>
+  </g>
+
+  <!-- 6개월: 200 / 450 -->
+  <g>
+    <rect x="550" y="376" width="30" height="164" rx="6" fill="#7BB6DA"/>
+    <text x="565" y="366" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">200</text>
+    <rect x="584" y="170" width="30" height="370" rx="6" fill="#EF8C74"/>
+    <text x="599" y="160" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" font-weight="700" fill="#A8482F">450</text>
+    <text x="582" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">6개월</text>
+  </g>
+
+  <!-- 7~12개월: 160 -->
+  <g>
+    <rect x="640" y="408" width="58" height="132" rx="6" fill="#7BB6DA"/>
+    <text x="669" y="398" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">160</text>
+    <text x="669" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">7개월</text>
+  </g>
+  <g>
+    <rect x="727" y="408" width="58" height="132" rx="6" fill="#7BB6DA"/>
+    <text x="756" y="398" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">160</text>
+    <text x="756" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">8개월</text>
+  </g>
+  <g>
+    <rect x="815" y="408" width="58" height="132" rx="6" fill="#7BB6DA"/>
+    <text x="844" y="398" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">160</text>
+    <text x="844" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">9개월</text>
+  </g>
+  <g>
+    <rect x="902" y="408" width="58" height="132" rx="6" fill="#7BB6DA"/>
+    <text x="931" y="398" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">160</text>
+    <text x="931" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">10개월</text>
+  </g>
+  <g>
+    <rect x="990" y="408" width="58" height="132" rx="6" fill="#7BB6DA"/>
+    <text x="1019" y="398" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">160</text>
+    <text x="1019" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">11개월</text>
+  </g>
+  <g>
+    <rect x="1077" y="408" width="58" height="132" rx="6" fill="#7BB6DA"/>
+    <text x="1106" y="398" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#2C648F">160</text>
+    <text x="1106" y="566" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#5A4A44">12개월</text>
+  </g>
+
+  <text x="60" y="622" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="20" fill="#5A4A44">7개월부터는 통상임금의 80%·월 160만 원 상한이고, 6+6은 부모가 공통으로 쓴 기간까지만 오릅니다.</text>
+  <text x="60" y="652" font-family="-apple-system, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="18" fill="#7E6E66">모든 구간에 월 70만 원 하한이 있습니다 · 고용보험법 시행령 제95조·제95조의3 (2026년 9월 18일 시행본)</text>
+</svg>
