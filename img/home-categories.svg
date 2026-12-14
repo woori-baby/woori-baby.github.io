@@ -20,7 +20,7 @@
 
   <path d="M200 240h800" stroke="#E2B7C6" stroke-opacity=".45" stroke-width="5" stroke-dasharray="12 16" stroke-linecap="round"/>
   <path d="M200 520h800" stroke="#BFD8C9" stroke-opacity=".5" stroke-width="5" stroke-dasharray="12 16" stroke-linecap="round"/>
-  <path d="M1000 308c0 62 0 106 0 144" stroke="#D9C7E6" stroke-opacity=".55" stroke-width="5" stroke-dasharray="12 16" stroke-linecap="round" fill="none"/>
+  <path d="M1000 308c0 40 0 70 0 100" stroke="#D9C7E6" stroke-opacity=".55" stroke-width="5" stroke-dasharray="12 16" stroke-linecap="round" fill="none"/>
 
   <g transform="translate(200,240)">
     <circle r="68" fill="#FFE4EF" opacity=".85"/>
