@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://woori-baby.github.io/sitemap.xml
+
+#DaumWebMasterTool:d6b95d13ade6c03898219c37ed9de43761f1b4294a682db1f61cdd9623693623:1A5u7eMXIdHic+ydal5Maw==
