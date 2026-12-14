@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="cp1 cp2">
+  <title id="cp1">임신 사전건강관리 지원 — 신청부터 검사비 지급까지 다섯 단계</title>
+  <desc id="cp2">여성은 난소기능검사와 부인과 초음파로 최대 13만 원, 남성은 정액검사로 최대 5만 원을 지원받습니다. e보건소나 보건소에서 신청해 의뢰서를 받고, 3개월 안에 참여 의료기관에서 검사한 뒤, 검사일로부터 1개월 안에 청구하면 3개월 안에 지급됩니다.</desc>
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF4F8"/><stop offset=".55" stop-color="#FFFDF9"/><stop offset="1" stop-color="#F6F1FF"/></linearGradient>
+    <radialGradient id="cglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD3E4"/><stop offset="1" stop-color="#FFD3E4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cglow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#DCEBFB"/><stop offset="1" stop-color="#DCEBFB" stop-opacity="0"/></radialGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif; }
+      .h { font-size: 40px; font-weight: 700; fill: #3A2E2A; }
+      .sub { font-size: 22px; fill: #7E6E66; }
+      .amt { font-size: 34px; font-weight: 700; fill: #A63C68; }
+      .amt-b { font-size: 34px; font-weight: 700; fill: #2F6E9E; }
+      .who { font-size: 23px; font-weight: 700; fill: #5A4A44; }
+      .tiny { font-size: 19px; fill: #7E6E66; }
+      .step { font-size: 26px; font-weight: 700; fill: #3A2E2A; }
+      .num { font-size: 22px; font-weight: 700; }
+      .when { font-size: 19px; fill: #A63C68; font-weight: 700; }
+      .note { font-size: 21px; fill: #8A4A32; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#cbg)"/>
+  <circle cx="1080" cy="90" r="200" fill="url(#cglow)"/>
+  <circle cx="120" cy="600" r="200" fill="url(#cglow2)"/>
+
+  <text class="t h" x="600" y="66" text-anchor="middle">임신 사전건강관리 — 신청부터 지급까지</text>
+  <text class="t sub" x="600" y="108" text-anchor="middle">모든 20~49세 남녀 · 결혼·자녀 여부 무관 · 주기별 1회, 생애 최대 3회</text>
+
+  <rect x="170" y="132" width="400" height="120" rx="20" fill="#FFFFFF" stroke="#FBD3E3" stroke-width="3"/>
+  <rect x="630" y="132" width="400" height="120" rx="20" fill="#FFFFFF" stroke="#CBE4F8" stroke-width="3"/>
+  <text class="t who" x="198" y="168">여성</text>
+  <text class="t amt" x="198" y="204">최대 13만 원</text>
+  <text class="t tiny" x="198" y="234">난소기능검사(AMH) + 부인과 초음파</text>
+  <text class="t who" x="658" y="168">남성</text>
+  <text class="t amt-b" x="658" y="204">최대 5만 원</text>
+  <text class="t tiny" x="658" y="234">정액검사(정자정밀형태검사)</text>
+
+  <g class="t">
+    <g transform="translate(160,0)">
+      <circle cx="0" cy="288" r="25" fill="#FFFFFF" stroke="#D96C93" stroke-width="3"/>
+      <text class="num" x="0" y="297" text-anchor="middle" fill="#A63C68">1</text>
+      <rect x="-95" y="322" width="190" height="152" rx="18" fill="#FFFFFF" stroke="#FBD3E3" stroke-width="2.5"/>
+      <text class="step" x="0" y="360" text-anchor="middle">신청</text>
+      <text class="tiny" x="0" y="394" text-anchor="middle">e보건소 온라인 또는</text>
+      <text class="tiny" x="0" y="420" text-anchor="middle">주소지 보건소 방문</text>
+      <text class="when" x="0" y="456" text-anchor="middle">본인이 직접</text>
+    </g>
+    <path d="M272 398l10 10-10 10" fill="none" stroke="#E9A8C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(380,0)">
+      <circle cx="0" cy="288" r="25" fill="#FFFFFF" stroke="#D96C93" stroke-width="3"/>
+      <text class="num" x="0" y="297" text-anchor="middle" fill="#A63C68">2</text>
+      <rect x="-95" y="322" width="190" height="152" rx="18" fill="#FFFFFF" stroke="#FBD3E3" stroke-width="2.5"/>
+      <text class="step" x="0" y="360" text-anchor="middle">의뢰서 발급</text>
+      <text class="tiny" x="0" y="394" text-anchor="middle">보건소가 대상 확인 후</text>
+      <text class="tiny" x="0" y="420" text-anchor="middle">검사의뢰서 발급</text>
+      <text class="when" x="0" y="456" text-anchor="middle">신청 후 5일 이내</text>
+    </g>
+    <path d="M492 398l10 10-10 10" fill="none" stroke="#E9A8C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(600,0)">
+      <circle cx="0" cy="288" r="25" fill="#FFFFFF" stroke="#D96C93" stroke-width="3"/>
+      <text class="num" x="0" y="297" text-anchor="middle" fill="#A63C68">3</text>
+      <rect x="-95" y="322" width="190" height="152" rx="18" fill="#FFFFFF" stroke="#FBD3E3" stroke-width="2.5"/>
+      <text class="step" x="0" y="360" text-anchor="middle">검사</text>
+      <text class="tiny" x="0" y="394" text-anchor="middle">참여 의료기관에서</text>
+      <text class="tiny" x="0" y="420" text-anchor="middle">의뢰서 제시 후 검사</text>
+      <text class="when" x="0" y="456" text-anchor="middle">3개월 이내</text>
+    </g>
+    <path d="M712 398l10 10-10 10" fill="none" stroke="#E9A8C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(820,0)">
+      <circle cx="0" cy="288" r="25" fill="#FFFFFF" stroke="#D96C93" stroke-width="3"/>
+      <text class="num" x="0" y="297" text-anchor="middle" fill="#A63C68">4</text>
+      <rect x="-95" y="322" width="190" height="152" rx="18" fill="#FFFFFF" stroke="#FBD3E3" stroke-width="2.5"/>
+      <text class="step" x="0" y="360" text-anchor="middle">검사비 청구</text>
+      <text class="tiny" x="0" y="394" text-anchor="middle">영수증·세부내역서·</text>
+      <text class="tiny" x="0" y="420" text-anchor="middle">통장사본 제출</text>
+      <text class="when" x="0" y="456" text-anchor="middle">검사일부터 1개월</text>
+    </g>
+    <path d="M932 398l10 10-10 10" fill="none" stroke="#E9A8C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(1040,0)">
+      <circle cx="0" cy="288" r="25" fill="#FFFFFF" stroke="#D96C93" stroke-width="3"/>
+      <text class="num" x="0" y="297" text-anchor="middle" fill="#A63C68">5</text>
+      <rect x="-95" y="322" width="190" height="152" rx="18" fill="#FFFFFF" stroke="#FBD3E3" stroke-width="2.5"/>
+      <text class="step" x="0" y="360" text-anchor="middle">검사비 지급</text>
+      <text class="tiny" x="0" y="394" text-anchor="middle">서류 확인 뒤</text>
+      <text class="tiny" x="0" y="420" text-anchor="middle">본인 통장으로 입금</text>
+      <text class="when" x="0" y="456" text-anchor="middle">청구일부터 3개월</text>
+    </g>
+  </g>
+
+  <rect x="150" y="516" width="900" height="104" rx="18" fill="#FFF7F0" stroke="#FFD9BF" stroke-width="2.5"/>
+  <text class="t note" x="600" y="556" text-anchor="middle">검사보다 신청이 먼저입니다. 의뢰서 없이 검사하면 소급 지원이 안 됩니다.</text>
+  <text class="t note" x="600" y="592" text-anchor="middle">사업에 참여하지 않은 병원에서 검사해도 지원되지 않고, 청구 기한(1개월)을 넘겨도 지급되지 않습니다.</text>
+
+  <text class="t tiny" x="600" y="652" text-anchor="middle">2026년 12월 14일 확인 · 보건복지부 「임신·출산 지원」, e보건소 「임신 사전건강관리 지원사업」 기준</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="bp1 bp2">
+  <title id="bp1">임신 전 준비</title>
+  <desc id="bp2">분홍 빛 바탕에 새싹과 꽃, 점선으로 이어진 길, 오른쪽에 둥근 원 안의 새싹 그림을 그린 임신 전 카테고리 배너.</desc>
+  <defs>
+    <linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF2F7"/><stop offset="1" stop-color="#FFFDF9"/></linearGradient>
+    <radialGradient id="glowp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD3E4"/><stop offset="1" stop-color="#FFD3E4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bgp)"/>
+  <circle cx="1010" cy="88" r="230" fill="url(#glowp)"/>
+  <circle cx="140" cy="256" r="180" fill="url(#glowp)"/>
+  <path d="M0 240c120 0 120-28 240-28s120 28 240 28 120-28 240-28 120 28 240 28 120-28 240-28v68H0Z" fill="#FFFFFF" opacity=".45"/>
+  <path d="M228 140h700" stroke="#D96C93" stroke-opacity=".35" stroke-width="5" stroke-dasharray="12 16" stroke-linecap="round"/>
+  <circle cx="150" cy="140" r="58" fill="#FFFFFF" opacity=".95"/>
+  <circle cx="150" cy="140" r="58" fill="none" stroke="#D96C93" stroke-width="3" stroke-opacity=".45"/>
+  <g transform="translate(103,96) scale(1.94)" stroke="#D96C93" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 42V22" stroke="#E1A0B8"/>
+    <path d="M24 32c-6.4 0-10.5-3.4-11.4-9.5 6.2-.9 10.5 2.4 11.4 9.5Z" fill="#FFD9E6"/>
+    <path d="M24 26c6.4 0 10.5-3.4 11.4-9.5C29.2 16.2 24.9 19.5 24 26Z" fill="#FFE7EF"/>
+    <path d="M24 24c0-5.2 2.6-8.8 7.6-10.4.9 5.6-1.9 9.2-7.6 10.4Z" fill="#FFC9DD"/>
+    <circle cx="24" cy="11" r="3.4" fill="#FFB8D2"/>
+    <path d="M14 40h20" stroke="#F0B9CD"/>
+  </g>
+  <circle cx="990" cy="140" r="88" fill="#FFFFFF" opacity=".95"/>
+  <circle cx="990" cy="140" r="88" fill="none" stroke="#D96C93" stroke-width="3" stroke-opacity=".5"/>
+  <g transform="translate(934,84) scale(2.34)" stroke="#D96C93" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 42V22" stroke="#E1A0B8"/>
+    <path d="M24 32c-6.4 0-10.5-3.4-11.4-9.5 6.2-.9 10.5 2.4 11.4 9.5Z" fill="#FFD9E6"/>
+    <path d="M24 26c6.4 0 10.5-3.4 11.4-9.5C29.2 16.2 24.9 19.5 24 26Z" fill="#FFE7EF"/>
+    <path d="M24 24c0-5.2 2.6-8.8 7.6-10.4.9 5.6-1.9 9.2-7.6 10.4Z" fill="#FFC9DD"/>
+    <circle cx="24" cy="11" r="3.4" fill="#FFB8D2"/>
+    <path d="M14 40h20" stroke="#F0B9CD"/>
+  </g>
+  <g fill="#FFC9DD" opacity=".95">
+    <circle cx="330" cy="140" r="7"/><circle cx="470" cy="140" r="5"/><circle cx="610" cy="140" r="6"/><circle cx="760" cy="140" r="5"/>
+    <circle cx="1090" cy="60" r="7"/><circle cx="1120" cy="200" r="6"/><circle cx="60" cy="80" r="6"/><circle cx="300" cy="220" r="5"/>
+  </g>
+  <g fill="none" stroke="#E9A8C2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M430 214c-3.2-3-3.2-8 0-11 3.2 3 3.2 8 0 11Z" fill="#FFF0F6"/>
+    <path d="M690 200l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6Z" fill="#FFF6FA"/>
+  </g>
+</svg>

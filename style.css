@@ -1682,3 +1682,36 @@ body.page-calc h2::before      { background-image: url("img/icons/icon-calc.svg"
   .page-banner { margin-bottom: 18px; }
   .page-banner img { border-width: 4px; border-radius: 18px; }
 }
+
+/* ==========================================================================
+   2026-12-14 '임신 전' 카테고리 — 로즈·블라썸 핑크
+   - 기존 tone-* / page-* 와 같은 방식으로 색만 덧입힙니다.
+   - 상단 메뉴가 6개에서 7개로 늘어, 좁은 화면에서는 3열 격자 대신
+     줄바꿈(flex-wrap)으로 흘려 가로 스크롤이 생기지 않게 합니다.
+   ========================================================================== */
+.tone-pre {
+  --t-bg: #FFF1F6;
+  --t-line: #FBD3E3;
+  --t-ink: #A63C68;
+  --t-icon: url("img/icons/icon-pre-pregnancy.svg");
+}
+body.page-pre {
+  --accent: #E07FA8;
+  --accent-dark: #A63C68;
+  --accent-soft: #FFF1F6;
+  --accent-line: #FBD3E3;
+}
+body.page-pre h2::before { background-image: url("img/icons/icon-pre-pregnancy.svg"); }
+body.page-pre h2::after { background: linear-gradient(90deg, #E07FA8, #FFF1F6); }
+
+/* 메뉴가 7개가 되어도 375px 에서 넘치지 않게 줄바꿈으로 처리합니다 */
+@media (max-width: 520px) {
+  .site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: none;
+    gap: 6px 10px;
+    align-items: center;
+  }
+  .site-nav a { white-space: nowrap; }
+}
