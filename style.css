@@ -1753,7 +1753,7 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
 .form-embed iframe {
   display: block;
   width: 100%;
-  height: 1200px;
+  height: 1300px;
   border: 0;
   border-radius: var(--radius-sm);
   background: #fff;
@@ -1767,7 +1767,7 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
 }
 .form-fallback p { margin: 0; }
 .form-fallback .actions { margin-top: 14px; }
-.form-fallback .small { margin-top: 10px; word-break: break-all; }
+.form-fallback .small { margin-top: 10px; }
 
 @media (max-width: 520px) {
   .form-embed { padding: 4px; border-radius: 16px; }
