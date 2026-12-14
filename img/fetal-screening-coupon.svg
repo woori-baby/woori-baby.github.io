@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t1 d1">
+  <title id="t1">태아기형아검사 쿠폰 신청 순서</title>
+  <desc id="d1">임신 9주 이후 보건소 임산부 등록, 11~13주 1차 검사 쿠폰 최대 5만 원, 16~18주 2차 검사 쿠폰 최대 3만 원 순서를 그린 도표. 검사를 먼저 하고 쿠폰을 나중에 받으면 소급 지원이 되지 않는다는 주의를 함께 적었다.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="78" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">검사 전에 쿠폰, 검사 후에는 소급 없음</text>
+  <text x="70" y="118" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">보건소 임산부 등록 → 검진의뢰서(쿠폰) 발급 → 지정 검진기관에서 검사</text>
+
+  <!-- 1단계 -->
+  <rect x="70" y="150" width="320" height="240" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="112" cy="198" r="26" fill="#E8F6F4"/>
+  <text x="112" y="208" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">1</text>
+  <text x="152" y="208" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">9주 이후</text>
+  <text x="96" y="262" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">보건소 등록</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="96" y="302">신분증·산모수첩</text>
+    <text x="96" y="330">건강보험료 서류</text>
+  </g>
+  <text x="96" y="368" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">검진의뢰서 발급</text>
+
+  <!-- 2단계 -->
+  <rect x="440" y="150" width="320" height="240" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="482" cy="198" r="26" fill="#E8F6F4"/>
+  <text x="482" y="208" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">2</text>
+  <text x="522" y="208" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">11~13주</text>
+  <text x="466" y="262" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">1차 검사 쿠폰</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="466" y="302">태반호르몬검사</text>
+    <text x="466" y="330">정밀초음파</text>
+  </g>
+  <text x="466" y="368" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">본인부담 최대 5만 원</text>
+
+  <!-- 3단계 -->
+  <rect x="810" y="150" width="320" height="240" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="852" cy="198" r="26" fill="#E8F6F4"/>
+  <text x="852" y="208" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">3</text>
+  <text x="892" y="208" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">16~18주</text>
+  <text x="836" y="262" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">2차 검사 쿠폰</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="836" y="302">쿼드검사 4종</text>
+    <text x="836" y="330">(정밀)초음파</text>
+  </g>
+  <text x="836" y="368" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">본인부담 최대 3만 원</text>
+
+  <!-- 화살표 -->
+  <g stroke="#B7D9D0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M396 268 h26"/>
+    <path d="M418 260 l8 8 -8 8"/>
+    <path d="M766 268 h26"/>
+    <path d="M788 260 l8 8 -8 8"/>
+  </g>
+
+  <!-- 주의 -->
+  <rect x="70" y="414" width="1060" height="150" rx="22" fill="#fdf1ef" stroke="#f0cfc9" stroke-width="3"/>
+  <text x="100" y="456" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#A8482F">검사를 먼저 하고 쿠폰을 나중에 받으면 소급 지원이 안 됩니다</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="100" y="494">쿠폰은 검사 전에 보건소에서 받아, 검사 당일 검진기관에 내야 합니다.</text>
+    <text x="100" y="526">대상은 기준중위소득 150% 이하. 소득은 건강보험료로 판정하고, 기준은 지자체마다 다릅니다.</text>
+  </g>
+
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#7E6E66">
+    <text x="70" y="606">2026년 12월 14일 확인 · 지자체 보건소 안내와 2026년 건강보험 수가 기준</text>
+    <text x="70" y="638">1차와 2차를 모두 받으면 최대 8만 원</text>
+  </g>
+</svg>

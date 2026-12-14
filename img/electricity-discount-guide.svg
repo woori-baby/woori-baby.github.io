@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t4 d4">
+  <title id="t4">출산가구 전기요금 30% 감면의 혜택과 신청 경로</title>
+  <desc id="d4">주택용 전기요금의 30퍼센트, 월 최대 1만 6천 원을 최대 36개월 받는 제도로, 한전ON·고객센터 123·정부24 행복출산·아파트 관리사무소 네 가지 신청 경로를 그린 도표. 신청 전 달의 요금은 소급되지 않는다는 설명을 함께 적었다.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="78" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">신청한 달부터 30%, 지난 달은 0원</text>
+  <text x="70" y="118" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">출생일부터 3년 미만 영아가 있는 주택용 전기 가구 · 소득·재산 기준 없음</text>
+
+  <!-- 왼쪽 큰 숫자 -->
+  <rect x="70" y="150" width="400" height="320" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <text x="100" y="292" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="105" font-weight="700" fill="#357F76">30%</text>
+  <text x="100" y="342" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">주택용 전기요금의 30%</text>
+  <text x="100" y="384" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" fill="#5A4A44">월 최대 16,000원까지</text>
+  <line x1="100" y1="408" x2="440" y2="408" stroke="#F0DCD2" stroke-width="2"/>
+  <text x="100" y="446" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" fill="#5A4A44">최대 36개월, 57만 6천 원</text>
+
+  <!-- 오른쪽 신청 경로 -->
+  <text x="520" y="176" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">신청 경로</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif">
+    <rect x="520" y="192" width="610" height="64" rx="14" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+    <text x="544" y="222" font-size="22" font-weight="700" fill="#25645C">한전ON</text>
+    <text x="544" y="246" font-size="18" fill="#5A4A44">online.kepco.co.kr → 복지할인 → 출산가구</text>
+
+    <rect x="520" y="268" width="610" height="64" rx="14" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+    <text x="544" y="298" font-size="22" font-weight="700" fill="#25645C">고객센터 123</text>
+    <text x="544" y="322" font-size="18" fill="#5A4A44">고객번호와 출생일을 말하면 접수</text>
+
+    <rect x="520" y="344" width="610" height="64" rx="14" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+    <text x="544" y="374" font-size="22" font-weight="700" fill="#25645C">정부24 행복출산·주민센터</text>
+    <text x="544" y="398" font-size="18" fill="#5A4A44">출생신고할 때 함께 체크하면 가장 빠릅니다</text>
+
+    <rect x="520" y="420" width="610" height="64" rx="14" fill="#fff6e8" stroke="#f0dcbe" stroke-width="2"/>
+    <text x="544" y="450" font-size="22" font-weight="700" fill="#8a5a12">아파트는 관리사무소 확인</text>
+    <text x="544" y="474" font-size="18" fill="#5A4A44">관리비에 합산되는 단지는 관리사무소를 거칩니다</text>
+  </g>
+
+  <!-- 소급 없음 타임라인 -->
+  <text x="70" y="524" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#3A2E2A">할인이 붙는 구간</text>
+  <rect x="70" y="542" width="330" height="58" rx="10" fill="#F1EBE6"/>
+  <text x="235" y="578" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#7E6E66">신청 전 달 — 소급 없음</text>
+  <rect x="400" y="542" width="730" height="58" rx="10" fill="#357F76"/>
+  <text x="765" y="578" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#ffffff">신청한 달부터 아이가 3살이 되는 달까지 (최대 36개월)</text>
+
+  <text x="70" y="644" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#7E6E66">2026년 12월 14일 확인 · 정부24 보조금24, 한국전력공사 복지할인 안내</text>
+</svg>

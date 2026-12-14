@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t1 d1">
+  <title id="t1">산후 6주 회복 시간표</title>
+  <desc id="d1">출산 직후부터 6주까지 오로의 색과 양, 회음부와 제왕절개 상처 관리, 운동 시작 시점을 시기별로 나눈 시간표. 0~3일은 붉은 오로와 냉찜질, 3~10일은 갈색 오로와 좌욕, 10일에서 4주는 노란 흰색 오로, 4~6주는 오로가 거의 그치고 6주 검진을 받는 시기로 표시했다.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="76" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">산후 6주, 몸에서 일어나는 일</text>
+  <text x="70" y="116" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">오로의 색과 양이 회복의 신호입니다. 시기별로 무엇이 달라지는지 정리했습니다.</text>
+
+  <!-- 시간축 -->
+  <line x1="90" y1="232" x2="1110" y2="232" stroke="#E7CBBD" stroke-width="6"/>
+  <g fill="#357F76">
+    <circle cx="192" cy="232" r="13"/>
+    <circle cx="464" cy="232" r="13"/>
+    <circle cx="736" cy="232" r="13"/>
+    <circle cx="1008" cy="232" r="13"/>
+  </g>
+
+  <!-- 0~3일 -->
+  <text x="192" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">0~3일</text>
+  <rect x="70" y="262" width="244" height="216" rx="20" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <rect x="94" y="288" width="30" height="30" rx="8" fill="#C24B3F"/>
+  <text x="136" y="311" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#3A2E2A">붉은 오로</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="94" y="354">생리량과 비슷</text>
+    <text x="94" y="386">작은 혈전 섞임</text>
+    <text x="94" y="418">회음부 48시간 냉찜질</text>
+    <text x="94" y="450">제왕절개 상처 건조</text>
+  </g>
+
+  <!-- 3~10일 -->
+  <text x="464" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">3~10일</text>
+  <rect x="342" y="262" width="244" height="216" rx="20" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <rect x="366" y="288" width="30" height="30" rx="8" fill="#a47551"/>
+  <text x="408" y="311" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#3A2E2A">갈색·분홍빛</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="366" y="354">양 줄고 색 옅어짐</text>
+    <text x="366" y="386">좌욕 하루 2~3회</text>
+    <text x="366" y="418">수유하면 양이 늘기도</text>
+    <text x="366" y="450">탐폰은 6주까지 금지</text>
+  </g>
+
+  <!-- 10일~4주 -->
+  <text x="736" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">10일~4주</text>
+  <rect x="614" y="262" width="244" height="216" rx="20" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <rect x="638" y="288" width="30" height="30" rx="8" fill="#e3d59b"/>
+  <text x="680" y="311" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#3A2E2A">노란 흰색</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="638" y="354">자궁이 골반 안으로</text>
+    <text x="638" y="386">10~12일엔 안 만져짐</text>
+    <text x="638" y="418">가벼운 걷기 시작</text>
+    <text x="638" y="450">무리한 크런치는 피함</text>
+  </g>
+
+  <!-- 4~6주 -->
+  <text x="1008" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">4~6주</text>
+  <rect x="886" y="262" width="244" height="216" rx="20" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <rect x="910" y="288" width="30" height="30" rx="8" fill="#F7F1EC" stroke="#E7CBBD" stroke-width="2"/>
+  <text x="952" y="311" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#3A2E2A">거의 그침</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="910" y="354">자궁 임신 전 크기로</text>
+    <text x="910" y="386">6주경 정기 검진</text>
+    <text x="910" y="418">임신성 당뇨 4~12주</text>
+    <text x="910" y="450">수면·피임 상담</text>
+  </g>
+
+  <!-- 병원 신호 -->
+  <rect x="70" y="508" width="1060" height="96" rx="20" fill="#fdf1ef" stroke="#f0cfc9" stroke-width="3"/>
+  <text x="96" y="544" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" font-weight="700" fill="#A8482F">이럴 때는 병원으로 — 6주를 기다리지 마세요</text>
+  <text x="96" y="578" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">오로가 다시 붉어지고 월경 많은 날의 두 배 이상 · 38℃ 이상 열이 24시간 지속 · 심한 하복부 통증이나 한쪽 다리 통증·부종</text>
+
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#7E6E66">
+    <text x="70" y="640">2026년 12월 14일 확인 · 질병관리청 국가건강정보포털 「건강한 산후 관리」, MSD 매뉴얼 「산후 관리 개요」</text>
+  </g>
+</svg>

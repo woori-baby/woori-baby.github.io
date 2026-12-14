@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t2 d2">
+  <title id="t2">임신 초기·중기·후기에 해야 할 일</title>
+  <desc id="d2">임신 초기는 보건소 등록과 기형아검사 쿠폰, 중기는 정기검진과 산후도우미 알아보기, 후기는 산후도우미 신청과 출산가방 준비로 나눈 일러스트.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="675" fill="#FCF7F1"/>
+  <rect x="70" y="80" width="320" height="470" rx="24" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <rect x="440" y="80" width="320" height="470" rx="24" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <rect x="810" y="80" width="320" height="470" rx="24" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+
+  <!-- 초기 -->
+  <rect x="70" y="80" width="320" height="92" rx="24" fill="#E8F6F4"/>
+  <text x="102" y="140" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="42" font-weight="700" fill="#25645C">초기</text>
+  <text x="196" y="140" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" fill="#5A4A44">~13주</text>
+  <g stroke="#357F76" stroke-width="4" fill="none" stroke-linecap="round">
+    <circle cx="330" cy="126" r="26"/>
+    <path d="M330 112 v16 l12 8"/>
+  </g>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" fill="#3A2E2A">
+    <circle cx="112" cy="228" r="7" fill="#357F76"/>
+    <text x="134" y="238">보건소 임산부 등록</text>
+    <circle cx="112" cy="292" r="7" fill="#357F76"/>
+    <text x="134" y="302">엽산제 받기</text>
+    <circle cx="112" cy="356" r="7" fill="#357F76"/>
+    <text x="134" y="366">기형아검사 쿠폰</text>
+    <text x="134" y="400" font-size="22" fill="#7E6E66">검사 전에 발급</text>
+    <circle cx="112" cy="452" r="7" fill="#357F76"/>
+    <text x="134" y="462">국민행복카드 신청</text>
+  </g>
+
+  <!-- 중기 -->
+  <rect x="440" y="80" width="320" height="92" rx="24" fill="#EAF4FF"/>
+  <text x="472" y="140" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="42" font-weight="700" fill="#326C9C">중기</text>
+  <text x="566" y="140" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" fill="#5A4A44">14~27주</text>
+  <g stroke="#326C9C" stroke-width="4" fill="none" stroke-linecap="round">
+    <rect x="676" y="104" width="44" height="44" rx="8"/>
+    <path d="M676 120 h44"/>
+    <path d="M688 96 v14 M708 96 v14"/>
+  </g>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" fill="#3A2E2A">
+    <circle cx="482" cy="228" r="7" fill="#326C9C"/>
+    <text x="504" y="238">정기검진 일정</text>
+    <circle cx="482" cy="292" r="7" fill="#326C9C"/>
+    <text x="504" y="302">임신성 당뇨 검사</text>
+    <text x="504" y="336" font-size="22" fill="#7E6E66">24~28주</text>
+    <circle cx="482" cy="388" r="7" fill="#326C9C"/>
+    <text x="504" y="398">산후도우미 알아보기</text>
+    <circle cx="482" cy="452" r="7" fill="#326C9C"/>
+    <text x="504" y="462">휴가·휴직 상담</text>
+  </g>
+
+  <!-- 후기 -->
+  <rect x="810" y="80" width="320" height="92" rx="24" fill="#FFF0E4"/>
+  <text x="842" y="140" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="42" font-weight="700" fill="#A85B36">후기</text>
+  <text x="936" y="140" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" fill="#5A4A44">28주~</text>
+  <g stroke="#A85B36" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1044 126 h44 l-4 26 a8 8 0 0 1 -8 7 h-20 a8 8 0 0 1 -8 -7 z"/>
+    <path d="M1057 126 v-9 a10 10 0 0 1 20 0 v9"/>
+    <path d="M1044 140 h44"/>
+  </g>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" fill="#3A2E2A">
+    <circle cx="852" cy="228" r="7" fill="#A85B36"/>
+    <text x="874" y="238">산후도우미 신청</text>
+    <text x="874" y="272" font-size="22" fill="#7E6E66">예정일 40일 전부터</text>
+    <circle cx="852" cy="324" r="7" fill="#A85B36"/>
+    <text x="874" y="334">출산가방 준비</text>
+    <circle cx="852" cy="388" r="7" fill="#A85B36"/>
+    <text x="874" y="398">카시트 설치</text>
+    <circle cx="852" cy="452" r="7" fill="#A85B36"/>
+    <text x="874" y="462">출생신고 서류 확인</text>
+  </g>
+
+  <text x="600" y="616" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" fill="#7E6E66">2026년 기준 · 자세한 기한은 본문 표에서 확인하세요</text>
+</svg>

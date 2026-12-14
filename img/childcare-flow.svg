@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t7 d7">
+  <title id="t7">출산부터 만 5세까지 돌봄의 흐름</title>
+  <desc id="d7">출산 직후 산후도우미, 생후 3개월부터 아이돌봄, 0~2세 어린이집 무상보육, 만 3~5세 누리과정 순서로 이어지는 돌봄 제도를 다섯 칸으로 정리한 일러스트.</desc>
+  <rect width="1200" height="600" fill="#FCF7F1"/>
+  <path d="M90 250 H1110" stroke="#E7CBBD" stroke-width="4" stroke-dasharray="10 12" stroke-linecap="round"/>
+
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif">
+    <!-- 1 -->
+    <rect x="70" y="120" width="200" height="310" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="70" y="120" width="200" height="12" rx="6" fill="#A85B36"/>
+    <text x="170" y="190" text-anchor="middle" font-size="26" font-weight="700" fill="#A85B36">출산</text>
+    <text x="170" y="232" text-anchor="middle" font-size="22" fill="#3A2E2A">D+0</text>
+    <text x="170" y="290" text-anchor="middle" font-size="21" fill="#7E6E66">출생신고</text>
+    <text x="170" y="322" text-anchor="middle" font-size="21" fill="#7E6E66">첫만남이용권</text>
+    <text x="170" y="354" text-anchor="middle" font-size="21" fill="#7E6E66">부모급여</text>
+    <text x="170" y="386" text-anchor="middle" font-size="21" fill="#7E6E66">아동수당</text>
+
+    <!-- 2 -->
+    <rect x="300" y="120" width="200" height="310" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="300" y="120" width="200" height="12" rx="6" fill="#357F76"/>
+    <text x="400" y="190" text-anchor="middle" font-size="26" font-weight="700" fill="#25645C">산후도우미</text>
+    <text x="400" y="232" text-anchor="middle" font-size="22" fill="#3A2E2A">출산~90일</text>
+    <text x="400" y="290" text-anchor="middle" font-size="21" fill="#7E6E66">5·10·15일 선택</text>
+    <text x="400" y="322" text-anchor="middle" font-size="21" fill="#7E6E66">10일 46만 2천 원</text>
+    <text x="400" y="354" text-anchor="middle" font-size="21" fill="#7E6E66">신청은 60일까지</text>
+
+    <!-- 3 -->
+    <rect x="530" y="120" width="200" height="310" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="530" y="120" width="200" height="12" rx="6" fill="#326C9C"/>
+    <text x="630" y="190" text-anchor="middle" font-size="26" font-weight="700" fill="#326C9C">아이돌봄</text>
+    <text x="630" y="232" text-anchor="middle" font-size="22" fill="#3A2E2A">3개월~12세</text>
+    <text x="630" y="290" text-anchor="middle" font-size="21" fill="#7E6E66">시간제·영아종일제</text>
+    <text x="630" y="322" text-anchor="middle" font-size="21" fill="#7E6E66">시간당 12,790원</text>
+    <text x="630" y="354" text-anchor="middle" font-size="21" fill="#7E6E66">나형 5,116원</text>
+
+    <!-- 4 -->
+    <rect x="760" y="120" width="200" height="310" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="760" y="120" width="200" height="12" rx="6" fill="#357F76"/>
+    <text x="860" y="190" text-anchor="middle" font-size="26" font-weight="700" fill="#25645C">어린이집</text>
+    <text x="860" y="232" text-anchor="middle" font-size="22" fill="#3A2E2A">0~2세</text>
+    <text x="860" y="290" text-anchor="middle" font-size="21" fill="#7E6E66">보육료 전액 지원</text>
+    <text x="860" y="322" text-anchor="middle" font-size="21" fill="#7E6E66">입소대기는 미리</text>
+    <text x="860" y="354" text-anchor="middle" font-size="21" fill="#7E6E66">아이사랑 포털</text>
+
+    <!-- 5 -->
+    <rect x="990" y="120" width="200" height="310" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="990" y="120" width="200" height="12" rx="6" fill="#A85B36"/>
+    <text x="1090" y="190" text-anchor="middle" font-size="26" font-weight="700" fill="#A85B36">누리과정</text>
+    <text x="1090" y="232" text-anchor="middle" font-size="22" fill="#3A2E2A">만 3~5세</text>
+    <text x="1090" y="290" text-anchor="middle" font-size="21" fill="#7E6E66">국공립 10만 원</text>
+    <text x="1090" y="322" text-anchor="middle" font-size="21" fill="#7E6E66">사립·어린이집 28만</text>
+    <text x="1090" y="354" text-anchor="middle" font-size="21" fill="#7E6E66">방과후 추가 지원</text>
+  </g>
+
+  <text x="600" y="505" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="25" fill="#7E6E66">2026년 기준 · 소득구간과 지자체에 따라 금액이 달라집니다</text>
+  <text x="600" y="548" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" fill="#A85B36">산후도우미 신청은 출산 후 60일이 지나면 받을 수 없습니다</text>
+</svg>

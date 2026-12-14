@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t3 d3">
+  <title id="t3">출생 후 14일·60일·90일 기한</title>
+  <desc id="d3">출생 후 14일에는 출생신고와 원스톱 신청, 60일에는 부모급여 소급과 산후도우미 신청, 90일에는 바우처 사용과 입소대기 신청을 표시한 일러스트.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+  <path d="M120 300 H1080" stroke="#E7CBBD" stroke-width="6" stroke-linecap="round"/>
+
+  <g>
+    <circle cx="230" cy="300" r="18" fill="#357F76"/>
+    <rect x="120" y="110" width="220" height="120" rx="20" fill="#E8F6F4"/>
+    <text x="230" y="176" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="52" font-weight="700" fill="#25645C">14일</text>
+    <text x="230" y="214" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" fill="#5A4A44">출생신고·원스톱</text>
+  </g>
+
+  <g>
+    <circle cx="600" cy="300" r="18" fill="#357F76"/>
+    <rect x="490" y="110" width="220" height="120" rx="20" fill="#E8F6F4"/>
+    <text x="600" y="176" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="52" font-weight="700" fill="#25645C">60일</text>
+    <text x="600" y="214" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" fill="#5A4A44">소급·신청 마감</text>
+  </g>
+
+  <g>
+    <circle cx="970" cy="300" r="18" fill="#357F76"/>
+    <rect x="860" y="110" width="220" height="120" rx="20" fill="#E8F6F4"/>
+    <text x="970" y="176" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="52" font-weight="700" fill="#25645C">90일</text>
+    <text x="970" y="214" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" fill="#5A4A44">바우처 사용</text>
+  </g>
+
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" fill="#3A2E2A">
+    <text x="230" y="372" text-anchor="middle">출생신고</text>
+    <text x="230" y="410" text-anchor="middle" font-size="22" fill="#7E6E66">첫만남이용권</text>
+    <text x="230" y="442" text-anchor="middle" font-size="22" fill="#7E6E66">부모급여·아동수당</text>
+    <text x="230" y="474" text-anchor="middle" font-size="22" fill="#7E6E66">전기요금 감면</text>
+
+    <text x="600" y="372" text-anchor="middle">부모급여 60일 소급</text>
+    <text x="600" y="410" text-anchor="middle" font-size="22" fill="#7E6E66">산후도우미 신청 마감</text>
+    <text x="600" y="442" text-anchor="middle" font-size="22" fill="#7E6E66">기저귀·분유 지원</text>
+
+    <text x="970" y="372" text-anchor="middle">산후도우미 사용</text>
+    <text x="970" y="410" text-anchor="middle" font-size="22" fill="#7E6E66">어린이집 입소대기</text>
+    <text x="970" y="442" text-anchor="middle" font-size="22" fill="#7E6E66">영유아 검진 1차</text>
+  </g>
+
+  <text x="120" y="580" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#A85B36">전기요금 감면은 신청한 달부터 — 지난 요금은 소급되지 않습니다</text>
+  <rect x="120" y="596" width="960" height="4" rx="2" fill="#f0d9c8"/>
+</svg>

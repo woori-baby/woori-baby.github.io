@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t1 d1">
+  <title id="t1">산모 케어 세 갈래 길잡이</title>
+  <desc id="d1">임신 중 산모 건강, 산후 회복과 몸조리, 모유수유와 마음 건강 세 갈래로 나눠 각 갈래에서 확인할 항목을 적은 안내 도표. 임신 중에는 부종과 압박스타킹, 손목 보호대, 영양제를, 산후에는 오로와 회음부·제왕절개 상처, 산후 운동을, 모유수유 중에는 젖몸살과 유선염, 산후우울증 상담을 담았다.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="76" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">산모의 몸은 세 갈래로 관리합니다</text>
+  <text x="70" y="116" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">지금 시기에 맞는 갈래부터 보면 됩니다. 아이가 아니라 엄마 몸의 회복을 기준으로 나눴습니다.</text>
+
+  <!-- 갈래 1 -->
+  <rect x="70" y="148" width="330" height="286" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="112" cy="196" r="26" fill="#E8F6F4"/>
+  <text x="112" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">1</text>
+  <text x="152" y="206" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">임신 중</text>
+  <text x="96" y="256" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">산모 건강</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="96" y="300">부종 — 생리적인 붓기와 위험 신호</text>
+    <text x="96" y="332">압박스타킹 — 급여와 비급여 기준</text>
+    <text x="96" y="364">손목 보호대 — 보험 적용 여부</text>
+    <text x="96" y="396">엽산·철분 — 권장량과 보건소 지원</text>
+  </g>
+
+  <!-- 갈래 2 -->
+  <rect x="435" y="148" width="330" height="286" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="477" cy="196" r="26" fill="#E8F6F4"/>
+  <text x="477" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">2</text>
+  <text x="517" y="206" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">출산 후 6주</text>
+  <text x="461" y="256" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">회복과 몸조리</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="461" y="300">오로 — 색과 양으로 보는 회복</text>
+    <text x="461" y="332">회음부·제왕절개 상처 관리</text>
+    <text x="461" y="364">산후 운동 — 2주·6주 단계</text>
+    <text x="461" y="396">산후풍 — 무리한 관절 사용 주의</text>
+  </g>
+
+  <!-- 갈래 3 -->
+  <rect x="800" y="148" width="330" height="286" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="842" cy="196" r="26" fill="#E8F6F4"/>
+  <text x="842" y="206" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">3</text>
+  <text x="882" y="206" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">수유 중</text>
+  <text x="826" y="256" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">모유수유와 마음</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="826" y="300">젖몸살 — 온찜질과 냉찜질</text>
+    <text x="826" y="332">유선염 — 38.5℃ 열이면 진료</text>
+    <text x="826" y="364">산후우울감과 산후우울증 구분</text>
+    <text x="826" y="396">보건소 우울 검사와 상담 연계</text>
+  </g>
+
+  <!-- 아래 띠 -->
+  <rect x="70" y="456" width="1060" height="112" rx="22" fill="#E8F6F4" stroke="#D6EBE5" stroke-width="3"/>
+  <text x="100" y="496" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#25645C">병원에 가야 할 때를 외우지 말고, 표시해 두세요</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="100" y="530">38℃ 이상 열이 24시간 지속 · 오로가 다시 붉어지고 양이 두 배 · 한쪽 다리만 붓고 아플 때</text>
+    <text x="100" y="558">유방이 붓고 열감과 통증이 심할 때 · 우울감이 2주 이상 이어질 때</text>
+  </g>
+
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#7E6E66">
+    <text x="70" y="614">2026년 12월 14일 확인 · 질병관리청 국가건강정보포털 「건강한 산후 관리」, 국민건강보험공단 보조기기 급여 기준</text>
+  </g>
+</svg>

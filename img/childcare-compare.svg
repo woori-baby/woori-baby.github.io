@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t4 d4">
+  <title id="t4">산후도우미·아이돌봄·보육료 비교</title>
+  <desc id="d4">산후도우미 10일 본인부담 46만 2천 원, 아이돌봄 시간당 5,116원, 만 3~5세 보육료 월 28만 원을 카드 세 장으로 비교한 일러스트.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <!-- 산후도우미 -->
+  <g>
+    <rect x="70" y="90" width="330" height="470" rx="28" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <circle cx="235" cy="196" r="52" fill="#E8F6F4"/>
+    <g stroke="#357F76" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M203 210 v-26 l32 -22 32 22 v26 z"/>
+      <circle cx="235" cy="188" r="9" fill="#357F76" stroke="none"/>
+      <path d="M220 210 a15 15 0 0 1 30 0" fill="#357F76" stroke="none"/>
+    </g>
+    <text x="235" y="300" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="34" font-weight="700" fill="#3A2E2A">산후도우미</text>
+    <text x="235" y="352" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="44" font-weight="700" fill="#25645C">46만 2천 원</text>
+    <text x="235" y="392" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#7E6E66">단태아 첫째 10일 본인부담</text>
+    <text x="235" y="424" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#7E6E66">중위소득 150% 이하</text>
+    <rect x="110" y="462" width="250" height="60" rx="14" fill="#E8F6F4"/>
+    <text x="235" y="500" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#25645C">출산 후 60일 안에 신청</text>
+  </g>
+
+  <!-- 아이돌봄 -->
+  <g>
+    <rect x="435" y="90" width="330" height="470" rx="28" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <circle cx="600" cy="196" r="52" fill="#EAF4FF"/>
+    <g stroke="#326C9C" stroke-width="5" fill="none" stroke-linecap="round">
+      <circle cx="582" cy="182" r="13" fill="#326C9C" stroke="none"/>
+      <path d="M566 226 a16 16 0 0 1 32 0"/>
+      <circle cx="616" cy="192" r="10" fill="#326C9C" stroke="none"/>
+      <path d="M604 226 a12 12 0 0 1 24 0"/>
+    </g>
+    <text x="600" y="300" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="34" font-weight="700" fill="#3A2E2A">아이돌봄</text>
+    <text x="600" y="352" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="44" font-weight="700" fill="#326C9C">5,116원</text>
+    <text x="600" y="392" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#7E6E66">시간당 본인부담(나형)</text>
+    <text x="600" y="424" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#7E6E66">정부지원 60%</text>
+    <rect x="475" y="462" width="250" height="60" rx="14" fill="#EAF4FF"/>
+    <text x="600" y="500" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#326C9C">양육공백 가정만 지원</text>
+  </g>
+
+  <!-- 보육료 -->
+  <g>
+    <rect x="800" y="90" width="330" height="470" rx="28" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <circle cx="965" cy="196" r="52" fill="#FFF0E4"/>
+    <g stroke="#A85B36" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M933 216 v-52 l32 -16 32 16 v52 z"/>
+      <path d="M965 148 v-18"/>
+      <rect x="957" y="184" width="16" height="24" rx="4" fill="#A85B36" stroke="none"/>
+    </g>
+    <text x="965" y="300" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="34" font-weight="700" fill="#3A2E2A">보육료·누리과정</text>
+    <text x="965" y="352" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="44" font-weight="700" fill="#A85B36">월 28만 원</text>
+    <text x="965" y="392" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#7E6E66">만 3~5세 사립·어린이집</text>
+    <text x="965" y="424" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#7E6E66">0~2세는 전액 지원</text>
+    <rect x="840" y="462" width="250" height="60" rx="14" fill="#FFF0E4"/>
+    <text x="965" y="500" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#A85B36">입소·입학 뒤 신청</text>
+  </g>
+
+  <text x="600" y="618" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" fill="#7E6E66">2026년 기준 · 소득구간과 지자체에 따라 달라집니다</text>
+</svg>

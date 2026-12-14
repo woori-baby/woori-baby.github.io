@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t2 d2">
+  <title id="t2">국민행복카드 임신·출산 진료비 바우처의 금액과 사용처</title>
+  <desc id="d2">단태아 100만 원, 다태아 기본 140만 원, 분만취약지 20만 원 추가를 정리하고, 산부인과·치과·한의원·약국·2세 미만 아기 진료에 쓸 수 있으며 산후조리원과 의약외품에는 쓸 수 없다는 내용을 그린 도표.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="76" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">한 장에 담기는 돈과 쓸 수 있는 곳</text>
+  <text x="70" y="116" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">카드 발급과 바우처 신청은 따로입니다. 카드만 만들면 잔액은 0원입니다.</text>
+
+  <!-- 카드 그림 -->
+  <g>
+    <rect x="962" y="16" width="168" height="104" rx="14" fill="#25645C"/>
+    <rect x="982" y="36" width="32" height="24" rx="6" fill="#e6cf94"/>
+    <text x="982" y="90" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="16" font-weight="700" fill="#ffffff">국민행복카드</text>
+    <text x="982" y="108" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="12" fill="#D6EBE5">임신·출산 진료비</text>
+  </g>
+
+  <!-- 금액 -->
+  <text x="70" y="176" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">얼마가 들어오나</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif">
+    <rect x="70" y="196" width="370" height="66" rx="14" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+    <text x="92" y="238" font-size="23" fill="#5A4A44">단태아</text>
+    <text x="416" y="238" text-anchor="end" font-size="27" font-weight="700" fill="#25645C">100만 원</text>
+
+    <rect x="70" y="272" width="370" height="66" rx="14" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+    <text x="92" y="314" font-size="23" fill="#5A4A44">다태아</text>
+    <text x="416" y="314" text-anchor="end" font-size="27" font-weight="700" fill="#25645C">140만 원</text>
+
+    <rect x="70" y="348" width="370" height="66" rx="14" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+    <text x="92" y="390" font-size="23" fill="#5A4A44">분만취약지 거주</text>
+    <text x="416" y="390" text-anchor="end" font-size="27" font-weight="700" fill="#25645C">+20만 원</text>
+  </g>
+  <text x="70" y="446" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#7E6E66">쌍둥이는 태아당 100만 원(200만 원)이 됩니다.</text>
+
+  <!-- 사용처 -->
+  <text x="620" y="176" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" font-weight="700" fill="#3A2E2A">어디에 쓰나</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" fill="#3A2E2A">
+    <rect x="620" y="196" width="240" height="54" rx="27" fill="#E8F6F4"/>
+    <text x="740" y="231" text-anchor="middle" font-weight="700" fill="#25645C">병·의원 진료비</text>
+    <rect x="876" y="196" width="132" height="54" rx="27" fill="#E8F6F4"/>
+    <text x="942" y="231" text-anchor="middle" font-weight="700" fill="#25645C">치과</text>
+    <rect x="620" y="262" width="160" height="54" rx="27" fill="#E8F6F4"/>
+    <text x="700" y="297" text-anchor="middle" font-weight="700" fill="#25645C">한의원</text>
+    <rect x="796" y="262" width="212" height="54" rx="27" fill="#E8F6F4"/>
+    <text x="902" y="297" text-anchor="middle" font-weight="700" fill="#25645C">약국(의약품)</text>
+    <rect x="620" y="328" width="388" height="54" rx="27" fill="#E8F6F4"/>
+    <text x="814" y="363" text-anchor="middle" font-weight="700" fill="#25645C">2세 미만 아기 진료비·처방 약값</text>
+  </g>
+
+  <!-- 안 되는 곳 -->
+  <rect x="620" y="408" width="510" height="102" rx="18" fill="#fdf1ef" stroke="#f0cfc9" stroke-width="2"/>
+  <text x="644" y="440" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="21" font-weight="700" fill="#A8482F">쓸 수 없는 곳</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#5A4A44">
+    <text x="644" y="468">산후조리원, 의약외품·건강기능식품, 진단서 발급비처럼</text>
+    <text x="644" y="494">진료와 상관없는 결제, 가족·지인의 진료비</text>
+  </g>
+
+  <!-- 기한 -->
+  <rect x="70" y="536" width="1060" height="86" rx="18" fill="#ffffff" stroke="#F0DCD2" stroke-width="2"/>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif">
+    <text x="100" y="572" font-size="22" font-weight="700" fill="#25645C">사용 기한</text>
+    <text x="100" y="602" font-size="20" fill="#5A4A44">포인트가 생긴 날부터 분만예정일(출산일) 2년 뒤까지. 지나면 남은 돈은 사라집니다.</text>
+  </g>
+  <text x="70" y="656" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#7E6E66">2026년 12월 14일 확인 · 보건복지부·국민건강보험공단 임신·출산 진료비 안내</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFFAF7"/><stop offset="1" stop-color="#FFFDF9"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#C4E8E0"/><stop offset="1" stop-color="#C4E8E0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="280" fill="url(#bg)"/>
+<circle cx="1010" cy="88" r="230" fill="url(#glow)"/>
+<circle cx="140" cy="256" r="180" fill="url(#glow)"/>
+<path d="M0 240c120 0 120-28 240-28s120 28 240 28 120-28 240-28 120 28 240 28 120-28 240-28v68H0Z" fill="#FFFFFF" opacity=".45"/>
+<path d="M228 140h700" stroke="#4DB6AC" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 16" stroke-linecap="round"/>
+<circle cx="150" cy="140" r="58" fill="#FFFFFF" opacity=".95"/>
+<circle cx="150" cy="140" r="58" fill="none" stroke="#4DB6AC" stroke-width="3" stroke-opacity=".5"/>
+<g transform="translate(103,93) scale(1.98)"><path d="M24 14c-3.4-2.6-8.4-3.4-14-3.4v24c5.6 0 10.6.8 14 3.4 3.4-2.6 8.4-3.4 14-3.4v-24C32.4 10.6 27.4 11.4 24 14Z" fill="#EDE7FB"/><path d="M24 14v24"/><path d="M15 19h5M15 24h5M28 19h5M28 24h5" stroke="#B3A2E4" stroke-width="2"/></g>
+<circle cx="990" cy="140" r="88" fill="#FFFFFF" opacity=".95"/>
+<circle cx="990" cy="140" r="88" fill="none" stroke="#4DB6AC" stroke-width="3" stroke-opacity=".55"/>
+<g transform="translate(918,68) scale(3.0)"><ellipse cx="24" cy="27.5" rx="14" ry="10.5" fill="#D5F1EB"/><path d="M12.5 21.5c1.4-3 5.6-5 11.5-5s10.1 2 11.5 5" stroke="#7CC3B5" stroke-width="2"/><path d="M17 17.5c-.6-2.4.4-4.4 2.2-5.2 1 1.8 1.6 3.6 1.4 5.4M31 17.5c.6-2.4-.4-4.4-2.2-5.2-1 1.8-1.6 3.6-1.4 5.4" fill="#A8DED4"/><ellipse cx="9.5" cy="27.5" rx="3.6" ry="4.2" fill="#A8DED4"/><circle cx="8.4" cy="26" r=".9" fill="#4E9D8E" stroke="none"/><circle cx="10.6" cy="26.4" r=".9" fill="#4E9D8E" stroke="none"/><path d="M18 37.5v4M30 37.5v4" stroke="#4E9D8E"/><path d="M38.5 26.5c2.6-1.2 4.4.6 3.6 2.6-.8 1.8-3 1.8-3.4.4" stroke="#7CC3B5" stroke-width="2"/><circle cx="35" cy="11.5" r="5" fill="#FFE9B8" stroke="#D9A93E" stroke-width="2.2"/><path d="M33.5 11.5h3M35 10v3" stroke="#D9A93E" stroke-width="1.8"/></g>
+<g fill="#C4E8E0" opacity=".95"><circle cx="330" cy="140" r="7"/><circle cx="470" cy="140" r="5"/><circle cx="610" cy="140" r="6"/><circle cx="760" cy="140" r="5"/><circle cx="1090" cy="60" r="7"/><circle cx="1120" cy="200" r="6"/><circle cx="60" cy="80" r="6"/><circle cx="300" cy="220" r="5"/></g>
+</svg>

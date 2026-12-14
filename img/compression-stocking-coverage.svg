@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t1 d1">
+  <title id="t1">압박스타킹 건강보험 적용 판단 도표</title>
+  <desc id="d1">진료와 진단 소견이 있을 때 기성품은 필수급여로 외래 본인부담 30~60퍼센트, 맞춤형 제작은 선별급여로 80퍼센트, 처방 없이 직접 산 제품은 비급여로 전액 본인이 낸다는 세 갈래를 그린 도표. 아래에는 손목 보조기 기준액 11만 원의 90퍼센트 지급은 등록 장애인이 대상이라는 설명을 붙였다.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="76" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">처방이 있으면 급여, 직접 사면 전액</text>
+  <text x="70" y="116" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">같은 압박스타킹이라도 진단과 처방이 있는지에 따라 내는 돈이 달라집니다.</text>
+
+  <!-- 출발 -->
+  <rect x="70" y="150" width="250" height="196" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <text x="96" y="192" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">진료·진단</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#5A4A44">
+    <text x="96" y="228">정맥혈전색전증</text>
+    <text x="96" y="256">림프부종</text>
+    <text x="96" y="284">정맥류·만성정맥부전</text>
+    <text x="96" y="318" font-size="17" fill="#7E6E66">증상 + 초음파 소견</text>
+  </g>
+
+  <g stroke="#B7D9D0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M322 248 h34"/>
+    <path d="M348 240 l8 8 -8 8"/>
+  </g>
+
+  <!-- 세 갈래 -->
+  <rect x="368" y="136" width="256" height="168" rx="20" fill="#ffffff" stroke="#357F76" stroke-width="3"/>
+  <text x="390" y="176" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" font-weight="700" fill="#25645C">① 처방 기성품</text>
+  <text x="390" y="212" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">필수급여</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="390" y="244">외래 본인부담 30~60%</text>
+    <text x="390" y="272">입원 5~20%</text>
+  </g>
+
+  <rect x="368" y="320" width="256" height="168" rx="20" fill="#ffffff" stroke="#A85B36" stroke-width="3"/>
+  <text x="390" y="360" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" font-weight="700" fill="#A85B36">② 맞춤형 제작</text>
+  <text x="390" y="396" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">선별급여</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="390" y="428">본인부담 80%</text>
+    <text x="390" y="456">자가압력조절형도 80%</text>
+  </g>
+
+  <rect x="656" y="136" width="256" height="168" rx="20" fill="#ffffff" stroke="#E7CBBD" stroke-width="3"/>
+  <text x="678" y="176" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" font-weight="700" fill="#7E6E66">③ 처방 없이 구매</text>
+  <text x="678" y="212" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">비급여</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="678" y="244">전액 본인 부담</text>
+    <text x="678" y="272">단순 임신 부종이 여기</text>
+  </g>
+
+  <!-- 손목 보호대 -->
+  <rect x="656" y="320" width="474" height="168" rx="20" fill="#FFF0E4" stroke="#e9cdb6" stroke-width="3"/>
+  <text x="682" y="362" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" font-weight="700" fill="#A85B36">손목-손 보조기는 조건이 다릅니다</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">
+    <text x="682" y="396">기준액 11만 원 · 내구연한 3년 · 지급기준액의 90%</text>
+    <text x="682" y="424">대상은 장애인복지법에 등록한 장애인</text>
+    <text x="682" y="452">임산부는 약국·의료기기 판매점에서 비급여 구입</text>
+  </g>
+
+  <!-- 아래 띠 -->
+  <rect x="70" y="516" width="1060" height="86" rx="20" fill="#E8F6F4" stroke="#D6EBE5" stroke-width="3"/>
+  <text x="96" y="552" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#25645C">국민행복카드(임신·출산 진료비)는 요양기관 진료비 결제용입니다</text>
+  <text x="96" y="582" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#5A4A44">의료기기 판매점에서 직접 사는 보조기에는 쓸 수 없고, 병원이 판매·청구하는 경우에만 결제 여부를 병원에 확인하세요.</text>
+
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="18" fill="#7E6E66">
+    <text x="70" y="640">2026년 12월 14일 확인 · 보건복지부 고시(치료재료 급여·비급여 목록), 선별급여 지정 기준, 국민건강보험법 시행규칙 별표 7</text>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t3 d3">
+  <title id="t3">출생신고와 행복출산 원스톱 신청 순서</title>
+  <desc id="d3">퇴원 전 출생증명서 확인, 출생 후 14일 안에 출생신고(주민센터 또는 전자가족관계등록시스템), 이어서 정부24나 주민센터에서 행복출산을 신청하는 세 단계와 함께 처리되는 첫만남이용권·부모급여·아동수당·전기요금 감면을 그린 도표.</desc>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <text x="70" y="78" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="40" font-weight="700" fill="#25645C">출생신고가 먼저, 행복출산은 그다음</text>
+  <text x="70" y="118" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" fill="#5A4A44">출생신고로 주민등록번호가 생겨야 급여 신청이 됩니다. 순서를 바꾸면 접수가 되지 않습니다.</text>
+
+  <!-- 1단계 -->
+  <rect x="70" y="150" width="320" height="240" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="112" cy="198" r="26" fill="#E8F6F4"/>
+  <text x="112" y="208" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">1</text>
+  <text x="152" y="208" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">퇴원 전</text>
+  <text x="96" y="262" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">출생증명서 받기</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="96" y="302">원본 보관, 이름 결정</text>
+    <text x="96" y="330">온라인은 동의서 필요</text>
+  </g>
+  <text x="96" y="368" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#25645C">병원 원무과에 문의</text>
+
+  <!-- 2단계 -->
+  <rect x="440" y="150" width="320" height="240" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="482" cy="198" r="26" fill="#E8F6F4"/>
+  <text x="482" y="208" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">2</text>
+  <text x="522" y="208" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">출생 후 14일</text>
+  <text x="466" y="262" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">출생신고</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="466" y="302">주민센터 방문 또는</text>
+    <text x="466" y="330">전자가족관계등록</text>
+  </g>
+  <text x="466" y="366" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#25645C">efamily.scourt.go.kr</text>
+
+  <!-- 3단계 -->
+  <rect x="810" y="150" width="320" height="240" rx="22" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+  <circle cx="852" cy="198" r="26" fill="#E8F6F4"/>
+  <text x="852" y="208" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#25645C">3</text>
+  <text x="892" y="208" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" fill="#25645C">신고 직후</text>
+  <text x="836" y="262" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="26" font-weight="700" fill="#3A2E2A">행복출산 신청</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">
+    <text x="836" y="302">정부24 또는 주민센터</text>
+    <text x="836" y="330">본인·배우자만 신청</text>
+  </g>
+  <text x="836" y="368" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="22" font-weight="700" fill="#25645C">대리인은 방문만</text>
+
+  <g stroke="#B7D9D0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M396 268 h26"/>
+    <path d="M418 260 l8 8 -8 8"/>
+    <path d="M766 268 h26"/>
+    <path d="M788 260 l8 8 -8 8"/>
+  </g>
+
+  <!-- 함께 신청 -->
+  <text x="70" y="424" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" font-weight="700" fill="#3A2E2A">행복출산 한 번에 같이 신청되는 것</text>
+  <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" font-weight="700" fill="#25645C">
+    <rect x="70" y="440" width="250" height="58" rx="29" fill="#E8F6F4"/>
+    <text x="195" y="476" text-anchor="middle">첫만남 200만</text>
+    <rect x="340" y="440" width="250" height="58" rx="29" fill="#E8F6F4"/>
+    <text x="465" y="476" text-anchor="middle">부모급여 100만</text>
+    <rect x="610" y="440" width="250" height="58" rx="29" fill="#E8F6F4"/>
+    <text x="735" y="476" text-anchor="middle">아동수당 10만</text>
+    <rect x="880" y="440" width="250" height="58" rx="29" fill="#E8F6F4"/>
+    <text x="1005" y="476" text-anchor="middle">전기요금 30%</text>
+  </g>
+
+  <rect x="70" y="528" width="1060" height="88" rx="18" fill="#fdf1ef" stroke="#f0cfc9" stroke-width="2"/>
+  <text x="100" y="564" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="23" font-weight="700" fill="#A8482F">법정 기한은 1개월(과태료 5만 원 이하)이지만, 2주 안에 끝내야 안전합니다</text>
+  <text x="100" y="596" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="20" fill="#5A4A44">부모급여·아동수당은 출생일부터 60일 안에 신청해야 태어난 달부터 소급됩니다.</text>
+
+  <text x="70" y="652" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="19" fill="#7E6E66">2026년 12월 14일 확인 · 대법원 전자가족관계등록시스템, 정부24 행복출산 안내</text>
+</svg>

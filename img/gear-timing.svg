@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t6 d6">
+  <title id="t6">준비물을 사는 시기</title>
+  <desc id="d6">출생 전에 반드시 사야 하는 것, 있으면 편한 것, 4~6개월 이후에 사도 되는 것 세 묶음으로 나눈 일러스트.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect width="1200" height="675" fill="#FCF7F1"/>
+
+  <g>
+    <rect x="70" y="80" width="330" height="480" rx="28" fill="#ffffff" stroke="#357F76" stroke-width="4"/>
+    <rect x="70" y="80" width="330" height="86" rx="28" fill="#E8F6F4"/>
+    <text x="235" y="136" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="32" font-weight="700" fill="#25645C">출생 전에 반드시</text>
+    <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" fill="#3A2E2A">
+      <text x="112" y="222">카시트</text>
+      <text x="112" y="278">아기옷·속싸개</text>
+      <text x="112" y="334">기저귀</text>
+      <text x="112" y="390">수유용품</text>
+      <text x="112" y="446">잠자리(침대·바구니)</text>
+      <text x="112" y="502">체온계</text>
+    </g>
+    <g stroke="#357F76" stroke-width="4" fill="none" stroke-linecap="round">
+      <path d="M348 210 l12 12 20 -22"/>
+      <path d="M348 266 l12 12 20 -22"/>
+      <path d="M348 322 l12 12 20 -22"/>
+      <path d="M348 378 l12 12 20 -22"/>
+      <path d="M348 434 l12 12 20 -22"/>
+      <path d="M348 490 l12 12 20 -22"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="435" y="80" width="330" height="480" rx="28" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="435" y="80" width="330" height="86" rx="28" fill="#EAF4FF"/>
+    <text x="600" y="136" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="32" font-weight="700" fill="#326C9C">있으면 편한 것</text>
+    <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" fill="#3A2E2A">
+      <text x="477" y="222">젖병소독기</text>
+      <text x="477" y="278">분유제조기</text>
+      <text x="477" y="334">기저귀 쓰레기통</text>
+      <text x="477" y="390">아기띠</text>
+      <text x="477" y="446">바운서</text>
+      <text x="477" y="502">가습기</text>
+    </g>
+    <g stroke="#326C9C" stroke-width="4" fill="none" stroke-linecap="round">
+      <path d="M713 210 h22 M724 199 v22"/>
+      <path d="M713 266 h22 M724 255 v22"/>
+      <path d="M713 322 h22 M724 311 v22"/>
+      <path d="M713 378 h22 M724 367 v22"/>
+      <path d="M713 434 h22 M724 423 v22"/>
+      <path d="M713 490 h22 M724 479 v22"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="800" y="80" width="330" height="480" rx="28" fill="#ffffff" stroke="#F0DCD2" stroke-width="3"/>
+    <rect x="800" y="80" width="330" height="86" rx="28" fill="#FFF0E4"/>
+    <text x="965" y="136" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="32" font-weight="700" fill="#A85B36">4~6개월 뒤에</text>
+    <g font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="27" fill="#3A2E2A">
+      <text x="842" y="222">이유식 조리도구</text>
+      <text x="842" y="278">아기 식탁의자</text>
+      <text x="842" y="334">목욕 의자</text>
+      <text x="842" y="390">걸음마 보조기구</text>
+      <text x="842" y="446">장난감</text>
+    </g>
+    <g stroke="#A85B36" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="1062" cy="212" r="9"/>
+      <path d="M1062 222 v16 l10 6"/>
+      <circle cx="1062" cy="268" r="9"/>
+      <path d="M1062 278 v16 l10 6"/>
+      <circle cx="1062" cy="324" r="9"/>
+      <path d="M1062 334 v16 l10 6"/>
+      <circle cx="1062" cy="380" r="9"/>
+      <path d="M1062 390 v16 l10 6"/>
+      <circle cx="1062" cy="436" r="9"/>
+      <path d="M1062 446 v16 l10 6"/>
+    </g>
+  </g>
+
+  <text x="600" y="620" text-anchor="middle" font-family="-apple-system, 'Malgun Gothic', sans-serif" font-size="24" fill="#7E6E66">신생아 시기에 짧게 쓰는 물건은 중고·대여도 방법입니다</text>
+</svg>
