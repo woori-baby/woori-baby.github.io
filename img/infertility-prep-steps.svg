@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="ip1 ip2">
+  <title id="ip1">시험관·인공수정 시술 전 준비 네 단계</title>
+  <desc id="ip2">여성은 생리 시작 2~3일째 첫 방문으로 시작하고, 초음파와 호르몬 검사, 자궁난관조영술, 남편 정액검사를 합니다. 엽산 400 마이크로그램과 금연·절주로 몸을 준비하고, 무료 난임 심리상담센터에서 1인 10회까지 상담을 받을 수 있습니다. 남편 정액검사는 2~7일 금욕이 필요하고, 진단서에 적히는 정액검사는 6개월 이내 것이어야 합니다.</desc>
+  <defs>
+    <linearGradient id="ipbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF7F2"/><stop offset=".5" stop-color="#FFFDF9"/><stop offset="1" stop-color="#F3F5FD"/></linearGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif; }
+      .h { font-size: 40px; font-weight: 700; fill: #3A2E2A; }
+      .sub { font-size: 22px; fill: #7E6E66; }
+      .step { font-size: 24px; font-weight: 700; fill: #3A2E2A; }
+      .desc { font-size: 18px; fill: #6E625C; }
+      .num { font-size: 22px; font-weight: 700; fill: #8A5A46; }
+      .band-t { font-size: 23px; font-weight: 700; fill: #3A2E2A; }
+      .item { font-size: 20px; fill: #5F5650; }
+      .note { font-size: 19px; fill: #7E6E66; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#ipbg)"/>
+
+  <text class="t h" x="600" y="62" text-anchor="middle">시술 전 준비 네 단계</text>
+  <text class="t sub" x="600" y="102" text-anchor="middle">검사는 부부가 함께, 준비는 미리 — 첫 방문 날짜가 시술 일정을 정합니다</text>
+
+  <g>
+    <rect x="14" y="136" width="272" height="292" rx="22" fill="#FFFFFF" stroke="#FFD3C5" stroke-width="3"/>
+    <circle cx="150" cy="184" r="24" fill="#FFF1EC"/>
+    <text class="t num" x="150" y="192" text-anchor="middle">1</text>
+    <text class="t step" x="150" y="244" text-anchor="middle">첫 방문</text>
+    <text class="t desc" x="150" y="284" text-anchor="middle">여성은 생리 시작</text>
+    <text class="t desc" x="150" y="308" text-anchor="middle">2~3일째 내원</text>
+    <text class="t desc" x="150" y="342" text-anchor="middle">남성은 정액검사</text>
+    <text class="t desc" x="150" y="366" text-anchor="middle">날짜를 예약</text>
+  </g>
+
+  <g>
+    <rect x="314" y="136" width="272" height="292" rx="22" fill="#FFFFFF" stroke="#FFD3C5" stroke-width="3"/>
+    <circle cx="450" cy="184" r="24" fill="#FFF1EC"/>
+    <text class="t num" x="450" y="192" text-anchor="middle">2</text>
+    <text class="t step" x="450" y="244" text-anchor="middle">검사</text>
+    <text class="t desc" x="450" y="284" text-anchor="middle">초음파·호르몬</text>
+    <text class="t desc" x="450" y="308" text-anchor="middle">자궁난관조영술</text>
+    <text class="t desc" x="450" y="342" text-anchor="middle">남편 정액검사</text>
+    <text class="t desc" x="450" y="366" text-anchor="middle">기초 혈액검사</text>
+  </g>
+
+  <g>
+    <rect x="614" y="136" width="272" height="292" rx="22" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+    <circle cx="750" cy="184" r="24" fill="#EEF1FB"/>
+    <text class="t num" x="750" y="192" text-anchor="middle">3</text>
+    <text class="t step" x="750" y="244" text-anchor="middle">몸 준비</text>
+    <text class="t desc" x="750" y="284" text-anchor="middle">엽산 400 µg</text>
+    <text class="t desc" x="750" y="308" text-anchor="middle">미리 시작</text>
+    <text class="t desc" x="750" y="342" text-anchor="middle">금연·절주</text>
+    <text class="t desc" x="750" y="366" text-anchor="middle">복용 약 점검</text>
+  </g>
+
+  <g>
+    <rect x="914" y="136" width="272" height="292" rx="22" fill="#FFFFFF" stroke="#DED2F8" stroke-width="3"/>
+    <circle cx="1050" cy="184" r="24" fill="#F4EFFE"/>
+    <text class="t num" x="1050" y="192" text-anchor="middle">4</text>
+    <text class="t step" x="1050" y="244" text-anchor="middle">마음 돌봄</text>
+    <text class="t desc" x="1050" y="284" text-anchor="middle">무료 상담 10회</text>
+    <text class="t desc" x="1050" y="308" text-anchor="middle">대면·전화·화상</text>
+    <text class="t desc" x="1050" y="342" text-anchor="middle">중앙센터</text>
+    <text class="t desc" x="1050" y="366" text-anchor="middle">02-2276-2278</text>
+  </g>
+
+  <rect x="14" y="452" width="1172" height="152" rx="22" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+  <text class="t band-t" x="50" y="494">남편 검사에서 자주 걸리는 곳</text>
+  <text class="t item" x="50" y="532">· 정액검사는 2~7일 금욕 뒤 채취합니다. 사흘 안쪽이면 검사를 미룰 수 있습니다.</text>
+  <text class="t item" x="50" y="566">· 정부지원 난임진단서에 적히는 정액검사는 진단일 기준 6개월 이내 것이어야 합니다.</text>
+  <text class="t item" x="50" y="600">· 비뇨의학과 진단서만으로는 지원용 난임진단서가 나오지 않습니다. 지정 난임시술 병원에서 받으세요.</text>
+
+  <text class="t note" x="600" y="646" text-anchor="middle">아이사랑·질병관리청·중앙난임·임산부심리상담센터 안내 기준 (2026-12-14 확인)</text>
+</svg>

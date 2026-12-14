@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="ia1 ia2">
+  <title id="ia1">2026년 난임부부 시술비 지원 — 시술별 횟수와 회당 상한</title>
+  <desc id="ia2">출산당 체외수정 20회, 인공수정 5회로 모두 25회입니다. 회당 상한은 신선배아 110만 원, 동결배아 50만 원, 인공수정 30만 원이고, 실제 지원액은 본인부담금의 90%입니다. 상한과 별도로 배아동결비 30만 원, 유산방지제와 착상보조제 각 20만 원, 냉동난자 해동비 30만 원이 지원됩니다.</desc>
+  <defs>
+    <linearGradient id="iabg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F6FD"/><stop offset=".55" stop-color="#FFFDF9"/><stop offset="1" stop-color="#F7F4FC"/></linearGradient>
+    <radialGradient id="iag1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E2E6F8"/><stop offset="1" stop-color="#E2E6F8" stop-opacity="0"/></radialGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif; }
+      .h { font-size: 40px; font-weight: 700; fill: #3A2E2A; }
+      .sub { font-size: 22px; fill: #7E6E66; }
+      .name { font-size: 27px; font-weight: 700; fill: #3A2E2A; }
+      .cnt { font-size: 20px; fill: #6E625C; }
+      .amt { font-size: 44px; font-weight: 700; fill: #4F5B96; }
+      .amt2 { font-size: 22px; fill: #6E625C; }
+      .band-t { font-size: 23px; font-weight: 700; fill: #3A2E2A; }
+      .item { font-size: 21px; fill: #5F5650; }
+      .note { font-size: 19px; fill: #7E6E66; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#iabg)"/>
+  <circle cx="1090" cy="80" r="210" fill="url(#iag1)"/>
+  <circle cx="100" cy="620" r="190" fill="url(#iag1)"/>
+
+  <text class="t h" x="600" y="62" text-anchor="middle">시술별 횟수와 회당 지원 상한</text>
+  <text class="t sub" x="600" y="102" text-anchor="middle">출산당 체외수정 20회 + 인공수정 5회 = 25회 · 소득·나이 구분 없음</text>
+
+  <g>
+    <rect x="40" y="136" width="360" height="286" rx="24" fill="#FFFFFF" stroke="#C9CFF0" stroke-width="3"/>
+    <rect x="76" y="170" width="288" height="40" rx="12" fill="#EEF1FB"/>
+    <text class="t cnt" x="220" y="197" text-anchor="middle">체외수정 · 출산당 최대 20회</text>
+    <text class="t name" x="220" y="262" text-anchor="middle">신선배아</text>
+    <text class="t amt" x="220" y="336" text-anchor="middle">110만 원</text>
+    <text class="t amt2" x="220" y="372" text-anchor="middle">회당 최대 (본인부담의 90%)</text>
+  </g>
+
+  <g>
+    <rect x="420" y="136" width="360" height="286" rx="24" fill="#FFFFFF" stroke="#C9CFF0" stroke-width="3"/>
+    <rect x="456" y="170" width="288" height="40" rx="12" fill="#EEF1FB"/>
+    <text class="t cnt" x="600" y="197" text-anchor="middle">체외수정 · 신선과 합산 20회</text>
+    <text class="t name" x="600" y="262" text-anchor="middle">동결배아</text>
+    <text class="t amt" x="600" y="336" text-anchor="middle">50만 원</text>
+    <text class="t amt2" x="600" y="372" text-anchor="middle">회당 최대 (본인부담의 90%)</text>
+  </g>
+
+  <g>
+    <rect x="800" y="136" width="360" height="286" rx="24" fill="#FFFFFF" stroke="#FFD3C5" stroke-width="3"/>
+    <rect x="836" y="170" width="288" height="40" rx="12" fill="#FFF3EE"/>
+    <text class="t cnt" x="980" y="197" text-anchor="middle">인공수정 · 출산당 최대 5회</text>
+    <text class="t name" x="980" y="262" text-anchor="middle">인공수정</text>
+    <text class="t amt" x="980" y="336" text-anchor="middle" fill="#A85B44">30만 원</text>
+    <text class="t amt2" x="980" y="372" text-anchor="middle">회당 최대 (본인부담의 90%)</text>
+  </g>
+
+  <rect x="40" y="452" width="1120" height="152" rx="22" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+  <text class="t band-t" x="76" y="494">상한과 별도로 함께 지원되는 것</text>
+  <text class="t item" x="76" y="534">· 배아동결비 — 시술당 최대 30만 원 (동결과 최대 1년 보관 포함)</text>
+  <text class="t item" x="616" y="534">· 유산방지제·착상보조제 — 각 최대 20만 원</text>
+  <text class="t item" x="76" y="570">· 냉동난자 해동비 — 시술당 최대 30만 원 (2026년 1월부터 이 사업에서 지원)</text>
+  <text class="t item" x="616" y="570">· 원외처방 약제비 — 회차별 잔액이 남을 때 한도 안에서</text>
+
+  <text class="t note" x="600" y="640" text-anchor="middle">유전자검사·면역력검사·선택유산 시술비는 지원되지 않습니다. 2026년 모자보건사업 안내 기준.</text>
+</svg>

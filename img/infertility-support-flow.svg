@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="if1 if2">
+  <title id="if1">난임부부 시술비 지원 — 진단서부터 지급까지 다섯 단계</title>
+  <desc id="if2">지정 병원에서 난임진단서를 받고, 정부24나 e보건소, 보건소에서 신청해 지원결정통지서를 받습니다. 통지서 유효기간 6개월 안에 지정 병원에 제출하고 시술을 받은 뒤, 시술이 끝나면 병원이 보건소에 청구해 지원금이 지급됩니다. 통지서 발급일 이전 비용은 소급 지원되지 않고, 시술 회차마다 새로 신청해야 합니다.</desc>
+  <defs>
+    <linearGradient id="ifbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F6FD"/><stop offset=".55" stop-color="#FFFDF9"/><stop offset="1" stop-color="#F6F1FF"/></linearGradient>
+    <radialGradient id="ifg1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E2E6F8"/><stop offset="1" stop-color="#E2E6F8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ifg2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE3D8"/><stop offset="1" stop-color="#FFE3D8" stop-opacity="0"/></radialGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif; }
+      .h { font-size: 40px; font-weight: 700; fill: #3A2E2A; }
+      .sub { font-size: 22px; fill: #7E6E66; }
+      .step { font-size: 23px; font-weight: 700; fill: #3A2E2A; }
+      .desc { font-size: 18px; fill: #6E625C; }
+      .num { font-size: 22px; font-weight: 700; fill: #4F5B96; }
+      .note-t { font-size: 21px; font-weight: 700; fill: #4F5B96; }
+      .note { font-size: 19px; fill: #6E625C; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#ifbg)"/>
+  <circle cx="1080" cy="90" r="200" fill="url(#ifg1)"/>
+  <circle cx="120" cy="600" r="200" fill="url(#ifg2)"/>
+
+  <text class="t h" x="600" y="62" text-anchor="middle">신청부터 지급까지 다섯 단계</text>
+  <text class="t sub" x="600" y="102" text-anchor="middle">시술 회차마다 신청합니다 · 통지서를 받은 뒤에 시작해야 지원됩니다</text>
+
+  <g>
+    <rect x="39" y="150" width="210" height="252" rx="20" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+    <circle cx="144" cy="196" r="24" fill="#EEF1FB"/>
+    <text class="t num" x="144" y="204" text-anchor="middle">1</text>
+    <text class="t step" x="144" y="256" text-anchor="middle">난임진단서</text>
+    <text class="t step" x="144" y="284" text-anchor="middle">받기</text>
+    <text class="t desc" x="144" y="320" text-anchor="middle">정부지정 난임시술</text>
+    <text class="t desc" x="144" y="344" text-anchor="middle">의료기관 의사 발급</text>
+    <text class="t desc" x="144" y="368" text-anchor="middle">정액검사 6개월 이내</text>
+  </g>
+
+  <g>
+    <rect x="267" y="150" width="210" height="252" rx="20" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+    <circle cx="372" cy="196" r="24" fill="#EEF1FB"/>
+    <text class="t num" x="372" y="204" text-anchor="middle">2</text>
+    <text class="t step" x="372" y="256" text-anchor="middle">보건소에</text>
+    <text class="t step" x="372" y="284" text-anchor="middle">신청</text>
+    <text class="t desc" x="372" y="320" text-anchor="middle">정부24 · e보건소</text>
+    <text class="t desc" x="372" y="344" text-anchor="middle">또는 주소지 보건소</text>
+    <text class="t desc" x="372" y="368" text-anchor="middle">배우자 동의 필요</text>
+  </g>
+
+  <g>
+    <rect x="495" y="150" width="210" height="252" rx="20" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+    <circle cx="600" cy="196" r="24" fill="#EEF1FB"/>
+    <text class="t num" x="600" y="204" text-anchor="middle">3</text>
+    <text class="t step" x="600" y="256" text-anchor="middle">지원결정</text>
+    <text class="t step" x="600" y="284" text-anchor="middle">통지서</text>
+    <text class="t desc" x="600" y="320" text-anchor="middle">유효기간 6개월</text>
+    <text class="t desc" x="600" y="344" text-anchor="middle">발급까지 1~2일</text>
+    <text class="t desc" x="600" y="368" text-anchor="middle">본인이 출력</text>
+  </g>
+
+  <g>
+    <rect x="723" y="150" width="210" height="252" rx="20" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+    <circle cx="828" cy="196" r="24" fill="#EEF1FB"/>
+    <text class="t num" x="828" y="204" text-anchor="middle">4</text>
+    <text class="t step" x="828" y="256" text-anchor="middle">병원에 내고</text>
+    <text class="t step" x="828" y="284" text-anchor="middle">시술</text>
+    <text class="t desc" x="828" y="320" text-anchor="middle">건강보험 본인부담</text>
+    <text class="t desc" x="828" y="344" text-anchor="middle">30% + 비급여</text>
+    <text class="t desc" x="828" y="368" text-anchor="middle">통지서는 매 회차 제출</text>
+  </g>
+
+  <g>
+    <rect x="951" y="150" width="210" height="252" rx="20" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+    <circle cx="1056" cy="196" r="24" fill="#EEF1FB"/>
+    <text class="t num" x="1056" y="204" text-anchor="middle">5</text>
+    <text class="t step" x="1056" y="256" text-anchor="middle">청구하고</text>
+    <text class="t step" x="1056" y="284" text-anchor="middle">지급</text>
+    <text class="t desc" x="1056" y="320" text-anchor="middle">시술이 끝나면</text>
+    <text class="t desc" x="1056" y="344" text-anchor="middle">병원이 보건소에 청구</text>
+    <text class="t desc" x="1056" y="368" text-anchor="middle">한도 안에서 지급</text>
+  </g>
+
+  <g fill="none" stroke="#B9BFE0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M252 276l8-9M252 276l8 9"/>
+    <path d="M480 276l8-9M480 276l8 9"/>
+    <path d="M708 276l8-9M708 276l8 9"/>
+    <path d="M936 276l8-9M936 276l8 9"/>
+  </g>
+
+  <rect x="39" y="436" width="1122" height="164" rx="22" fill="#FFFFFF" stroke="#D9DEF3" stroke-width="3"/>
+  <text class="t note-t" x="76" y="482">꼭 기억할 세 가지</text>
+  <text class="t note" x="76" y="522">· 통지서 발급일 이전에 낸 시술비는 소급 지원되지 않습니다. 시술이 시작되기 전에 신청하세요.</text>
+  <text class="t note" x="76" y="556">· 체외수정·인공수정 모두 회차마다 새로 신청합니다. 1회 신청은 시술 1회 지원입니다.</text>
+  <text class="t note" x="76" y="590">· 통지서를 받은 뒤 6개월 안에 시술을 시작해야 합니다. 지나면 자격을 다시 확인해 재발급받습니다.</text>
+
+  <text class="t note" x="600" y="646" text-anchor="middle">2026년 모자보건사업 안내 · e보건소 난임부부 시술비 지원사업 기준 (2026-12-14 확인)</text>
+</svg>

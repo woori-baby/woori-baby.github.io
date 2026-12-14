@@ -1715,3 +1715,23 @@ body.page-pre h2::after { background: linear-gradient(90deg, #E07FA8, #FFF1F6); 
   }
   .site-nav a { white-space: nowrap; }
 }
+
+/* ==========================================================================
+   2026-12-14 '난임' 카테고리 — 라일락·페리윙클
+   - 기존 tone-* / page-* 와 같은 방식으로 색만 덧입힙니다.
+   - 상단 메뉴가 8개가 되어도 375px 에서 넘치지 않게 줄바꿈으로 처리합니다.
+   ========================================================================== */
+.tone-infertility {
+  --t-bg: #F1F3FC;
+  --t-line: #D7DCF3;
+  --t-ink: #4F5B96;
+  --t-icon: url("img/icons/icon-infertility.svg");
+}
+body.page-infertility {
+  --accent: #8C93CC;
+  --accent-dark: #4F5B96;
+  --accent-soft: #F1F3FC;
+  --accent-line: #D7DCF3;
+}
+body.page-infertility h2::before { background-image: url("img/icons/icon-infertility.svg"); }
+body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F1F3FC); }
