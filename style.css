@@ -1735,3 +1735,42 @@ body.page-infertility {
 }
 body.page-infertility h2::before { background-image: url("img/icons/icon-infertility.svg"); }
 body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F1F3FC); }
+
+/* ==========================================================================
+   2026-12-14 후기·질문 페이지 — 구글 폼 삽입 틀
+   - 폼은 iframe 으로 넣고, 감싸는 틀만 사이트 파스텔 톤에 맞춥니다.
+   - 좁은 화면에서는 폼이 세로로 길어져 높이만 조금 늘립니다.
+   ========================================================================== */
+.form-embed {
+  margin: 18px 0 0;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.form-embed iframe {
+  display: block;
+  width: 100%;
+  height: 1200px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+.form-fallback {
+  margin: 22px 0 0;
+  padding: 18px 20px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-sm);
+}
+.form-fallback p { margin: 0; }
+.form-fallback .actions { margin-top: 14px; }
+.form-fallback .small { margin-top: 10px; word-break: break-all; }
+
+@media (max-width: 520px) {
+  .form-embed { padding: 4px; border-radius: 16px; }
+  .form-embed iframe { height: 1500px; }
+  .form-fallback { padding: 15px 16px; }
+}
