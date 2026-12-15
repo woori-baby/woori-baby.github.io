@@ -1785,3 +1785,27 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
   .site-nav ul { gap: 4px 12px; }
   .site-nav a { padding: 5px 10px; }
 }
+
+/* ==========================================================================
+   2026-12-15 제품 실사용 후기 — 세로 사진 배치
+   - 휴대폰으로 찍은 세로 사진은 본문 폭만큼 늘리면 화면을 다 차지해, 좁게 가운데 둡니다.
+   - 앞면·뒷면이나 두 제품의 제형처럼 나란히 볼 사진은 .photo-pair 로 두 칸에 놓습니다.
+     좁은 화면(≤560px)에서는 한 칸씩 위아래로 쌓입니다.
+   ========================================================================== */
+.figure--photo {
+  max-width: 460px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto 24px;
+}
+.photo-pair .figure { margin: 0; }
+.photo-pair .figure figcaption { font-size: .8rem; }
+@media (max-width: 560px) {
+  .photo-pair { grid-template-columns: 1fr; gap: 20px; }
+}
