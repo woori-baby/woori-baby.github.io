@@ -36,6 +36,10 @@
 
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+/* 사진을 상품 링크로 감쌀 때 링크 상자 때문에 사진 아래 여백이 생기지 않도록 (이 페이지만) */
+.figure a { display: block; }
+</style>
 <!-- Google 애널리틱스(GA4) - 실시간 방문자와 유입 경로 확인 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GQJXMJPHHF"></script>
 <script>
@@ -95,12 +99,16 @@ gtag('config', 'G-GQJXMJPHHF');
       </p>
 
       <figure class="figure figure--photo">
-        <picture>
-          <source srcset="img/illiyoon-two-bottles.webp" type="image/webp">
-          <img src="img/illiyoon-two-bottles.jpg" width="900" height="1200" alt="욕실 선반 위에 나란히 놓인 일리윤 세라마이드 아토 6.0 탑투토 워시와 세라마이드 아토 버블워시 앤 샴푸. 왼쪽이 8 FREE 표기가 있는 액체형, 오른쪽이 10 FREE 표기가 있는 거품형" fetchpriority="high">
-        </picture>
+        <a href="#buy">
+          <picture>
+            <source srcset="img/illiyoon-two-bottles.webp" type="image/webp">
+            <img src="img/illiyoon-two-bottles.jpg" width="900" height="1200" alt="욕실 선반 위에 나란히 놓인 일리윤 세라마이드 아토 6.0 탑투토 워시와 세라마이드 아토 버블워시 앤 샴푸. 왼쪽이 8 FREE 표기가 있는 액체형, 오른쪽이 10 FREE 표기가 있는 거품형" fetchpriority="high">
+          </picture>
+        </a>
         <figcaption>지금 우리 집 욕실에 나란히 서 있는 두 병이에요. 왼쪽이 액체형 6.0 탑투토 워시(1,000ml), 오른쪽이 거품형 버블워시 앤 샴푸(900ml)예요. 이름도 비슷하고 병 색도 똑같아서 저도 처음엔 자주 헷갈렸어요.</figcaption>
       </figure>
+
+      <p class="small">사진을 누르면 쿠팡 상품 페이지로 이동해요. 맨 위 두 병 사진은 아래 구매 버튼 자리로 이동합니다.</p>
 
       <h2>입덧이 시작되면 냄새부터 힘들어지더라고요</h2>
       <p>
@@ -124,17 +132,21 @@ gtag('config', 'G-GQJXMJPHHF');
 
       <div class="photo-pair">
         <figure class="figure">
-          <picture>
-            <source srcset="img/illiyoon-bubble-front.webp" type="image/webp">
-            <img src="img/illiyoon-bubble-front.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 버블워시 앤 샴푸 병 앞면. 민감 &amp; 건조 피부용, Fragrance Free, 10 FREE 표기" loading="lazy">
-          </picture>
+          <a href="https://link.coupang.com/a/juWtGlGETY" target="_blank" rel="sponsored noopener noreferrer">
+            <picture>
+              <source srcset="img/illiyoon-bubble-front.webp" type="image/webp">
+              <img src="img/illiyoon-bubble-front.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 버블워시 앤 샴푸 병 앞면. 민감 &amp; 건조 피부용, Fragrance Free, 10 FREE 표기" loading="lazy">
+            </picture>
+          </a>
           <figcaption>앞면엔 Fragrance Free, 10 FREE라고 적혀 있어요. 민감 &amp; 건조 피부용이라고도 하고요.</figcaption>
         </figure>
         <figure class="figure">
-          <picture>
-            <source srcset="img/illiyoon-bubble-label.webp" type="image/webp">
-            <img src="img/illiyoon-bubble-label.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 버블워시 앤 샴푸 병 뒷면 라벨. 900ml, 페이스&amp;바디&amp;헤어 겸용, 민감성 두피 테스트 완료, 안자극 대체 테스트 완료, 알러지 테스트 완료, 10 FREE 성분 목록" loading="lazy">
-          </picture>
+          <a href="https://link.coupang.com/a/juWtGlGETY" target="_blank" rel="sponsored noopener noreferrer">
+            <picture>
+              <source srcset="img/illiyoon-bubble-label.webp" type="image/webp">
+              <img src="img/illiyoon-bubble-label.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 버블워시 앤 샴푸 병 뒷면 라벨. 900ml, 페이스&amp;바디&amp;헤어 겸용, 민감성 두피 테스트 완료, 안자극 대체 테스트 완료, 알러지 테스트 완료, 10 FREE 성분 목록" loading="lazy">
+            </picture>
+          </a>
           <figcaption>뒷면에는 900ml, 얼굴·몸·머리 겸용 표기와 두피·눈 자극 테스트 항목이 같이 적혀 있어요.</figcaption>
         </figure>
       </div>
@@ -153,17 +165,21 @@ gtag('config', 'G-GQJXMJPHHF');
 
       <div class="photo-pair">
         <figure class="figure">
-          <picture>
-            <source srcset="img/illiyoon-toptotoe-front.webp" type="image/webp">
-            <img src="img/illiyoon-toptotoe-front.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 6.0 탑투토 워시 병 앞면. 파란 라벨에 정상 피부용, Ceramide Skin Complex, Fragrance Free, 8 FREE 표기" loading="lazy">
-          </picture>
+          <a href="https://link.coupang.com/a/juWi4WasOi" target="_blank" rel="sponsored noopener noreferrer">
+            <picture>
+              <source srcset="img/illiyoon-toptotoe-front.webp" type="image/webp">
+              <img src="img/illiyoon-toptotoe-front.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 6.0 탑투토 워시 병 앞면. 파란 라벨에 정상 피부용, Ceramide Skin Complex, Fragrance Free, 8 FREE 표기" loading="lazy">
+            </picture>
+          </a>
           <figcaption>탑투토 워시 앞면. 여기도 Fragrance Free가 큼직하게 적혀 있어요.</figcaption>
         </figure>
         <figure class="figure">
-          <picture>
-            <source srcset="img/illiyoon-toptotoe-label.webp" type="image/webp">
-            <img src="img/illiyoon-toptotoe-label.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 6.0 탑투토 워시 병 뒷면 라벨. 1,000ml, pH 약산성, 피부과 테스트 완료, 알러지 테스트 완료, 안자극 대체 테스트 완료, 8 FREE 성분 목록" loading="lazy">
-          </picture>
+          <a href="https://link.coupang.com/a/juWi4WasOi" target="_blank" rel="sponsored noopener noreferrer">
+            <picture>
+              <source srcset="img/illiyoon-toptotoe-label.webp" type="image/webp">
+              <img src="img/illiyoon-toptotoe-label.jpg" width="900" height="1200" alt="일리윤 세라마이드 아토 6.0 탑투토 워시 병 뒷면 라벨. 1,000ml, pH 약산성, 피부과 테스트 완료, 알러지 테스트 완료, 안자극 대체 테스트 완료, 8 FREE 성분 목록" loading="lazy">
+            </picture>
+          </a>
           <figcaption>뒷면에는 1,000ml, pH 약산성 표기와 8 FREE 목록이 적혀 있어요.</figcaption>
         </figure>
       </div>
@@ -192,17 +208,21 @@ gtag('config', 'G-GQJXMJPHHF');
 
       <div class="photo-pair">
         <figure class="figure">
-          <picture>
-            <source srcset="img/illiyoon-toptotoe-texture.webp" type="image/webp">
-            <img src="img/illiyoon-toptotoe-texture.jpg" width="900" height="1200" alt="손바닥에 덜어 낸 일리윤 6.0 탑투토 워시의 투명한 액체 젤 제형" loading="lazy">
-          </picture>
+          <a href="https://link.coupang.com/a/juWi4WasOi" target="_blank" rel="sponsored noopener noreferrer">
+            <picture>
+              <source srcset="img/illiyoon-toptotoe-texture.webp" type="image/webp">
+              <img src="img/illiyoon-toptotoe-texture.jpg" width="900" height="1200" alt="손바닥에 덜어 낸 일리윤 6.0 탑투토 워시의 투명한 액체 젤 제형" loading="lazy">
+            </picture>
+          </a>
           <figcaption>탑투토 워시는 투명한 젤이 한 줄로 떨어져요. 손에 덜어 물 묻혀 거품을 내야 해요.</figcaption>
         </figure>
         <figure class="figure">
-          <picture>
-            <source srcset="img/illiyoon-bubble-foam.webp" type="image/webp">
-            <img src="img/illiyoon-bubble-foam.jpg" width="900" height="1200" alt="손바닥에 수북하게 올라온 일리윤 버블워시 앤 샴푸의 흰 거품" loading="lazy">
-          </picture>
+          <a href="https://link.coupang.com/a/juWtGlGETY" target="_blank" rel="sponsored noopener noreferrer">
+            <picture>
+              <source srcset="img/illiyoon-bubble-foam.webp" type="image/webp">
+              <img src="img/illiyoon-bubble-foam.jpg" width="900" height="1200" alt="손바닥에 수북하게 올라온 일리윤 버블워시 앤 샴푸의 흰 거품" loading="lazy">
+            </picture>
+          </a>
           <figcaption>버블워시는 누르면 바로 이만큼 나와요. 손이 덜 가는 건 확실히 이쪽이에요.</figcaption>
         </figure>
       </div>
@@ -252,7 +272,7 @@ gtag('config', 'G-GQJXMJPHHF');
         아기가 태어나면 아기 제품은 따로 사려고요.
       </p>
 
-      <div class="actions">
+      <div class="actions" id="buy">
         <a class="btn" href="https://link.coupang.com/a/juWi4WasOi" rel="sponsored noopener noreferrer" target="_blank">6.0 탑투토 워시 1L 보러가기</a>
         <a class="btn btn--ghost" href="https://link.coupang.com/a/juWtGlGETY" rel="sponsored noopener noreferrer" target="_blank">버블워시 앤 샴푸 900ml 보러가기</a>
       </div>
