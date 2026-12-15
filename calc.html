@@ -19,6 +19,14 @@
 
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- Google 애널리틱스(GA4) - 실시간 방문자와 유입 경로 확인 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GQJXMJPHHF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-GQJXMJPHHF');
+</script>
 </head>
 <body class="page-calc">
 <a class="skip-link" href="#main">본문으로 바로 가기</a>
@@ -518,20 +526,6 @@ form.addEventListener('input', render);
 render();
 </script>
 
-<!--
-  [구글 애널리틱스(GA4) 자리]
-  GA4 속성을 만들면 받는 측정 ID(G-XXXXXXXXXX)를 아래 스크립트 두 곳에 넣고,
-  이 안내를 감싸고 있는 주석 기호를 지워 스크립트가 실행되게 해 주세요.
-  주석 기호를 지우기 전에는 아무것도 전송하지 않습니다.
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
--->
 <!-- 방문자 수 집계: abacus 카운터 (페이지별 + 전체) -->
 <script>
 (function(){try{
