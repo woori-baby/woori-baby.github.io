@@ -7,8 +7,8 @@
 
 :root {
   /* 2026-12-14 파스텔 팔레트 — 크림 아이보리 바탕에 따뜻한 살구·민트·라벤더 */
-  --bg: #FFFDF9;
-  --bg-soft: #FDF6F0;
+  --bg: #FFFFFF;
+  --bg-soft: #F7F8F8;
   --ink: #3A2E2A;
   --ink-soft: #5A4A44;
   --muted: #7E6E66;
@@ -1115,12 +1115,8 @@ fieldset.form-field > legend {
 ::selection { background: #FFE0D5; color: #3A2E2A; }
 
 body {
+  /* 2026-12-16 배경 흰색 요청 — 파스텔 그라데이션 워시 제거 */
   background-color: var(--bg);
-  background-image:
-    radial-gradient(760px 420px at 6% -6%, #FFE9E0 0%, rgba(255, 233, 224, 0) 60%),
-    radial-gradient(700px 400px at 98% 2%, #E7F3FF 0%, rgba(231, 243, 255, 0) 56%),
-    radial-gradient(820px 480px at 50% 104%, #E9F7F3 0%, rgba(233, 247, 243, 0) 58%);
-  background-repeat: no-repeat;
 }
 
 /* ---------- 헤더 ---------- */
