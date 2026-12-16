@@ -2027,3 +2027,292 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
   color: var(--accent-dark);
   font-weight: 700;
 }
+
+/* ==========================================================================
+   2026-12-16 가독성 개편 — 눈이 편한 본문 (성진님 요청)
+   - 위쪽 기존 규칙은 그대로 두고, 이 절에서 필요한 것만 덮어씁니다.
+   - 방향: 여백 넉넉하게, 글씨 크고 줄 간격 넓게, 색은 순흑 대신 따뜻한 먹색.
+   - 다크 모드 자동 반전 없음(color-scheme: light), 애니메이션 없음.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;        /* 안드로이드 크롬의 '자동 어둡게' 반전을 막습니다 */
+  --ink-body: #33302E;        /* 본문 글자색 — 순흑(#000) 대신 따뜻한 먹색 */
+  --read-max: 720px;          /* 본문 텍스트가 넘지 않을 폭 */
+}
+
+/* ---------- (1) 본문 타이포그래피 ---------- */
+html {
+  font-size: 16.8px;          /* 모바일 본문 16.5~17px */
+}
+@media (min-width: 760px) {
+  html { font-size: 17.4px; } /* 데스크톱 본문 17~18px */
+}
+body {
+  color: var(--ink-body);
+  font-size: 1rem;
+  line-height: 1.86;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+@media (min-width: 760px) {
+  body { font-size: 17.4px; } /* 데스크톱 17~18px */
+}
+
+h1, h2, h3, h4 { color: var(--ink); letter-spacing: -0.015em; }
+h1 {
+  font-size: 1.68rem;
+  line-height: 1.42;
+  margin-bottom: .7em;
+}
+h2 {
+  margin-top: 2.2em;          /* 소제목 위는 넉넉하게 */
+  margin-bottom: .8em;
+  padding-bottom: .34em;
+  font-size: 1.42rem;
+  line-height: 1.52;
+  color: var(--accent-dark);
+  scroll-margin-top: 24px;    /* 목차 링크로 들어올 때 제목이 붙지 않게 */
+}
+/* 이미 있던 밑줄 막대를 조금 길고 둥글게 (아이콘 ::before 는 기존 그대로) */
+h2::after {
+  width: 58px;
+  height: 5px;
+  margin-top: .46em;
+}
+h3 {
+  margin-top: 1.9em;
+  margin-bottom: .55em;
+  font-size: 1.09rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+h4 { margin-top: 1.6em; font-size: 1rem; }
+
+p { margin: 0 0 1.2em; }      /* 문단 사이 1.2em */
+
+/* 글 도입부 리드 문단은 조금 크고 부드럽게 */
+.hero__lead {
+  font-size: 1.03rem;
+  line-height: 1.9;
+  color: var(--ink-soft);
+}
+
+a {
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+main a:hover { text-decoration-thickness: 2px; }
+
+small, .small { font-size: .84rem; line-height: 1.72; }
+
+/* ---------- (2) 목록 ---------- */
+article ul,
+article ol { margin: 0 0 1.25em; padding-left: 1.35em; }
+article li { margin-bottom: .5em; }
+article li > ul,
+article li > ol { margin-top: .5em; }
+/* 목록 기호는 작은 점·번호로, 색만 살짝 (기존 메뉴 목록은 list-style:none 이라 영향 없음) */
+article ul > li::marker { color: var(--accent); font-size: .92em; }
+article ol > li::marker { color: var(--accent-dark); font-weight: 700; }
+
+/* ---------- (3) 표 ---------- */
+table {
+  font-size: .89rem;          /* 15px 안팎 */
+  line-height: 1.72;
+}
+th, td { padding: 13px 16px; }
+thead th {
+  padding-top: 14px;
+  padding-bottom: 14px;
+  background: var(--accent-soft);   /* 연한 파스텔 헤더 */
+  color: var(--accent-dark);
+  font-size: .84rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+tbody th { font-weight: 700; }
+tbody tr + tr th,
+tbody tr + tr td { border-top: 1px solid #F6E7DE; }
+tbody tr:hover { background: #FFF9F4; }
+caption {
+  padding: 13px 16px;
+  line-height: 1.68;
+  background: #FFFBF7;
+}
+.table-wrap {
+  border-radius: 16px;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.table-wrap > table { margin: 0; }
+
+/* 표를 카드처럼 바꾸는 좁은 화면(.grant-table)에서 캡션이 좁은 세로 칸으로 깨지던 문제 */
+@media (max-width: 640px) {
+  .grant-table caption {
+    display: block;
+    width: 100%;
+  }
+}
+/* 화면 낭독기 전용 캡션은 caption 이라 display:table-caption 이 되어 width:1px 이 먹지 않습니다 */
+caption.sr-only {
+  display: block;
+  width: 1px;
+  height: 1px;
+}
+
+/* 4열이 넘는 표는 좁은 화면에서 칸이 눌리지 않게 최소 폭을 주고 옆으로 넘겨 봅니다 */
+@media (max-width: 720px) {
+  .table-wrap > table.table--wide:not(.grant-table) { min-width: 560px; }
+}
+
+/* 표가 넓어 좁은 화면에서 옆으로 넘겨야 할 때의 한 줄 안내 (넓은 화면에서는 숨김) */
+.table-hint {
+  display: none;
+  margin: -4px 0 20px;
+  padding-left: 2px;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.6;
+}
+@media (max-width: 720px) {
+  .table-hint { display: block; }
+}
+
+/* ---------- (4) 안내·강조 박스 ---------- */
+.note {
+  margin: 22px 0;
+  padding: 16px 18px;
+  border-left-width: 4px;
+  border-radius: var(--radius-sm);
+  font-size: .96rem;
+  line-height: 1.82;
+}
+.note__title { margin-bottom: .5em; font-size: 1rem; }
+.card,
+.gear__item { border-radius: 18px; }
+
+/* 핵심 숫자 요약 카드(허브 페이지) — 부드러운 바탕, 작은 점 */
+.summary {
+  gap: 9px;
+  margin: 4px 0 26px;
+}
+.summary li {
+  padding: 13px 16px 13px 34px;
+  position: relative;
+  border: 1px solid #F6E4DA;
+  border-radius: 14px;
+  background: #FFF9F5;
+  font-size: .95rem;
+  line-height: 1.78;
+}
+.summary li::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 1.16em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.summary b { color: var(--accent-dark); }
+
+/* ---------- (5) 이미지 ---------- */
+.figure { margin: 26px 0 24px; }
+.figure img {
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(150, 110, 95, .07), 0 12px 26px rgba(150, 110, 95, .10);
+  background: var(--bg-soft);
+}
+.figure figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.66;
+}
+.page-banner img { border-radius: 16px; }
+.hero__figure img { border-radius: 18px; border: 0; }
+
+/* ---------- (6) 글 상단 「한눈에 보기」 ---------- */
+.keypoints {
+  margin: 4px 0 28px;
+  padding: 18px 20px 18px;
+  border: 1px solid var(--accent-line);
+  border-radius: 18px;
+  background: linear-gradient(180deg, #FFF9F5 0%, #FFFDFB 100%);
+  box-shadow: 0 2px 6px rgba(150, 110, 95, .06);
+}
+.keypoints__title {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 4px 13px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+.keypoints ul {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.keypoints li {
+  position: relative;
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: .97rem;
+  line-height: 1.78;
+}
+.keypoints li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.keypoints b { color: var(--accent-dark); }
+.keypoints > :last-child { margin-bottom: 0; }
+
+/* ---------- (7) 좁은 화면 보정 ---------- */
+@media (max-width: 520px) {
+  body { font-size: 16.6px; }
+  h1 { font-size: 1.42rem; }
+  h2 { font-size: 1.28rem; margin-top: 1.9em; }
+  h3 { font-size: 1.05rem; }
+  .keypoints { padding: 16px 16px 14px; }
+  .keypoints li { font-size: .95rem; }
+  .summary li { padding: 12px 14px 12px 30px; }
+  .summary li::before { left: 13px; }
+  /* 손가락으로 누르는 영역 44px 이상 */
+  .site-nav a { min-height: 44px; }
+  .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .catlist a { padding-top: 13px; padding-bottom: 13px; }
+  .figure { margin: 22px 0 20px; }
+}
+
+/* 터치 기기에서 누르는 영역을 넉넉하게 */
+@media (hover: none) {
+  .crumbs a { padding: 8px 4px; }
+}
+
+/* 인쇄할 때는 강조 바·그림자 없이 담백하게 */
+@media print {
+  body { font-size: 11pt; line-height: 1.7; color: #000; }
+  h2 { color: #000; }
+  h2::before { display: none; }
+  .figure img,
+  .table-wrap { box-shadow: none; }
+}
