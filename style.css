@@ -2607,3 +2607,129 @@ caption.sr-only {
   .card--cta__icon { width: 48px; height: 48px; margin-top: 2px; }
   .card--cta__icon img { width: 30px; height: 30px; }
 }
+
+/* ==========================================================================
+   2026-12-16 글 하단 추천 박스 — 「함께 보면 좋은 글」 + 내 지원금 계산기
+   - 상세 글 본문 끝(푸터 위)에 붙는 카드입니다. 접기(details)는 쓰지 않습니다.
+   - 계산기 결과 아래 「다음에 할 일」 카드도 같은 모양(.related)을 씁니다.
+   ========================================================================== */
+.related {
+  margin: 34px 0 0;
+  padding: 20px 20px 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(180deg, #FFFDFB 0%, #FFF6F1 100%);
+  box-shadow: 0 1px 2px rgba(184, 124, 102, .05), 0 8px 20px rgba(184, 124, 102, .07);
+}
+.related--next { margin: 30px 0 34px; }
+.related__title {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 4px 13px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+.related__list { margin: 0; padding: 0; list-style: none; }
+.related__list li { margin: 0; }
+.related__list li + li { border-top: 1px solid var(--line); }
+.related__list a {
+  position: relative;
+  display: block;
+  padding: 13px 30px 13px 2px;
+  color: var(--ink);
+  font-size: .99rem;
+  font-weight: 700;
+  line-height: 1.62;
+  text-decoration: none;
+}
+.related__list a::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-weight: 700;
+}
+.related__list a:hover,
+.related__list a:focus-visible { color: var(--accent-dark); text-decoration: underline; }
+.related__desc {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: .87rem;
+  font-weight: 400;
+  line-height: 1.68;
+  letter-spacing: 0;
+}
+.related__calc {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 16px;
+  padding: 13px 15px;
+  border: 1px solid var(--accent-line);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #FFF7F3 0%, #FFE7DC 100%);
+  color: var(--accent-dark);
+  text-decoration: none;
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.related__calc:hover,
+.related__calc:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(190, 120, 96, .16);
+  text-decoration: none;
+}
+.related__calc-icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(214, 142, 120, .18);
+}
+.related__calc-icon img { display: block; width: 26px; height: 26px; }
+.related__calc-body { flex: 1; min-width: 0; }
+.related__calc-label {
+  display: block;
+  color: var(--accent-dark);
+  font-size: .98rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.related__calc-desc {
+  display: block;
+  margin-top: 2px;
+  color: #7A5A4E;
+  font-size: .85rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+.related__calc-go {
+  flex: 0 0 auto;
+  color: var(--accent-dark);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+}
+@media (max-width: 520px) {
+  .related { margin-top: 28px; padding: 17px 15px 15px; }
+  .related--next { margin: 26px 0 30px; }
+  .related__list a { padding: 12px 26px 12px 1px; font-size: .97rem; }
+  .related__calc { gap: 11px; padding: 12px 13px; }
+  .related__calc-icon { width: 38px; height: 38px; }
+  .related__calc-icon img { width: 22px; height: 22px; }
+}
+@media print {
+  .related { break-inside: avoid; }
+}
