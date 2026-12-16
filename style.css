@@ -8,7 +8,7 @@
 :root {
   /* 2026-12-14 파스텔 팔레트 — 크림 아이보리 바탕에 따뜻한 살구·민트·라벤더 */
   --bg: #FFFFFF;
-  --bg-soft: #F7F8F8;
+  --bg-soft: #FCFCFC;   /* 2026-12-16: 회색 기운 걷어내기 — 흰 바탕에 가깝게 */
   --ink: #3A2E2A;
   --ink-soft: #5A4A44;
   --muted: #7E6E66;
@@ -166,6 +166,10 @@ main { display: block; padding: 26px 0 56px; }
   text-decoration: none;
   letter-spacing: -.01em;
 }
+.brand {
+  flex: 0 0 auto;
+  white-space: nowrap;   /* 2026-12-16: 메뉴가 10개가 되어도 사이트 이름이 두 줄로 끊기지 않게 */
+}
 .brand:hover { color: var(--accent-dark); }
 .brand__mark {
   display: inline-flex;
@@ -286,7 +290,7 @@ tbody th {
   font-weight: 700;
   color: var(--ink);
 }
-tbody tr:hover { background: #fbfdfc; }
+tbody tr:hover { background: #FFFBF7; }
 
 .grant-table tbody th { width: 30%; }
 .grant-table .amount { white-space: normal; }
@@ -304,7 +308,7 @@ tbody tr:hover { background: #fbfdfc; }
   vertical-align: 1px;
 }
 .badge--verified { background: var(--accent-soft); color: var(--accent-dark); }
-.badge--soon { background: #eef0ef; color: var(--muted); }
+.badge--soon { background: #F7F4F1; color: var(--muted); }
 .badge--plan { background: var(--warn-soft); color: var(--warn); }
 
 /* ---------- 카드·안내 박스 ---------- */
@@ -373,12 +377,12 @@ tbody tr:hover { background: #fbfdfc; }
 }
 .btn--ghost:hover { background: var(--accent-soft); color: var(--accent-dark); }
 .btn--disabled {
-  background: #eef0ef;
+  background: #F7F4F1;
   border-color: var(--line-strong);
   color: var(--muted);
   cursor: default;
 }
-.btn--disabled:hover { background: #eef0ef; border-color: var(--line-strong); color: var(--muted); }
+.btn--disabled:hover { background: #F7F4F1; border-color: var(--line-strong); color: var(--muted); }
 
 .actions {
   display: flex;
@@ -700,7 +704,7 @@ tbody tr:hover { background: #fbfdfc; }
   font-size: .76rem;
   font-weight: 700;
 }
-.gear__need--opt { background: #eef0ef; color: var(--muted); }
+.gear__need--opt { background: #F7F4F1; color: var(--muted); }
 
 /* 제휴 링크 자리 — 지금은 링크 없이 안내만 표시합니다 */
 .affiliate-slot {
@@ -1067,7 +1071,7 @@ fieldset.form-field > legend {
 
   .grant-table tr {
     padding: 6px 14px 10px;
-    border-bottom: 8px solid var(--bg-soft);
+    border-bottom: 8px solid #FFF6F1;   /* 2026-12-16: 회색 띠 대신 옅은 살구 띠 */
   }
   .grant-table tr:last-child { border-bottom: 0; }
   .grant-table th,
@@ -1941,7 +1945,7 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
   padding: 14px 16px 4px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-soft) 100%);
+  background: #FFFFFF;
   box-shadow: var(--shadow);
 }
 .catlist__title {
@@ -2311,4 +2315,295 @@ caption.sr-only {
   h2::before { display: none; }
   .figure img,
   .table-wrap { box-shadow: none; }
+}
+
+/* ==========================================================================
+   2026-12-16 홈 사진 중심 개편
+   - 첫 화면(히어로)은 따뜻한 가족 사진을 크게. 모바일에서는 화면 폭을 꽉 채우고
+     글은 사진 아래에 짧게 둡니다.
+   - 전체 목차(quickcat)·글 목록(cat-card)·대표 글(feature-card)은 사진이 먼저
+     보이도록 카드 위쪽에 대표 사진을 크게 넣습니다.
+   - 사진이 없는 칸(지원금 계산기)은 기존 색조(tone-*)와 아이콘 SVG 로 채웁니다.
+   - 흰 배경(--bg)과 크림·파스텔 팔레트, 시스템 폰트 원칙은 그대로입니다.
+   ========================================================================== */
+
+/* ---------- (1) 히어로: 큰 사진 ---------- */
+.hero.hero--photo { padding: 0 0 26px; }
+.hero--photo .hero__inner { max-width: 1120px; margin: 0 auto; }
+.hero--photo .hero__figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+.hero--photo .hero__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 42%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--bg-soft);
+}
+.hero--photo .hero__text { padding: 16px 18px 0; }
+.hero--photo .hero__kicker {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  box-shadow: inset 0 0 0 1.5px var(--accent-line);
+  font-size: .78rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.hero--photo h1 {
+  margin: 0 0 .3em;
+  font-size: 1.86rem;
+  line-height: 1.3;
+  letter-spacing: -.025em;
+}
+.hero--photo .hero__lead {
+  margin: 0;
+  font-size: .98rem;
+  line-height: 1.8;
+}
+@media (min-width: 760px) {
+  .hero.hero--photo { padding-bottom: 34px; }
+  .hero--photo .hero__inner {
+    display: grid;
+    grid-template-columns: 1.18fr .82fr;
+    align-items: center;
+    gap: 34px;
+    padding: 0 24px;
+  }
+  .hero--photo .hero__figure {
+    border-radius: 28px;
+    box-shadow: 0 18px 40px rgba(184, 124, 102, .18);
+  }
+  .hero--photo .hero__figure img { aspect-ratio: 3 / 2; border-radius: 28px; }
+  .hero--photo .hero__text { padding: 0; }
+  .hero--photo h1 { font-size: 1.92rem; }
+  .hero--photo .hero__lead { font-size: 1.03rem; }
+}
+@media (min-width: 1000px) {
+  .hero--photo h1 { font-size: 2.4rem; }
+}
+
+/* ---------- (2) 전체 목차: 사진 타일 ---------- */
+.quickcat__item.quickcat__item--photo {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--t-line);
+  background: #fff;
+}
+.quickcat__item.quickcat__item--photo::before { display: none; }
+.quickcat__item--photo .quickcat__thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--t-bg);
+}
+.quickcat__item--photo .quickcat__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.quickcat__item--photo:hover .quickcat__thumb img,
+.quickcat__item--photo:focus-visible .quickcat__thumb img { transform: scale(1.04); }
+.quickcat__item--photo .quickcat__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px 12px;
+}
+.quickcat__item--photo .quickcat__step { font-size: .72rem; }
+.quickcat__item--photo .quickcat__name { font-size: 1rem; }
+.quickcat__item--photo .quickcat__desc { font-size: .8rem; }
+.quickcat__item--photo .quickcat__count { padding-top: 6px; }
+
+/* 계산기 타일: 사진 대신 색조 바탕 + 계산기 아이콘 */
+.quickcat__item--icon .quickcat__thumb--icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 22% 24%, rgba(255, 255, 255, .85) 0 11%, transparent 12%),
+    radial-gradient(circle at 84% 80%, rgba(255, 255, 255, .6) 0 15%, transparent 16%),
+    linear-gradient(150deg, #FFF7F2 0%, #FFE3D8 100%);
+}
+.quickcat__item--icon .quickcat__thumb--icon img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  transition: transform .3s ease;
+}
+.quickcat__item--icon:hover .quickcat__thumb--icon img { transform: rotate(-4deg) scale(1.06); }
+
+/* 전체 목차는 사진 타일 9개가 3×3 으로 딱 맞게 */
+@media (min-width: 620px) {
+  .quickcat__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
+@media (min-width: 880px) {
+  .quickcat__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+}
+/* 좁은 화면: 마지막 타일(임신 일기)은 두 칸을 눕혀서 마무리 */
+@media (max-width: 619px) {
+  .quickcat__grid > li:last-child { grid-column: 1 / -1; }
+  .quickcat__grid > li:last-child .quickcat__item--photo { flex-direction: row; align-items: stretch; }
+  .quickcat__grid > li:last-child .quickcat__thumb {
+    flex: 0 0 46%;
+    width: 46%;
+    aspect-ratio: auto;
+    min-height: 118px;
+  }
+  .quickcat__grid > li:last-child .quickcat__body { justify-content: center; }
+}
+
+/* ---------- (3) 글 목록 카드: 사진 먼저 ---------- */
+.cat-card.cat-card--photo {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--t-line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+.cat-card--photo::before,
+.cat-card--photo::after { display: none; }
+.cat-card--photo .cat-card__thumb {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--t-bg);
+}
+.cat-card--photo .cat-card__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.cat-card--photo:hover .cat-card__thumb img,
+.cat-card--photo:focus-visible .cat-card__thumb img { transform: scale(1.04); }
+.cat-card--photo .cat-card__body {
+  display: block;
+  flex: 1;
+  padding: 13px 16px 16px;
+}
+.cat-card--photo .cat-card__step {
+  margin-bottom: 7px;
+  background: var(--t-bg);
+  box-shadow: inset 0 0 0 1.5px var(--t-line);
+  color: var(--t-ink);
+}
+.cat-card--photo .cat-card__title { margin-bottom: 5px; font-size: 1.08rem; }
+.cat-card--photo .cat-card__desc { font-size: .87rem; }
+
+/* ---------- (4) 대표 글 카드(2027 총정리·첫만남이용권) ---------- */
+.feature-grid {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0 8px;
+}
+@media (min-width: 620px) {
+  .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--t-line);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.feature-card:hover,
+.feature-card:focus-within {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lift);
+  border-color: var(--t-ink);
+}
+.feature-card__media {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--t-bg);
+}
+.feature-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.feature-card:hover .feature-card__media img { transform: scale(1.04); }
+.feature-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 16px 16px;
+}
+.feature-card__step {
+  align-self: flex-start;
+  margin: 0 0 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--t-bg);
+  color: var(--t-ink);
+  box-shadow: inset 0 0 0 1.5px var(--t-line);
+  font-size: .76rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.feature-card h3.feature-card__title {
+  margin: 0 0 6px;
+  font-size: 1.16rem;
+  line-height: 1.42;
+}
+.feature-card__title a { color: var(--ink); }
+.feature-card__title a:hover { color: var(--t-ink); }
+.feature-card__desc { margin: 0 0 10px; color: var(--muted); }
+.feature-card__meta { margin: auto 0 0; color: var(--muted); }
+
+/* ---------- (5) 계산기 안내 카드 ---------- */
+.card.card--cta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-color: var(--accent-line);
+  background: linear-gradient(140deg, #FFF7F3 0%, #FFEDE4 100%);
+}
+.card--cta__icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(214, 142, 120, .2);
+}
+.card--cta__icon img { display: block; width: 38px; height: 38px; }
+.card--cta__body { flex: 1; min-width: 0; }
+@media (max-width: 520px) {
+  .card.card--cta { align-items: flex-start; gap: 12px; padding: 16px; }
+  .card--cta__icon { width: 48px; height: 48px; margin-top: 2px; }
+  .card--cta__icon img { width: 30px; height: 30px; }
 }
