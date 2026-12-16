@@ -2618,7 +2618,7 @@ caption.sr-only {
   padding: 20px 20px 18px;
   border: 1px solid var(--line);
   border-radius: 18px;
-  background: linear-gradient(180deg, #FFFDFB 0%, #FFF6F1 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF9F5 100%);
   box-shadow: 0 1px 2px rgba(184, 124, 102, .05), 0 8px 20px rgba(184, 124, 102, .07);
 }
 .related--next { margin: 30px 0 34px; }
@@ -2675,7 +2675,7 @@ caption.sr-only {
   padding: 13px 15px;
   border: 1px solid var(--accent-line);
   border-radius: 14px;
-  background: linear-gradient(135deg, #FFF7F3 0%, #FFE7DC 100%);
+  background: linear-gradient(135deg, #FFFFFF 0%, var(--accent-soft) 100%);
   color: var(--accent-dark);
   text-decoration: none;
   transition: transform .16s ease, box-shadow .16s ease;
@@ -2709,7 +2709,7 @@ caption.sr-only {
 .related__calc-desc {
   display: block;
   margin-top: 2px;
-  color: #7A5A4E;
+  color: var(--muted);
   font-size: .85rem;
   font-weight: 400;
   line-height: 1.6;
