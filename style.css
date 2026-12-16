@@ -2733,3 +2733,13 @@ caption.sr-only {
 @media print {
   .related { break-inside: avoid; }
 }
+
+/* ---------- 계산기: 남은 예상 수령액 안내 목록 (2026-12-17) ---------- */
+.remaining__list { margin: 10px 0 8px; padding-left: 1.15em; }
+.remaining__list li { margin-bottom: .45em; line-height: 1.7; }
+.remaining__list li:last-child { margin-bottom: 0; }
+.remaining__list li b { color: var(--accent-dark); }
+.remaining__list li > b:first-child { color: var(--ink); }
+@media (max-width: 520px) {
+  .remaining__list { padding-left: 1em; }
+}
