@@ -195,6 +195,20 @@
   </url>
 
   <url>
+    <loc>https://woori-baby.github.io/about.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://woori-baby.github.io/contact.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
     <loc>https://woori-baby.github.io/privacy.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
