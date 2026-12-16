@@ -2027,3 +2027,89 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
   color: var(--accent-dark);
   font-weight: 700;
 }
+
+/* ==========================================================================
+   2026-12-16 글 접기(폴딩) — 첫 화면을 짧게 (성진님 요청)
+   - 글 내용은 그대로 두고 <details> 로 접기만 합니다. 접힌 본문도 DOM 에 남아
+     검색엔진이 읽으므로 색인·스니펫에는 영향이 없습니다.
+   - 위쪽 기본 규칙은 그대로 두고 여기서 덧붙입니다.
+   ========================================================================== */
+
+details.fold {
+  margin: 1.5em 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 2px 0;
+}
+details.fold + details.fold { margin-top: -.4em; }
+details.fold[open] { border-color: var(--accent-line); }
+
+/* 누르는 머리글 — 손가락으로 누르기 좋게 최소 52px */
+details.fold > summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 52px;
+  padding: 13px 6px;
+  border-radius: 14px;
+  cursor: pointer;
+  list-style: none;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::marker { content: ""; }
+details.fold > summary:hover { background: var(--accent-soft); }
+details.fold > summary:focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+
+/* 머리글 안의 제목 — 기존 h2 타이포(스파클 아이콘·밑줄)는 그대로 두고 여백만 정리 */
+details.fold > summary > h2 {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding-bottom: 0;
+  font-size: 1.14rem;
+  line-height: 1.4;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+details.fold > summary > h2::after { margin-top: .3em; }
+
+/* 접힘/펼침 표시 */
+details.fold > summary > .chev {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: .8rem;
+  line-height: 1;
+}
+details.fold > summary > .chev::before { content: "▾"; }
+details.fold[open] > summary > .chev { transform: rotate(180deg); }
+
+/* 본문 */
+details.fold > .fold__body { padding: 2px 6px 12px; }
+details.fold > .fold__body > :first-child { margin-top: 0; }
+details.fold > .fold__body > :last-child { margin-bottom: 0; }
+
+@media (max-width: 520px) {
+  details.fold > summary { padding: 12px 4px; gap: 6px; }
+  details.fold > summary > h2 { font-size: 1.03rem; }
+}
+
+/* 인쇄할 때는 접힌 것도 전부 펼쳐서 나옵니다 */
+@media print {
+  details.fold { display: block; border: 0; margin: 1em 0; }
+  details.fold > summary { display: block; min-height: 0; padding: 0; }
+  details.fold > summary > .chev { display: none; }
+  details.fold > .fold__body { display: block; padding: 0; }
+  details.fold::details-content { content-visibility: visible; }
+}

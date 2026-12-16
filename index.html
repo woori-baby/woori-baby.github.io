@@ -161,7 +161,9 @@ gtag('config', 'G-GQJXMJPHHF');
       </p>
     </div>
 
-    <h2>지원금 목록</h2>
+    <details class="fold" open>
+      <summary><h2>지원금 목록</h2><span class="chev" aria-hidden="true"></span></summary>
+      <div class="fold__body">
 
     <!--
       =====================================================================
@@ -317,8 +319,11 @@ gtag('config', 'G-GQJXMJPHHF');
         신청 전에 위 기관의 안내를 한 번 더 확인하시고, 이 사이트의 내용은 참고용으로만 봐 주세요.
       </p>
     </div>
-
-    <h2 id="detail">카테고리별 세부 둘러보기</h2>
+      </div>
+    </details>
+    <details class="fold">
+      <summary><h2 id="detail">카테고리별 세부 둘러보기</h2><span class="chev" aria-hidden="true"></span></summary>
+      <div class="fold__body">
     <p class="section-lead">
       일곱 분야를 스물세 개 세부 주제로 나눴습니다. 궁금한 항목을 누르면 해당 글의 그 자리로 바로 갑니다.
     </p>
@@ -501,8 +506,11 @@ gtag('config', 'G-GQJXMJPHHF');
         <span class="meta__date">2026-12-14</span> · 지원금 상세
       </p>
     </div>
-
-    <h2 id="posts">주제별 깊이 읽기</h2>
+      </div>
+    </details>
+    <details class="fold">
+      <summary><h2 id="posts">주제별 깊이 읽기</h2><span class="chev" aria-hidden="true"></span></summary>
+      <div class="fold__body">
     <p class="section-lead">
       한 가지만 파고든 글입니다. 신청 순서와 서류, 놓치기 쉬운 기한을 그대로 따라 할 수 있게 정리했습니다.
     </p>
@@ -614,8 +622,11 @@ gtag('config', 'G-GQJXMJPHHF');
         </a>
       </li>
     </ul>
-
-    <h2>내가 받을 금액은 얼마일까</h2>
+      </div>
+    </details>
+    <details class="fold">
+      <summary><h2>내가 받을 금액은 얼마일까</h2><span class="chev" aria-hidden="true"></span></summary>
+      <div class="fold__body">
     <div class="card">
       <p>
         출생 순위와 사는 지역(일반·우대), 0~1세 양육 방식, 전기요금 감면 여부만 고르면
@@ -633,7 +644,8 @@ gtag('config', 'G-GQJXMJPHHF');
       <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0000000000000000"
            data-ad-slot="0000000000" data-ad-format="auto"></ins>
     -->
-
+      </div>
+    </details>
   </div>
 </main>
 
@@ -660,6 +672,9 @@ gtag('config', 'G-GQJXMJPHHF');
   </div>
 </footer>
 
+<script>
+(function(){function f(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(!e)return;var d=e.closest("details");if(d&&!d.open)d.open=true;e.scrollIntoView();}addEventListener("hashchange",f);f();})();
+</script>
 <!-- 방문자 수 집계: abacus 카운터 (페이지별 + 전체) -->
 <script>
 (function(){try{
