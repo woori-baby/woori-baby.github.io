@@ -407,5 +407,14 @@ gtag('config', 'G-GQJXMJPHHF');
 <script>
 
 </script>
+<!-- 방문자 수 집계: abacus 카운터 (페이지별 + 전체) -->
+<script>
+(function(){try{
+var ns='chulsan-support-netlify',p=location.pathname.replace(/\/$/,'')||'/';
+var key=(p==='/'?'index':p.replace(/^\//,'').replace(/\.html$/,'')).replace(/[^A-Za-z0-9_-]/g,'-');
+['all',key].forEach(function(k){var i=new Image();i.referrerPolicy='no-referrer';
+i.src='https://abacus.jasoncameron.dev/hit/'+ns+'/'+encodeURIComponent(k)+'?t='+Date.now();});
+}catch(e){}})();
+</script>
 </body>
 </html>
