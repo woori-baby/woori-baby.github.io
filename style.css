@@ -3463,3 +3463,47 @@ caption.sr-only {
 @media print {
   .site-header__tagline { display: none; }
 }
+
+/* ==========================================================================
+   2026-12-22 홈 첫 화면 정리 — 사용자 지시: 커서로 선택한 히어로 글 영역·「전체 글 모아보기」 머리글 삭제
+   - 히어로에는 가족 사진만 남겨, 아래 2단 격자와 같은 폭(최대 1120px)의 둥근 와이드 배너로 둡니다.
+   - 세로는 object-position 50% 25% 기준 — 부모 두 사람과 아기 얼굴이 모두 들어오는 높이.
+   - SEO 용 h1 은 .sr-only 로 숨겨 둡니다. (topics.html 의 제목·안내 줄은 그대로)
+   ========================================================================== */
+.hero.hero--photo.hero--banner { padding: 14px 0 22px; }
+.hero--photo.hero--banner .hero__inner {
+  display: block;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+.hero--photo.hero--banner .hero__figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(184, 124, 102, .13);
+  background: var(--bg-soft);
+}
+.hero--photo.hero--banner .hero__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.85 / 1;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border-radius: 0;
+  box-shadow: none;
+}
+@media (min-width: 760px) {
+  .hero--photo.hero--banner .hero__figure {
+    border-radius: 24px;
+    box-shadow: 0 16px 36px rgba(184, 124, 102, .16);
+  }
+  .hero--photo.hero--banner .hero__figure img { aspect-ratio: 2.26 / 1; border-radius: 0; }
+}
+@media (min-width: 1024px) {
+  .hero.hero--photo.hero--banner { padding: 16px 0 28px; }
+}
+@media print {
+  .hero--photo.hero--banner { display: none; }
+}
