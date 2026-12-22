@@ -285,4 +285,18 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://woori-baby.github.io/guide-week-04-05.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://woori-baby.github.io/guide-week-06-07.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
