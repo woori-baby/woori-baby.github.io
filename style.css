@@ -2418,6 +2418,32 @@ caption.sr-only {
   flex-shrink: 0;
   display: block;
 }
+/* 제목 옆 영문 'Little Hands' — 엠블럼의 이탤릭 글씨와 어울리는 세련된 세리프 */
+.hero__en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: .56em;
+  line-height: 1;
+  letter-spacing: .02em;
+  color: #7A8F7C;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+/* 제목 아래 한 줄 소개 (2026-12-22) */
+.hero__tagline {
+  margin: 8px 0 12px;
+  color: var(--accent-dark);
+  font-size: .95rem;
+  font-weight: 600;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+/* '임신·출산·육아 기록장'은 낱말 중간(·)에서 끊기지 않게 통째로 둡니다 */
+.hero__tagline-keep { white-space: nowrap; }
+@media (min-width: 760px) {
+  .hero__tagline { font-size: 1.01rem; }
+}
 @media (max-width: 640px) {
   .hero__emblem { width: 58px; height: 58px; }
   .hero__brand { gap: 12px; }
