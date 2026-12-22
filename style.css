@@ -172,14 +172,12 @@ main { display: block; padding: 26px 0 56px; }
 }
 .brand:hover { color: var(--accent-dark); }
 .brand__mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 26px; height: 26px;
-  border-radius: 8px;
-  background: var(--accent-soft);
-  color: var(--accent-dark);
-  font-size: .95rem;
+  display: block;
+  width: 32px; height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 0;
+  background: none;
 }
 
 .site-nav ul {
@@ -1137,11 +1135,10 @@ body {
 }
 .brand { gap: 9px; }
 .brand__mark {
-  width: 30px; height: 30px;
-  border-radius: 50%;
-  background: linear-gradient(155deg, #FFE6DA, #FFD1C2);
-  box-shadow: 0 4px 12px rgba(240, 150, 120, .32);
-  font-size: 1rem;
+  width: 32px; height: 32px;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 .site-nav a {
   padding: 5px 12px;
