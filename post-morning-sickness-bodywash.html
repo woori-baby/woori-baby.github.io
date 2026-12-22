@@ -38,80 +38,119 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <style>
 /* ── 입덧 무향 바디워시 실시간 투표 (이 페이지만) ── */
-.bw-vote-box { margin: 26px 0 10px; padding: 20px 18px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, #FFFFFF 0%, #FBF7FF 100%); box-shadow: var(--shadow); }
-.bw-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; }
-.bw-head__text { flex: 1 1 220px; min-width: 0; }
-.bw-head__title { margin: 0 0 4px; padding: 0; font-size: 1.16rem; line-height: 1.4; }
+/* 2026-12-22: 1~6위가 한 화면에 들어오도록 2열×3행(모바일) · 3열×2행(데스크톱) 격자 + 제품 사진 썸네일 */
+.bw-vote-box { margin: 20px 0 10px; padding: 10px 10px 9px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, #FFFFFF 0%, #FBF7FF 100%); box-shadow: var(--shadow); }
+.bw-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
+.bw-head__text { flex: 1 1 170px; min-width: 0; }
+.bw-head__title { margin: 0; padding: 0; font-size: 1rem; line-height: 1.35; }
 .bw-head__title::before, .bw-head__title::after { content: none; display: none; }
-.bw-head__sub { margin: 0; font-size: .88rem; color: var(--muted); line-height: 1.6; }
-.bw-total { display: flex; align-items: baseline; gap: 7px; margin: 0; padding: 9px 14px; border-radius: 14px; background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--accent-dark); white-space: nowrap; }
-.bw-total__label { font-size: .82rem; font-weight: 700; }
-.bw-total__num { font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
-.bw-ranks { margin: 12px 0 0; padding: 11px 14px 12px; border: 1px solid #F0DFC4; border-radius: 14px; background: linear-gradient(180deg, #FFFBF2 0%, #FFF6E6 100%); }
-.bw-ranks__title { display: flex; align-items: center; gap: 7px; margin: 0 0 7px; padding: 0; font-size: .84rem; font-weight: 700; line-height: 1.5; color: #8A5A2B; }
-.bw-ranks__title::before { content: ""; display: inline-block; flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #E3B15C; box-shadow: 0 0 0 3px rgba(227, 177, 92, .22); }
-.bw-ranks__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
-.bw-ranks__empty { margin: 0; font-size: .88rem; line-height: 1.5; color: var(--muted); }
-.bw-rank-row { display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0; font-size: .92rem; line-height: 1.5; }
-.bw-rank-chip { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; min-width: 24px; height: 22px; padding: 0 8px; border-radius: 999px; background: #F3EFEA; color: #6B5B52; font-size: .74rem; font-weight: 700; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bw-head__sub { display: none; margin: 0; font-size: .78rem; color: var(--muted); line-height: 1.45; }
+.bw-total { display: flex; align-items: baseline; gap: 5px; margin: 0; padding: 5px 10px; border-radius: 11px; background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--accent-dark); white-space: nowrap; }
+.bw-total__label { font-size: .74rem; font-weight: 700; }
+.bw-total__num { font-size: 1.02rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
+
+/* 실시간 순위 — 얇은 한 줄 띠 */
+.bw-ranks { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 9px; margin: 5px 0 0; padding: 3px 9px; border: 1px solid #F0DFC4; border-radius: 11px; background: linear-gradient(180deg, #FFFBF2 0%, #FFF6E6 100%); }
+.bw-ranks__title { display: flex; align-items: center; gap: 6px; margin: 0; padding: 0; font-size: .74rem; font-weight: 700; line-height: 1.4; color: #8A5A2B; white-space: nowrap; }
+.bw-ranks__title::before { content: ""; display: inline-block; flex: 0 0 auto; width: 7px; height: 7px; border-radius: 50%; background: #E3B15C; box-shadow: 0 0 0 3px rgba(227, 177, 92, .22); }
+.bw-ranks__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; min-width: 0; }
+.bw-ranks__empty { margin: 0; font-size: .74rem; line-height: 1.4; color: var(--muted); }
+.bw-rank-row { display: inline-flex; align-items: center; gap: 4px; min-width: 0; max-width: 100%; margin: 0; font-size: .74rem; line-height: 1.4; }
+.bw-rank-chip { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; min-width: 20px; height: 17px; padding: 0 6px; border-radius: 999px; background: #F3EFEA; color: #6B5B52; font-size: .64rem; font-weight: 700; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bw-rank-chip--1 { background: linear-gradient(180deg, #FBE3B4 0%, #F1C271 100%); color: #7A4710; box-shadow: inset 0 0 0 1px rgba(200, 138, 44, .45); }
 .bw-rank-chip--2 { background: #EFEDEA; color: #57504B; box-shadow: inset 0 0 0 1px #D9D4CF; }
 .bw-rank-chip--3 { background: #F7E7DB; color: #8A4F2E; box-shadow: inset 0 0 0 1px #E7C3A8; }
-.bw-rank-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; color: var(--ink); }
-.bw-rank-count { flex: 0 0 auto; font-size: .84rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.bw-status { margin: 10px 0 0; font-size: .88rem; font-weight: 700; color: var(--accent-dark); }
+.bw-rank-name { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; color: var(--ink); }
+.bw-rank-count { flex: 0 0 auto; font-size: .68rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bw-status { margin: 6px 0 0; font-size: .78rem; font-weight: 700; line-height: 1.45; color: var(--accent-dark); }
 .bw-status:empty { margin: 0; }
-.bw-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
-.bw-card { margin: 0; padding: 15px 15px 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 1px 2px rgba(184, 124, 102, .05); transition: border-color .2s ease, box-shadow .2s ease; }
+
+/* 카드 격자 — 모바일 2열 × 3행 / 데스크톱(≥1024px) 3열 × 2행, 기타는 항상 마지막 칸 */
+.bw-list { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; align-items: stretch; }
+.bw-card { display: flex; flex-direction: column; min-width: 0; margin: 0; padding: 6px 7px 6px; border: 1px solid var(--line); border-radius: 13px; background: #fff; box-shadow: 0 1px 2px rgba(184, 124, 102, .05); transition: border-color .2s ease, box-shadow .2s ease; }
 .bw-card.is-rank1 { border-color: #E7BC72; box-shadow: 0 0 0 2px rgba(231, 188, 114, .20), 0 3px 12px rgba(196, 142, 60, .10); }
 .bw-card.is-mine { border-color: #C9714A; box-shadow: 0 0 0 2px rgba(201, 113, 74, .14); }
-.bw-card__top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 5px; }
-.bw-card__num { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-dark); font-size: .8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.bw-card__num.is-ranked, .bw-card__num.is-unranked { width: auto; min-width: 24px; padding: 0 8px; border-radius: 999px; white-space: nowrap; }
-.bw-card__num.is-ranked { font-size: .74rem; }
+.bw-card__top { display: flex; align-items: center; justify-content: space-between; gap: 4px; min-height: 20px; margin: 0 0 3px; }
+.bw-card__num { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-dark); font-size: .7rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.bw-card__num.is-ranked, .bw-card__num.is-unranked { width: auto; min-width: 20px; padding: 0 7px; border-radius: 999px; white-space: nowrap; }
+.bw-card__num.is-ranked { font-size: .66rem; }
 .bw-card__num.is-rank1 { background: linear-gradient(180deg, #FBE3B4 0%, #F1C271 100%); color: #7A4710; box-shadow: inset 0 0 0 1px rgba(200, 138, 44, .45); }
 .bw-card__num.is-rank2 { background: #EFEDEA; color: #57504B; box-shadow: inset 0 0 0 1px #D9D4CF; }
 .bw-card__num.is-rank3 { background: #F7E7DB; color: #8A4F2E; box-shadow: inset 0 0 0 1px #E7C3A8; }
 .bw-card__num.is-unranked { background: #F6F2ED; color: #B4A69C; }
-.bw-card__name { flex: 1 1 auto; margin: 0; font-size: 1rem; line-height: 1.45; letter-spacing: -.01em; }
-.bw-card__scent { font-weight: 600; font-size: .82rem; color: var(--accent-dark); }
-.bw-badge { display: none; padding: 3px 10px; border-radius: 999px; background: #E7F1E7; color: #3F6B45; font-size: .75rem; font-weight: 700; line-height: 1.6; white-space: nowrap; }
+.bw-badge { display: none; padding: 2px 6px; border-radius: 999px; background: #E7F1E7; color: #3F6B45; font-size: .62rem; font-weight: 700; line-height: 1.5; white-space: nowrap; }
 .bw-card.is-mine .bw-badge { display: inline-block; }
-.bw-card__spec { margin: 0 0 5px; font-size: .92rem; color: var(--ink-soft); line-height: 1.6; }
+
+/* 제품 사진 썸네일 — 흰 배경 박스, 비율 유지 */
+.bw-thumb { display: flex; align-items: center; justify-content: center; height: 72px; margin: 0 0 4px; padding: 2px; border: 1px solid #F1EBE5; border-radius: 10px; background: #fff; overflow: hidden; }
+.bw-thumb img { display: block; max-width: 100%; max-height: 100%; width: auto; height: 100%; object-fit: contain; }
+.bw-thumb--other { background: linear-gradient(180deg, #FFF8F3 0%, #FDF1E9 100%); border-style: dashed; border-color: var(--accent-line); color: var(--accent); }
+.bw-thumb--other svg { display: block; width: 32px; height: 32px; }
+
+.bw-card__name { flex: 0 0 auto; margin: 0 0 1px; padding: 0; font-size: .74rem; line-height: 1.24; letter-spacing: -.01em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.bw-card__scent { font-weight: 600; font-size: .66rem; color: var(--accent-dark); }
+.bw-card__spec { margin: 0 0 2px; font-size: .7rem; color: var(--ink-soft); line-height: 1.35; }
 .bw-card__spec b { color: var(--ink); }
-.bw-card__desc { margin: 0 0 6px; font-size: .92rem; color: var(--ink-soft); line-height: 1.7; }
-.bw-result { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
-.bw-bar { flex: 1 1 auto; height: 10px; border-radius: 999px; background: #F1ECE6; overflow: hidden; }
+.bw-card__desc { display: none; }
+.bw-card--other .bw-card__spec { display: none; }
+
+.bw-result { display: flex; align-items: center; gap: 6px; margin-top: auto; }
+.bw-bar { flex: 1 1 auto; height: 6px; border-radius: 999px; background: #F1ECE6; overflow: hidden; }
 .bw-bar > span { display: block; width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #A3C9A8 0%, #7FA98A 100%); transition: width .45s ease; }
 .bw-card.is-mine .bw-bar > span { background: linear-gradient(90deg, #EC9A7C 0%, #C9714A 100%); }
-.bw-nums { margin: 0; display: flex; align-items: baseline; gap: 6px; flex: 0 0 auto; white-space: nowrap; }
-.bw-count { font-size: .96rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.bw-pct { font-size: .84rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.bw-vote-btn { display: flex; width: 100%; align-items: center; justify-content: center; margin-top: 12px; padding: 10px 14px; border-radius: 13px; font-size: .94rem; }
+.bw-nums { margin: 0; display: flex; align-items: baseline; gap: 3px; flex: 0 0 auto; white-space: nowrap; }
+.bw-count { font-size: .78rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.bw-pct { font-size: .68rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bw-vote-btn { display: flex; width: 100%; min-height: 0; align-items: center; justify-content: center; margin-top: 4px; padding: 4px 6px; border-radius: 10px; font-size: .76rem; line-height: 1.3; box-shadow: 0 3px 8px rgba(247, 140, 118, .22); }
 .bw-vote-btn:disabled { cursor: default; transform: none; box-shadow: none; }
 .bw-card.is-mine .bw-vote-btn { background: #E7F1E7; border-color: #C3DCC6; color: #3F6B45; box-shadow: none; }
 .bw-card.is-mine .bw-vote-btn:disabled { color: #3F6B45; }
-.bw-mine-note { margin: 0 0 10px; padding: 8px 11px; border-radius: 10px; background: #EFF5EE; color: #3F6B45; font-size: .88rem; font-weight: 700; line-height: 1.55; overflow-wrap: anywhere; }
-.bw-other__label { display: block; margin: 2px 0 5px; font-size: .86rem; font-weight: 700; color: var(--ink-soft); }
+.bw-mine-note { margin: 0 0 4px; padding: 4px 7px; border-radius: 8px; background: #EFF5EE; color: #3F6B45; font-size: .7rem; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.bw-other__label { display: block; margin: 0 0 2px; font-size: .68rem; font-weight: 700; line-height: 1.35; color: var(--ink-soft); }
 .bw-other__label span { font-weight: 400; color: var(--muted); }
-input.bw-other__input { display: block; width: 100%; max-width: none; padding: 11px 13px; border: 1px solid var(--line-strong); border-radius: 12px; background: #fff; color: var(--ink); font-size: .95rem; line-height: 1.5; }
+input.bw-other__input { display: block; width: 100%; max-width: none; margin: 0 0 4px; padding: 4px 7px; border: 1px solid var(--line-strong); border-radius: 8px; background: #fff; color: var(--ink); font-size: .72rem; line-height: 1.35; }
 input.bw-other__input::placeholder { color: #AD9D95; opacity: 1; }
 input.bw-other__input:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; border-color: var(--accent); box-shadow: none; }
 input.bw-other__input:disabled { background: #FBF8F5; color: var(--ink-soft); }
-.bw-other__note { margin: 8px 0 0; font-size: .77rem; line-height: 1.6; color: var(--muted); }
-.bw-foot { margin: 12px 0 0; color: var(--muted); }
+.bw-other__note { display: none; }
+.bw-foot { margin: 5px 0 0; color: var(--muted); font-size: .72rem; line-height: 1.45; }
+
+/* 중간 폭(태블릿): 2열 유지, 사진 조금 크게 */
+@media (min-width: 640px) {
+  .bw-vote-box { padding: 11px 13px 9px; }
+  .bw-head { flex-wrap: nowrap; }
+  .bw-head__text { flex: 1 1 auto; display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 10px; }
+  .bw-head__title { font-size: 1.04rem; margin-bottom: 0; }
+  .bw-thumb { height: 88px; }
+  .bw-card__name { font-size: .8rem; }
+  .bw-vote-btn { font-size: .8rem; padding: 6px 8px; }
+  input.bw-other__input { font-size: .76rem; padding: 5px 8px; }
+}
+
+/* 데스크톱(≥1024px): 3열 × 2행 — 1~6위가 한 화면에 */
+@media (min-width: 1024px) {
+  .bw-vote-box { padding: 11px 13px 9px; }
+  .bw-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .bw-foot { font-size: .75rem; }
+  .bw-card { padding: 7px 9px 8px; }
+  .bw-thumb { height: 96px; margin-bottom: 4px; }
+  .bw-thumb--other svg { width: 40px; height: 40px; }
+  .bw-card__name { font-size: .8rem; line-height: 1.27; }
+  .bw-card__scent { font-size: .68rem; }
+  .bw-card__spec { font-size: .74rem; margin-bottom: 3px; }
+  .bw-vote-btn { font-size: .8rem; padding: 4px 8px; }
+  .bw-ranks { padding: 5px 10px; }
+  .bw-rank-row { font-size: .78rem; }
+  .bw-other__label { font-size: .7rem; }
+  input.bw-other__input { font-size: .74rem; padding: 4px 8px; }
+  .bw-foot { margin-top: 7px; }
+}
+
 /* 댓글란 준비 안내 카드 */
 .comment-slot { margin: 18px 0 0; padding: 20px 18px; border: 1px dashed var(--line-strong); border-radius: 18px; background: #FFFAF5; }
 .comment-slot__title { margin: 0 0 6px; font-weight: 700; color: var(--ink); }
 .comment-slot > :last-child { margin-bottom: 0; }
 @media (max-width: 520px) {
-  .bw-vote-box { padding: 16px 13px 14px; }
-  .bw-card { padding: 13px 13px 12px; }
-  .bw-head__title { font-size: 1.1rem; }
-  .bw-total { padding: 7px 12px; }
-  .bw-total__num { font-size: 1.15rem; }
-  .bw-ranks { padding: 10px 12px 11px; }
-  .bw-rank-row { font-size: .9rem; }
   .comment-slot { padding: 16px 14px; }
 }
 </style>
@@ -198,7 +237,7 @@ gtag('config', 'G-GQJXMJPHHF');
         <div class="bw-head">
           <div class="bw-head__text">
             <h2 id="bw-vote-title" class="bw-head__title">지금 쓰는 제품에 투표해 주세요</h2>
-            <p class="bw-head__sub">버튼을 누르면 바로 집계돼요. 페이지를 열 때마다 실제 숫자를 새로 불러옵니다.</p>
+            <p class="bw-head__sub">버튼을 누르면 바로 집계돼요. 숫자는 열 때마다 새로 불러와요.</p>
           </div>
           <p class="bw-total"><span class="bw-total__label">총 참여</span><strong class="bw-total__num" id="bw-total-num">0명</strong></p>
         </div>
@@ -214,9 +253,10 @@ gtag('config', 'G-GQJXMJPHHF');
           <li class="bw-card" data-key="bw-illiyoon">
             <div class="bw-card__top">
               <span class="bw-card__num" aria-hidden="true">1</span>
-              <h3 class="bw-card__name">일리윤 세라마이드 아토 6.0 탑투토 워시 <span class="bw-card__scent">(무향)</span></h3>
               <span class="bw-badge">내가 고른 제품</span>
             </div>
+            <div class="bw-thumb"><img src="img/illiyoon-toptotoe-front.jpg" alt="일리윤 세라마이드 아토 6.0 탑투토 워시 (무향) 500ml" width="300" height="400" decoding="async"></div>
+            <h3 class="bw-card__name">일리윤 세라마이드 아토 6.0 탑투토 워시 <span class="bw-card__scent">(무향)</span></h3>
             <p class="bw-card__spec"><b>500ml</b></p>
             <p class="bw-card__desc">샴푸 겸용 올인원 타입, 약산성.</p>
             <div class="bw-result">
@@ -229,9 +269,10 @@ gtag('config', 'G-GQJXMJPHHF');
           <li class="bw-card" data-key="bw-aveeno">
             <div class="bw-card__top">
               <span class="bw-card__num" aria-hidden="true">2</span>
-              <h3 class="bw-card__name">아비노 스킨 릴리프 바디워시 <span class="bw-card__scent">(향료 무첨가)</span></h3>
               <span class="bw-badge">내가 고른 제품</span>
             </div>
+            <div class="bw-thumb"><img src="img/bw-aveeno-relief.jpg" alt="아비노 스킨 릴리프 바디워시 (향료 무첨가) 532ml" width="400" height="400" decoding="async"></div>
+            <h3 class="bw-card__name">아비노 스킨 릴리프 바디워시 <span class="bw-card__scent">(향료 무첨가)</span></h3>
             <p class="bw-card__spec"><b>532ml</b></p>
             <p class="bw-card__desc">향료는 무첨가, 오트밀 원료에서 오는 은은한 냄새가 살짝 느껴지는 편.</p>
             <div class="bw-result">
@@ -244,9 +285,10 @@ gtag('config', 'G-GQJXMJPHHF');
           <li class="bw-card" data-key="bw-atopalm">
             <div class="bw-card__top">
               <span class="bw-card__num" aria-hidden="true">3</span>
-              <h3 class="bw-card__name">아토팜 탑투토 워시 <span class="bw-card__scent">(무향)</span></h3>
               <span class="bw-badge">내가 고른 제품</span>
             </div>
+            <div class="bw-thumb"><img src="img/bw-atopalm-toptotoe.jpg" alt="아토팜 탑투토 워시 (무향) 200ml / 300ml" width="400" height="400" decoding="async"></div>
+            <h3 class="bw-card__name">아토팜 탑투토 워시 <span class="bw-card__scent">(무향)</span></h3>
             <p class="bw-card__spec"><b>200ml / 300ml</b></p>
             <p class="bw-card__desc">20가지 주의성분·알레르기 성분 Free 표기.</p>
             <div class="bw-result">
@@ -259,9 +301,10 @@ gtag('config', 'G-GQJXMJPHHF');
           <li class="bw-card" data-key="bw-cetaphil">
             <div class="bw-card__top">
               <span class="bw-card__num" aria-hidden="true">4</span>
-              <h3 class="bw-card__name">세타필 젠틀 바디워시 <span class="bw-card__scent">(무향)</span></h3>
               <span class="bw-badge">내가 고른 제품</span>
             </div>
+            <div class="bw-thumb"><img src="img/bw-cetaphil-gentle.jpg" alt="세타필 젠틀 바디워시 (무향) 400ml" width="400" height="400" decoding="async"></div>
+            <h3 class="bw-card__name">세타필 젠틀 바디워시 <span class="bw-card__scent">(무향)</span></h3>
             <p class="bw-card__spec"><b>400ml</b></p>
             <p class="bw-card__desc">저자극·보습 중심. 베이비 라인은 향이 있는 제품이 있어 확인이 필요해요.</p>
             <div class="bw-result">
@@ -274,9 +317,10 @@ gtag('config', 'G-GQJXMJPHHF');
           <li class="bw-card" data-key="bw-kyren">
             <div class="bw-card__top">
               <span class="bw-card__num" aria-hidden="true">5</span>
-              <h3 class="bw-card__name">키렌 모이스처 네이처 바디워시 데일리퓨어 <span class="bw-card__scent">(무향)</span></h3>
               <span class="bw-badge">내가 고른 제품</span>
             </div>
+            <div class="bw-thumb"><img src="img/bw-kyren-daily.jpg" alt="키렌 모이스처 네이처 바디워시 데일리퓨어 (무향) 500ml" width="400" height="400" decoding="async"></div>
+            <h3 class="bw-card__name">키렌 모이스처 네이처 바디워시 데일리퓨어 <span class="bw-card__scent">(무향)</span></h3>
             <p class="bw-card__spec"><b>500ml</b></p>
             <p class="bw-card__desc">거의 무향. 임산부·아이 사용 가능 표기.</p>
             <div class="bw-result">
@@ -289,14 +333,20 @@ gtag('config', 'G-GQJXMJPHHF');
           <li class="bw-card bw-card--other" data-key="bw-other" id="other">
             <div class="bw-card__top">
               <span class="bw-card__num" aria-hidden="true">6</span>
-              <h3 class="bw-card__name">기타 <span class="bw-card__scent">(다른 제품 사용 중)</span></h3>
               <span class="bw-badge">내가 고른 제품</span>
             </div>
+            <div class="bw-thumb bw-thumb--other" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 10.5A5.5 5.5 0 0 1 14.5 5h19A5.5 5.5 0 0 1 39 10.5v16A5.5 5.5 0 0 1 33.5 32H24l-8.6 7.1a1 1 0 0 1-1.64-.77V32H14.5A5.5 5.5 0 0 1 9 26.5v-16Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+                <path d="M24 12.5v11M18.5 18h11" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="bw-card__name">기타 <span class="bw-card__scent">(다른 제품 사용 중)</span></h3>
             <p class="bw-card__spec">목록에 없는 무향·저자극 제품</p>
             <p class="bw-card__desc">위 5종 말고 다른 제품을 쓰고 계시면 여기로 투표해 주세요. 쓰는 제품 이름을 적어 두시면 이 기기에 기억해 둡니다.</p>
             <p class="bw-mine-note" id="bw-mine-note" hidden></p>
-            <label class="bw-other__label" for="other-product-input">쓰시는 제품 이름 <span>(선택 — 비워 두고 투표해도 돼요)</span></label>
-            <input type="text" id="other-product-input" class="bw-other__input" maxlength="60" placeholder="쓰시는 제품 이름을 적어 주세요 (예: 닥터브로너스 베이비 무향)" autocomplete="off">
+            <label class="bw-other__label" for="other-product-input">쓰시는 제품 이름 <span>(선택)</span></label>
+            <input type="text" id="other-product-input" class="bw-other__input" maxlength="60" placeholder="제품 이름 입력 (선택)" autocomplete="off">
             <div class="bw-result">
               <div class="bw-bar" aria-hidden="true"><span></span></div>
               <p class="bw-nums"><span class="bw-count">0명</span><span class="bw-pct">0%</span></p>
@@ -306,7 +356,7 @@ gtag('config', 'G-GQJXMJPHHF');
           </li>
         </ol>
 
-        <p class="bw-foot small">표는 버튼을 누른 횟수로만 집계돼요. 같은 브라우저에서는 한 번만 투표할 수 있고, 다른 기기에서는 따로 셉니다.</p>
+        <p class="bw-foot small">표는 버튼을 누른 횟수로만 집계돼요. 한 브라우저에서 한 번만 투표할 수 있어요. 기타 제품명은 이 기기에만 저장돼요.</p>
       </section>
 
       <h2 id="compare">무향 바디워시 5종, 한 표로 비교</h2>
