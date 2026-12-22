@@ -47,13 +47,32 @@
 .bw-total { display: flex; align-items: baseline; gap: 7px; margin: 0; padding: 9px 14px; border-radius: 14px; background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--accent-dark); white-space: nowrap; }
 .bw-total__label { font-size: .82rem; font-weight: 700; }
 .bw-total__num { font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.bw-ranks { margin: 12px 0 0; padding: 11px 14px 12px; border: 1px solid #F0DFC4; border-radius: 14px; background: linear-gradient(180deg, #FFFBF2 0%, #FFF6E6 100%); }
+.bw-ranks__title { display: flex; align-items: center; gap: 7px; margin: 0 0 7px; padding: 0; font-size: .84rem; font-weight: 700; line-height: 1.5; color: #8A5A2B; }
+.bw-ranks__title::before { content: ""; display: inline-block; flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #E3B15C; box-shadow: 0 0 0 3px rgba(227, 177, 92, .22); }
+.bw-ranks__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+.bw-ranks__empty { margin: 0; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+.bw-rank-row { display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0; font-size: .92rem; line-height: 1.5; }
+.bw-rank-chip { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; min-width: 24px; height: 22px; padding: 0 8px; border-radius: 999px; background: #F3EFEA; color: #6B5B52; font-size: .74rem; font-weight: 700; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bw-rank-chip--1 { background: linear-gradient(180deg, #FBE3B4 0%, #F1C271 100%); color: #7A4710; box-shadow: inset 0 0 0 1px rgba(200, 138, 44, .45); }
+.bw-rank-chip--2 { background: #EFEDEA; color: #57504B; box-shadow: inset 0 0 0 1px #D9D4CF; }
+.bw-rank-chip--3 { background: #F7E7DB; color: #8A4F2E; box-shadow: inset 0 0 0 1px #E7C3A8; }
+.bw-rank-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; color: var(--ink); }
+.bw-rank-count { flex: 0 0 auto; font-size: .84rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bw-status { margin: 10px 0 0; font-size: .88rem; font-weight: 700; color: var(--accent-dark); }
 .bw-status:empty { margin: 0; }
 .bw-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
 .bw-card { margin: 0; padding: 15px 15px 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 1px 2px rgba(184, 124, 102, .05); transition: border-color .2s ease, box-shadow .2s ease; }
+.bw-card.is-rank1 { border-color: #E7BC72; box-shadow: 0 0 0 2px rgba(231, 188, 114, .20), 0 3px 12px rgba(196, 142, 60, .10); }
 .bw-card.is-mine { border-color: #C9714A; box-shadow: 0 0 0 2px rgba(201, 113, 74, .14); }
 .bw-card__top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 5px; }
 .bw-card__num { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-dark); font-size: .8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.bw-card__num.is-ranked, .bw-card__num.is-unranked { width: auto; min-width: 24px; padding: 0 8px; border-radius: 999px; white-space: nowrap; }
+.bw-card__num.is-ranked { font-size: .74rem; }
+.bw-card__num.is-rank1 { background: linear-gradient(180deg, #FBE3B4 0%, #F1C271 100%); color: #7A4710; box-shadow: inset 0 0 0 1px rgba(200, 138, 44, .45); }
+.bw-card__num.is-rank2 { background: #EFEDEA; color: #57504B; box-shadow: inset 0 0 0 1px #D9D4CF; }
+.bw-card__num.is-rank3 { background: #F7E7DB; color: #8A4F2E; box-shadow: inset 0 0 0 1px #E7C3A8; }
+.bw-card__num.is-unranked { background: #F6F2ED; color: #B4A69C; }
 .bw-card__name { flex: 1 1 auto; margin: 0; font-size: 1rem; line-height: 1.45; letter-spacing: -.01em; }
 .bw-card__scent { font-weight: 600; font-size: .82rem; color: var(--accent-dark); }
 .bw-badge { display: none; padding: 3px 10px; border-radius: 999px; background: #E7F1E7; color: #3F6B45; font-size: .75rem; font-weight: 700; line-height: 1.6; white-space: nowrap; }
@@ -91,6 +110,8 @@ input.bw-other__input:disabled { background: #FBF8F5; color: var(--ink-soft); }
   .bw-head__title { font-size: 1.1rem; }
   .bw-total { padding: 7px 12px; }
   .bw-total__num { font-size: 1.15rem; }
+  .bw-ranks { padding: 10px 12px 11px; }
+  .bw-rank-row { font-size: .9rem; }
   .comment-slot { padding: 16px 14px; }
 }
 </style>
@@ -158,6 +179,12 @@ gtag('config', 'G-GQJXMJPHHF');
             <p class="bw-head__sub">버튼을 누르면 바로 집계돼요. 페이지를 열 때마다 실제 숫자를 새로 불러옵니다.</p>
           </div>
           <p class="bw-total"><span class="bw-total__label">총 참여</span><strong class="bw-total__num" id="bw-total-num">0명</strong></p>
+        </div>
+        <div class="bw-ranks" id="bw-ranks" aria-label="실시간 순위">
+          <p class="bw-ranks__title">실시간 순위</p>
+          <ol class="bw-ranks__list" id="bw-ranks-list">
+            <li class="bw-ranks__empty">첫 투표를 기다리고 있어요</li>
+          </ol>
         </div>
         <p class="bw-status" id="bw-status" role="status" aria-live="polite"></p>
 
@@ -470,6 +497,14 @@ gtag('config', 'G-GQJXMJPHHF');
   var NS = 'chulsan-support-netlify';
   var BASE = 'https://abacus.jasoncameron.dev';
   var KEYS = ['bw-illiyoon', 'bw-aveeno', 'bw-atopalm', 'bw-cetaphil', 'bw-kyren', 'bw-other'];
+  var RANK_KEYS = ['bw-illiyoon', 'bw-aveeno', 'bw-atopalm', 'bw-cetaphil', 'bw-kyren'];
+  var RANK_NAMES = {
+    'bw-illiyoon': '일리윤 세라마이드 아토 6.0',
+    'bw-aveeno': '아비노 스킨 릴리프',
+    'bw-atopalm': '아토팜 탑투토 워시',
+    'bw-cetaphil': '세타필 젠틀 바디워시',
+    'bw-kyren': '키렌 모이스처 네이처'
+  };
   var STORE_KEY = 'lh_bw_vote_v1';
 
   var counts = {};
@@ -482,6 +517,8 @@ gtag('config', 'G-GQJXMJPHHF');
 
   var totalEl = document.getElementById('bw-total-num');
   var statusEl = document.getElementById('bw-status');
+  var listEl = document.querySelector('.bw-list');
+  var ranksEl = document.getElementById('bw-ranks-list');
   var otherInput = document.getElementById('other-product-input');
   var mineNote = document.getElementById('bw-mine-note');
   var busy = false;
@@ -520,6 +557,94 @@ gtag('config', 'G-GQJXMJPHHF');
       if (pctEl) { pctEl.textContent = pct + '%'; }
       if (barEl) { barEl.style.width = pct + '%'; }
     });
+    renderRanks(total);
+  }
+
+  function rankLabel(rank, tied) {
+    return (tied ? '공동 ' : '') + rank + '위';
+  }
+
+  function computeRanks() {
+    var rows = RANK_KEYS.map(function (k, i) {
+      return { key: k, count: counts[k] || 0, idx: i };
+    });
+    rows.sort(function (a, b) { return (b.count - a.count) || (a.idx - b.idx); });
+    rows.forEach(function (r) {
+      if (r.count <= 0) { r.rank = 0; r.tied = false; return; }
+      var greater = 0;
+      rows.forEach(function (o) { if (o.count > r.count) { greater += 1; } });
+      r.rank = greater + 1;
+      r.tied = rows.some(function (o) { return o.key !== r.key && o.count === r.count; });
+    });
+    return rows;
+  }
+
+  function renderRanks(total) {
+    var rows = computeRanks();
+
+    rows.forEach(function (r) {
+      var card = cards[r.key];
+      if (!card) { return; }
+      card.classList.toggle('is-rank1', r.rank === 1);
+      card.classList.toggle('is-rank2', r.rank === 2);
+      card.classList.toggle('is-rank3', r.rank === 3);
+      var numEl = card.querySelector('.bw-card__num');
+      if (numEl) {
+        numEl.classList.toggle('is-ranked', r.rank > 0);
+        numEl.classList.toggle('is-unranked', r.rank === 0);
+        numEl.classList.remove('is-rank1', 'is-rank2', 'is-rank3');
+        if (r.rank === 1) { numEl.classList.add('is-rank1'); }
+        else if (r.rank === 2) { numEl.classList.add('is-rank2'); }
+        else if (r.rank === 3) { numEl.classList.add('is-rank3'); }
+        numEl.textContent = r.rank > 0 ? rankLabel(r.rank, r.tied) : '—';
+      }
+    });
+
+    var otherCard = cards['bw-other'];
+    if (otherCard) {
+      otherCard.classList.remove('is-rank1', 'is-rank2', 'is-rank3');
+      var otherNum = otherCard.querySelector('.bw-card__num');
+      if (otherNum) {
+        otherNum.classList.remove('is-ranked', 'is-rank1', 'is-rank2', 'is-rank3');
+        otherNum.classList.add('is-unranked');
+        otherNum.textContent = '—';
+      }
+    }
+
+    if (listEl) {
+      rows.forEach(function (r) { if (cards[r.key]) { listEl.appendChild(cards[r.key]); } });
+      if (cards['bw-other']) { listEl.appendChild(cards['bw-other']); }
+    }
+
+    if (ranksEl) {
+      while (ranksEl.firstChild) { ranksEl.removeChild(ranksEl.firstChild); }
+      var top = rows.filter(function (r) { return r.rank > 0 && r.rank <= 3; }).slice(0, 3);
+      if (top.length === 0) {
+        var msg = (total > 0 && (counts['bw-other'] || 0) > 0)
+          ? ('기타로 ' + fmt(counts['bw-other']) + '명이 투표했어요')
+          : '첫 투표를 기다리고 있어요';
+        var empty = document.createElement('li');
+        empty.className = 'bw-ranks__empty';
+        empty.textContent = msg;
+        ranksEl.appendChild(empty);
+      } else {
+        top.forEach(function (r) {
+          var li = document.createElement('li');
+          li.className = 'bw-rank-row';
+          var chip = document.createElement('span');
+          chip.className = 'bw-rank-chip bw-rank-chip--' + r.rank;
+          chip.textContent = rankLabel(r.rank, r.tied);
+          var name = document.createElement('span');
+          name.className = 'bw-rank-name';
+          name.textContent = RANK_NAMES[r.key] || r.key;
+          var cnt = document.createElement('span');
+          cnt.className = 'bw-rank-count';
+          cnt.textContent = '(' + fmt(r.count) + '명)';
+          li.appendChild(chip); li.appendChild(name); li.appendChild(cnt);
+          ranksEl.appendChild(li);
+        });
+      }
+    }
   }
 
   function setStatus(msg) {
