@@ -3071,23 +3071,8 @@ caption.sr-only {
   .topics-grid .cat-card--photo .cat-card__desc { font-size: .86rem; }
 }
 
-/* 데스크톱: 왼쪽 갈래 목록(따라붙음) + 오른쪽 3열 */
+/* 넓은 화면: 카드 3열 (2단 레이아웃은 ≥1024px 에서 .topics-layout 이 전환) */
 @media (min-width: 880px) {
-  .topics-layout { grid-template-columns: 208px minmax(0, 1fr); gap: 30px; align-items: start; }
-  .topics-side { position: sticky; top: 14px; }
-  .topics-nav__label { margin-bottom: 8px; }
-  .topics-nav__list { display: block; overflow: visible; padding: 0; }
-  .topics-nav__list li + li { margin-top: 6px; }
-  .topics-nav__list a {
-    display: flex;
-    justify-content: space-between;
-    gap: 8px;
-    padding: 9px 12px 9px 14px;
-    border-color: var(--line);
-    border-radius: 12px;
-    background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF7 100%);
-    font-size: .95rem;
-  }
   .topics-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .topics-grid .cat-card--photo .cat-card__body { padding: 12px 14px 14px; }
   .topics-grid .cat-card--photo .cat-card__step { font-size: .72rem; }
@@ -3100,19 +3085,22 @@ caption.sr-only {
 .topics-grid .topics-thumb--right img { object-position: 100% 50%; }
 
 /* ==========================================================================
-   2026-12-22 콘텐츠 페이지 2단 레이아웃 — 왼쪽 갈래 사이드바 + 본문
-   - 데스크톱(≥1024px): 왼쪽에 9개 갈래(이름+글 수, 스크롤해도 따라붙음) + 오른쪽 본문
-   - 좁은 화면: 갈래 목록은 본문 위쪽 가로 스크롤 칩
-   - 새 클래스는 모두 side-layout- / cat-sidebar- 로 시작해 다른 규칙과 겹치지 않습니다.
-   - topics.html·홈(2단 격자)의 topics- 스타일과 색·모양을 맞췄습니다.
+   2026-12-22 콘텐츠 페이지 2단 레이아웃 + 대분류·하위(ㄴ) 카테고리 트리 사이드바
+   - 데스크톱(≥1024px): 왼쪽 220px sticky 트리(전체보기 → 대분류 → ㄴ 하위) + 오른쪽 본문
+   - 좁은 화면(<1024px): 트리 대신 위쪽 가로 스크롤 칩 한 줄
+   - 마크업(aside.cat-sidebar):
+       nav.cat-sidebar__nav   > p.cat-sidebar__label + ul.cat-sidebar__list (트리, 데스크톱)
+       nav.cat-sidebar__chips > p.cat-sidebar__label + ul.cat-sidebar__chip-list (가로 칩)
+   - 대분류 접기/펼치기는 <details open> 으로 별도 스크립트 없이 동작합니다.
    ========================================================================== */
 .wrap.side-layout-wrap { max-width: 1000px; }
 
 .side-layout { display: grid; gap: 12px; }
 .side-layout__main { min-width: 0; }
 
-/* 왼쪽 갈래 목록 — 좁은 화면에서는 위쪽 가로 스크롤 칩 */
 .cat-sidebar { min-width: 0; }
+.cat-sidebar__nav { display: none; }
+
 .cat-sidebar__label {
   margin: 0 0 4px;
   color: var(--muted);
@@ -3120,7 +3108,21 @@ caption.sr-only {
   font-weight: 700;
   letter-spacing: .05em;
 }
-.cat-sidebar__list {
+.cat-sidebar__count {
+  flex: 0 0 auto;
+  min-width: 1.6em;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: .72rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* --- 좁은 화면: 가로 스크롤 칩 한 줄 --- */
+.cat-sidebar__chip-list {
   display: flex;
   gap: 8px;
   margin: 0;
@@ -3130,8 +3132,8 @@ caption.sr-only {
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
 }
-.cat-sidebar__list li { flex: 0 0 auto; margin: 0; }
-.cat-sidebar__list a {
+.cat-sidebar__chip-list li { flex: 0 0 auto; margin: 0; }
+.cat-sidebar__chip-list a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -3146,64 +3148,218 @@ caption.sr-only {
   text-decoration: none;
   white-space: nowrap;
 }
-.cat-sidebar__list a:hover,
-.cat-sidebar__list a:focus-visible {
+.cat-sidebar__chip-list a:hover,
+.cat-sidebar__chip-list a:focus-visible {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--accent-dark);
 }
-.cat-sidebar__count {
-  min-width: 1.6em;
-  padding: 1px 6px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent-dark);
-  font-size: .76rem;
-  font-weight: 700;
-  line-height: 1.5;
-  text-align: center;
-}
-.cat-sidebar__list a:hover .cat-sidebar__count,
-.cat-sidebar__list a:focus-visible .cat-sidebar__count { background: #fff; }
-/* 지금 보고 있는 글이 속한 갈래 */
-.cat-sidebar__list a[aria-current="page"],
-.cat-sidebar__list a[aria-current="true"],
-.cat-sidebar__list a.is-active {
+.cat-sidebar__chip-list a[aria-current="page"],
+.cat-sidebar__chip-list a[aria-current="true"],
+.cat-sidebar__chip-list a.is-active {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--accent-dark);
   box-shadow: inset 0 0 0 1.5px var(--accent-line);
 }
-.cat-sidebar__list a[aria-current="page"] .cat-sidebar__count,
-.cat-sidebar__list a[aria-current="true"] .cat-sidebar__count,
-.cat-sidebar__list a.is-active .cat-sidebar__count { background: #fff; }
+.cat-sidebar__chip-list a:hover .cat-sidebar__count,
+.cat-sidebar__chip-list a:focus-visible .cat-sidebar__count,
+.cat-sidebar__chip-list a[aria-current] .cat-sidebar__count,
+.cat-sidebar__chip-list a.is-active .cat-sidebar__count { background: #fff; }
 
-/* 데스크톱: 왼쪽 갈래 목록(따라붙음) + 오른쪽 본문 */
+/* --- 데스크톱: 왼쪽 sticky 트리 + 오른쪽 본문 --- */
 @media (min-width: 1024px) {
-  .side-layout { grid-template-columns: 208px minmax(0, 1fr); gap: 30px; align-items: start; }
-  .cat-sidebar { position: sticky; top: 14px; }
-  .cat-sidebar__label { margin-bottom: 8px; }
-  .cat-sidebar__list { display: block; overflow: visible; padding: 0; }
-  .cat-sidebar__list li + li { margin-top: 6px; }
-  .cat-sidebar__list a {
+  .side-layout { grid-template-columns: 220px minmax(0, 1fr); gap: 30px; align-items: start; }
+  .topics-layout { grid-template-columns: 220px minmax(0, 1fr); gap: 30px; align-items: start; }
+
+  .cat-sidebar {
+    position: sticky;
+    top: 14px;
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+  .cat-sidebar__chips { display: none; }
+  .cat-sidebar__nav { display: block; }
+  .cat-sidebar__label { margin: 0 0 8px; padding-left: 2px; }
+
+  .cat-sidebar__list,
+  .cat-sidebar__sub { margin: 0; padding: 0; list-style: none; }
+  .cat-sidebar__list > li { margin: 0; }
+  .cat-sidebar__list > li + li { margin-top: 4px; }
+
+  .cat-sidebar__all-link,
+  .cat-sidebar__leaf > a,
+  .cat-sidebar__summary {
     display: flex;
-    justify-content: space-between;
-    gap: 8px;
-    padding: 9px 12px 9px 14px;
-    border-color: var(--line);
+    align-items: center;
+    gap: 6px;
+    padding: 8px 10px 8px 12px;
+    border: 1px solid var(--line);
     border-radius: 12px;
     background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF7 100%);
+    color: var(--ink-soft);
     font-size: .95rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
   }
-  .cat-sidebar__list a[aria-current="page"],
-  .cat-sidebar__list a[aria-current="true"],
-  .cat-sidebar__list a.is-active {
+  .cat-sidebar__all-link,
+  .cat-sidebar__leaf > a { justify-content: space-between; }
+  .cat-sidebar__all-link {
+    border-color: var(--accent-line);
+    background: linear-gradient(180deg, var(--accent-soft) 0%, #FFFFFF 100%);
+    color: var(--accent-dark);
+    font-size: .97rem;
+  }
+  .cat-sidebar__all-link .cat-sidebar__count { background: #fff; }
+  .cat-sidebar__all-link .cat-sidebar__name { flex: 1 1 auto; }
+
+  .cat-sidebar__leaf > a:hover,
+  .cat-sidebar__leaf > a:focus-visible,
+  .cat-sidebar__summary:hover,
+  .cat-sidebar__summary:focus-visible,
+  .cat-sidebar__all-link:hover,
+  .cat-sidebar__all-link:focus-visible {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+  }
+
+  /* 대분류 접기/펼치기 — 기본 펼침 */
+  .cat-sidebar__summary { cursor: pointer; list-style: none; }
+  .cat-sidebar__summary::-webkit-details-marker { display: none; }
+  .cat-sidebar__summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 12px; }
+  .cat-sidebar__summary::before {
+    content: "▸";
+    flex: 0 0 auto;
+    width: .9em;
+    color: var(--muted);
+    font-size: .8em;
+    line-height: 1;
+    transition: transform .16s ease;
+  }
+  .cat-sidebar__details[open] > .cat-sidebar__summary::before { transform: rotate(90deg); }
+  .cat-sidebar__summary .cat-sidebar__name { flex: 1 1 auto; }
+  .cat-sidebar__details.has-active > .cat-sidebar__summary {
+    border-color: var(--accent-line);
+    color: var(--accent-dark);
+  }
+  .cat-sidebar__details.has-active > .cat-sidebar__summary::before { color: var(--accent); }
+
+  /* 하위 ㄴ 메뉴 */
+  .cat-sidebar__sub {
+    margin: 4px 0 5px 13px;
+    padding: 1px 0 1px 9px;
+    border-left: 1.5px solid var(--line-strong);
+  }
+  .cat-sidebar__sub > li { margin: 0; }
+  .cat-sidebar__sub > li + li { margin-top: 2px; }
+  .cat-sidebar__sub a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 8px 6px 4px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: var(--ink-soft);
+    font-size: .86rem;
+    font-weight: 600;
+    line-height: 1.42;
+    text-decoration: none;
+  }
+  .cat-sidebar__sub a .cat-sidebar__name { flex: 1 1 auto; }
+  .cat-sidebar__branch {
+    flex: 0 0 auto;
+    color: var(--line-strong);
+    font-weight: 400;
+    font-size: .95em;
+  }
+  .cat-sidebar__sub a:hover,
+  .cat-sidebar__sub a:focus-visible {
+    border-color: var(--accent-line);
+    background: #FFF7F3;
+    color: var(--accent-dark);
+  }
+  .cat-sidebar__sub a:hover .cat-sidebar__branch,
+  .cat-sidebar__sub a:focus-visible .cat-sidebar__branch { color: var(--accent); }
+  .cat-sidebar__sub a[aria-current="page"],
+  .cat-sidebar__sub a[aria-current="true"],
+  .cat-sidebar__sub a.is-active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    font-weight: 700;
+    box-shadow: inset 0 0 0 1.5px var(--accent-line);
+  }
+  .cat-sidebar__sub a[aria-current] .cat-sidebar__branch,
+  .cat-sidebar__sub a.is-active .cat-sidebar__branch { color: var(--accent-dark); }
+  .cat-sidebar__sub a[aria-current] .cat-sidebar__count,
+  .cat-sidebar__sub a.is-active .cat-sidebar__count,
+  .cat-sidebar__leaf > a[aria-current] .cat-sidebar__count,
+  .cat-sidebar__leaf > a.is-active .cat-sidebar__count,
+  .cat-sidebar__all-link[aria-current] .cat-sidebar__count,
+  .cat-sidebar__all-link.is-active .cat-sidebar__count { background: #fff; }
+
+  .cat-sidebar__leaf > a[aria-current="page"],
+  .cat-sidebar__leaf > a[aria-current="true"],
+  .cat-sidebar__leaf > a.is-active,
+  .cat-sidebar__all-link[aria-current="page"],
+  .cat-sidebar__all-link.is-active {
     border-color: var(--accent);
     background: var(--accent-soft);
     color: var(--accent-dark);
     box-shadow: inset 0 0 0 1.5px var(--accent-line);
   }
 }
+
+/* ==========================================================================
+   2026-12-22 대분류·하위(ㄴ) 트리에 맞춘 topics.html·홈 섹션 머리
+   - .topics-group : 대분류 묶음(임신준비 / 임신 중) + 그 제목 띠
+   - .topics-group .topics-sec__title : 하위(ㄴ) 소제목 (아이콘 대신 ㄴ 연결선)
+   - .topics-sec--solo : 하위 없이 바로 글 카드가 오는 대분류(출산 후·도구·투표·후기·질문)
+   ========================================================================== */
+.topics-group { margin: 0 0 30px; }
+.topics-group__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin: 0 0 14px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--accent);
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--accent-soft) 0%, #FFFFFF 100%);
+}
+.topics-group__title {
+  margin: 0;
+  padding: 0;
+  color: var(--accent-dark);
+  font-size: 1.3rem;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+.topics-group__title::before,
+.topics-group__title::after { content: none; display: none; }
+.topics-group__count {
+  margin-left: 4px;
+  color: var(--accent-dark);
+  font-size: .84rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.topics-sec--solo .topics-group__head { margin-bottom: 14px; }
+.topics-group .topics-sec__title { font-size: 1.14rem; }
+.topics-group .topics-sec__title::before { content: none; display: none; }
+.topics-sec__branch {
+  margin-right: .32em;
+  color: var(--t-ink);
+  font-weight: 400;
+  opacity: .72;
+}
+.topics-sec--solo .topics-sec__hub { font-size: .86rem; }
 
 /* ==========================================================================
    2026-12-22 홈 2단 개편 — 히어로 아래를 topics.html 과 같은 2단 격자로
