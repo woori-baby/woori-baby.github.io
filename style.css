@@ -3426,3 +3426,40 @@ caption.sr-only {
 @media print {
   .more-cards { display: none; }
 }
+
+/* ==========================================================================
+   2026-12-22 상단 메뉴(9개) 삭제 — 헤더 오른쪽에 사이트 소개 한 줄
+   - 사용자 지시: "작은손 옆에 목록(임신전, 임신중 등)은 삭제하고 우리 사이트 소개글을 넣어줘"
+   - 데스크톱(≥700px): 왼쪽 브랜드 로고 옆 오른쪽에 한 줄, 세로 중앙 정렬
+   - 모바일(<700px): 브랜드 아래 작은 소개글 1~2줄 (왼쪽 정렬)
+   - 오른쪽 대분류 트리 사이드바(aside.cat-sidebar)·모바일 가로 칩은 그대로 둡니다.
+   ========================================================================== */
+.site-header__tagline {
+  margin: 0;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -.005em;
+  text-align: left;
+  text-wrap: balance;   /* 모바일 두 줄일 때 낱말이 고르게 나뉘도록 */
+}
+@media (min-width: 700px) {
+  .site-header__tagline {
+    flex: 0 1 auto;
+    min-width: 0;
+    margin: 0 0 0 auto;
+    font-size: .86rem;
+    line-height: 1.45;
+    text-align: right;
+  }
+}
+@media (min-width: 760px) {
+  .site-header__tagline { white-space: nowrap; }
+}
+@media (min-width: 1024px) {
+  .site-header__tagline { font-size: .9rem; }
+}
+@media print {
+  .site-header__tagline { display: none; }
+}
