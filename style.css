@@ -3098,3 +3098,125 @@ caption.sr-only {
 /* 계산기 카드: 계산기 페이지 첫 그림(banner-calc.svg, 1200x280)은 넓은 배너라
    오른쪽 계산기 그림이 카드 썸네일에 보이도록 위치를 잡습니다. */
 .topics-grid .topics-thumb--right img { object-position: 100% 50%; }
+
+/* ==========================================================================
+   2026-12-22 콘텐츠 페이지 2단 레이아웃 — 왼쪽 갈래 사이드바 + 본문
+   - 데스크톱(≥1024px): 왼쪽에 9개 갈래(이름+글 수, 스크롤해도 따라붙음) + 오른쪽 본문
+   - 좁은 화면: 갈래 목록은 본문 위쪽 가로 스크롤 칩
+   - 새 클래스는 모두 side-layout- / cat-sidebar- 로 시작해 다른 규칙과 겹치지 않습니다.
+   - topics.html·홈(2단 격자)의 topics- 스타일과 색·모양을 맞췄습니다.
+   ========================================================================== */
+.wrap.side-layout-wrap { max-width: 1000px; }
+
+.side-layout { display: grid; gap: 12px; }
+.side-layout__main { min-width: 0; }
+
+/* 왼쪽 갈래 목록 — 좁은 화면에서는 위쪽 가로 스크롤 칩 */
+.cat-sidebar { min-width: 0; }
+.cat-sidebar__label {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+}
+.cat-sidebar__list {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 2px 2px 8px;
+  list-style: none;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+.cat-sidebar__list li { flex: 0 0 auto; margin: 0; }
+.cat-sidebar__list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.cat-sidebar__list a:hover,
+.cat-sidebar__list a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+.cat-sidebar__count {
+  min-width: 1.6em;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: .76rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+.cat-sidebar__list a:hover .cat-sidebar__count,
+.cat-sidebar__list a:focus-visible .cat-sidebar__count { background: #fff; }
+/* 지금 보고 있는 글이 속한 갈래 */
+.cat-sidebar__list a[aria-current="page"],
+.cat-sidebar__list a[aria-current="true"],
+.cat-sidebar__list a.is-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  box-shadow: inset 0 0 0 1.5px var(--accent-line);
+}
+.cat-sidebar__list a[aria-current="page"] .cat-sidebar__count,
+.cat-sidebar__list a[aria-current="true"] .cat-sidebar__count,
+.cat-sidebar__list a.is-active .cat-sidebar__count { background: #fff; }
+
+/* 데스크톱: 왼쪽 갈래 목록(따라붙음) + 오른쪽 본문 */
+@media (min-width: 1024px) {
+  .side-layout { grid-template-columns: 208px minmax(0, 1fr); gap: 30px; align-items: start; }
+  .cat-sidebar { position: sticky; top: 14px; }
+  .cat-sidebar__label { margin-bottom: 8px; }
+  .cat-sidebar__list { display: block; overflow: visible; padding: 0; }
+  .cat-sidebar__list li + li { margin-top: 6px; }
+  .cat-sidebar__list a {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px 9px 14px;
+    border-color: var(--line);
+    border-radius: 12px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF7 100%);
+    font-size: .95rem;
+  }
+  .cat-sidebar__list a[aria-current="page"],
+  .cat-sidebar__list a[aria-current="true"],
+  .cat-sidebar__list a.is-active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    box-shadow: inset 0 0 0 1.5px var(--accent-line);
+  }
+}
+
+/* ==========================================================================
+   2026-12-22 홈 2단 개편 — 히어로 아래를 topics.html 과 같은 2단 격자로
+   - topics-head 안의 h2(전체 글 모아보기)는 글꼴 장식(반짝이·밑줄)을 끕니다.
+   - 2단 격자 아래 계산기 안내와 접어 둔 지원금 목록 사이 여백만 맞춥니다.
+   ========================================================================== */
+.topics-head h2.topics-head__title {
+  margin: 0 0 .3em;
+  padding: 0;
+  font-size: 1.5rem;
+  letter-spacing: -.02em;
+}
+.topics-head h2.topics-head__title::before,
+.topics-head h2.topics-head__title::after { content: none; display: none; }
+.home-topics-after { margin: 30px 0 0; }
+.home-topics-after > h2 { margin-top: 0; }
