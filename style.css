@@ -3428,37 +3428,85 @@ caption.sr-only {
 }
 
 /* ==========================================================================
-   2026-12-22 상단 메뉴(9개) 삭제 — 헤더 오른쪽에 사이트 소개 한 줄
+   2026-12-22 상단 메뉴(9개) 삭제 — 헤더 오른쪽에 사이트 소개 슬로건 배지
    - 사용자 지시: "작은손 옆에 목록(임신전, 임신중 등)은 삭제하고 우리 사이트 소개글을 넣어줘"
-   - 데스크톱(≥700px): 왼쪽 브랜드 로고 옆 오른쪽에 한 줄, 세로 중앙 정렬
-   - 모바일(<700px): 브랜드 아래 작은 소개글 1~2줄 (왼쪽 정렬)
-   - 오른쪽 대분류 트리 사이드바(aside.cat-sidebar)·모바일 가로 칩은 그대로 둡니다.
+     이어서 "제일 위의 설명글 누가 봐도 많이 예쁘게 꾸며줘" + "아기들이 좋아하는 캐릭터도 곁들여줘"
+   - 크림→블러시→세이지로 흐르는 둥근 리본 배지 안에 아기 토끼(img/header-baby-mascot.svg)와
+     고운바탕(Gowun Batang) 명조 슬로건, 끝에 작은 반짝이 하나를 둡니다.
+   - 핵심 구절 '임신·출산·육아 기록장'은 짙은 테라코타(#9E6348) + 연한 복숭아빛 형광펜 밑줄로 강조.
+   - 데스크톱(≥760px): 왼쪽 브랜드 옆 오른쪽에 한 줄 배지 / 모바일(<760px): 브랜드 아래 둥근 배지로 줄바꿈.
+   - 아래 대분류 트리 사이드바(aside.cat-sidebar)·모바일 가로 칩은 그대로 둡니다.
    ========================================================================== */
 .site-header__tagline {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 7px;
+  max-width: 100%;
   margin: 0;
-  color: var(--muted);
-  font-size: .78rem;
-  font-weight: 500;
+  padding: 5px 12px 5px 7px;
+  border: 1px solid rgba(190, 155, 130, .26);
+  border-radius: 15px;
+  background: linear-gradient(90deg, #FFFAF4 0%, #F8EFE8 55%, #F0F5EF 100%);
+  box-shadow: 0 1px 2px rgba(184, 124, 102, .05), 0 6px 14px rgba(184, 124, 102, .07), inset 0 1px 0 rgba(255, 255, 255, .8);
+  color: #6E574B;
+  font-family: "Gowun Batang", "Nanum Myeongjo", "Noto Serif KR", "Apple SD Gothic Neo", "Batang", "바탕", serif;
+  font-size: .82rem;
+  font-weight: 400;
   line-height: 1.5;
-  letter-spacing: -.005em;
+  letter-spacing: -.01em;
   text-align: left;
-  text-wrap: balance;   /* 모바일 두 줄일 때 낱말이 고르게 나뉘도록 */
+  text-wrap: balance;
 }
-@media (min-width: 700px) {
+.site-header__mascot {
+  display: block;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 1px rgba(154, 118, 98, .16));
+}
+.site-header__slogan { min-width: 0; }
+.site-header__hl {
+  padding: 0 1px;
+  color: #9E6348;
+  font-weight: 700;
+  /* 글자 아래쪽 35%만 연한 복숭아빛 형광펜 밑줄 */
+  background-image: linear-gradient(180deg, transparent 64%, rgba(244, 190, 164, .5) 64%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.site-header__tagline::after {
+  content: "";
+  flex: 0 0 auto;
+  width: 11px;
+  height: 11px;
+  margin-left: 1px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.6c.9 5.5 4.9 9.5 10.4 10.4-5.5.9-9.5 4.9-10.4 10.4C11.1 16.9 7.1 12.9 1.6 12 7.1 11.1 11.1 7.1 12 1.6z' fill='%23D9A184'/%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: .85;
+}
+@media (min-width: 760px) {
   .site-header__tagline {
     flex: 0 1 auto;
     min-width: 0;
+    gap: 9px;
     margin: 0 0 0 auto;
+    padding: 5px 15px 5px 7px;
+    border-radius: 999px;
     font-size: .86rem;
-    line-height: 1.45;
-    text-align: right;
+    white-space: nowrap;
   }
-}
-@media (min-width: 760px) {
-  .site-header__tagline { white-space: nowrap; }
+  .site-header__mascot { width: 36px; height: 36px; }
 }
 @media (min-width: 1024px) {
-  .site-header__tagline { font-size: .9rem; }
+  .site-header__tagline {
+    gap: 10px;
+    padding: 5px 17px 5px 7px;
+    font-size: 1rem;
+  }
+  .site-header__mascot { width: 36px; height: 36px; }
 }
 @media print {
   .site-header__tagline { display: none; }
