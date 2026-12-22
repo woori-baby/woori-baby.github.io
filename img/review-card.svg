@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="rv-t rv-d">
+  <title id="rv-t">후기·질문 남기기 안내 그림</title>
+  <desc id="rv-d">따뜻한 살구빛 바탕에 말풍선 두 개와 연필, 작은 하트와 반짝이가 그려진 일러스트. 말풍선 안에는 후기와 질문을 적은 줄이 보인다.</desc>
+  <defs>
+    <linearGradient id="rv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0EA"/>
+      <stop offset="1" stop-color="#FFFDF9"/>
+    </linearGradient>
+    <radialGradient id="rv-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFD3C5"/>
+      <stop offset="1" stop-color="#FFD3C5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#rv-bg)"/>
+  <circle cx="1010" cy="130" r="270" fill="url(#rv-glow)"/>
+  <circle cx="150" cy="590" r="230" fill="url(#rv-glow)"/>
+  <path d="M0 590c120 0 120-30 240-30s120 30 240 30 120-30 240-30 120 30 240 30 120-30 240-30v115H0Z" fill="#FFFFFF" opacity=".45"/>
+
+  <!-- 뒤쪽 말풍선 (질문) -->
+  <g>
+    <path d="M760 420h110l52 58v-58h70c30 0 54-24 54-54V238c0-30-24-54-54-54H760c-30 0-54 24-54 54v128c0 30 24 54 54 54Z" fill="#FFFFFF" stroke="#FFD3C5" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="748" y="228" width="290" height="24" rx="12" fill="#FFE6DC"/>
+    <rect x="748" y="272" width="230" height="24" rx="12" fill="#FFF0EA"/>
+    <rect x="748" y="316" width="170" height="24" rx="12" fill="#FFF0EA"/>
+    <circle cx="1000" cy="352" r="26" fill="#FFF0EA"/>
+    <path d="M1000 338v22M990 348h20" stroke="#F0A58F" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- 앞쪽 말풍선 (후기) -->
+  <g>
+    <path d="M236 472h20v52l64-52h236c34 0 62-28 62-62V184c0-34-28-62-62-62H236c-34 0-62 28-62 62v226c0 34 28 62 62 62Z" fill="#FFFFFF" stroke="#FFD3C5" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="222" y="178" width="340" height="28" rx="14" fill="#FFE0D4"/>
+    <rect x="222" y="228" width="280" height="28" rx="14" fill="#FFF1EC"/>
+    <rect x="222" y="278" width="316" height="28" rx="14" fill="#FFF1EC"/>
+    <rect x="222" y="328" width="200" height="28" rx="14" fill="#FFF1EC"/>
+    <!-- 하트 -->
+    <path d="M520 396c-18-15-30-26-30-40a15 15 0 0 1 30-7 15 15 0 0 1 30 7c0 14-12 25-30 40Z" fill="#F7A48D"/>
+    <!-- 별 -->
+    <path d="M430 408l6 17 17 6-17 6-6 17-6-17-17-6 17-6Z" fill="#FFD3C5"/>
+  </g>
+
+  <!-- 연필 -->
+  <g transform="translate(880 470) rotate(38)">
+    <rect x="0" y="0" width="58" height="150" rx="10" fill="#FFD9A8"/>
+    <rect x="0" y="0" width="58" height="34" rx="10" fill="#F6A48C"/>
+    <path d="M0 150l29 52 29-52Z" fill="#FFF7EC"/>
+    <path d="M19 186l10 16 10-16Z" fill="#7E6E66"/>
+    <rect x="18" y="6" width="8" height="126" rx="4" fill="#FFFFFF" opacity=".45"/>
+  </g>
+
+  <!-- 반짝이·점 -->
+  <g fill="#FFC9B8">
+    <circle cx="700" cy="120" r="9"/>
+    <circle cx="1088" cy="500" r="11"/>
+    <circle cx="120" cy="140" r="10"/>
+    <circle cx="940" cy="560" r="8"/>
+    <circle cx="640" cy="580" r="7"/>
+  </g>
+  <g fill="none" stroke="#F0A58F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1080 300l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z" fill="#FFF4EF"/>
+    <path d="M120 390c-4-4-4-10 0-14 4 4 4 10 0 14Z" fill="#FFE6DC"/>
+  </g>
+</svg>
