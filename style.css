@@ -2772,3 +2772,116 @@ caption.sr-only {
 @media (max-width: 520px) {
   .remaining__list { padding-left: 1em; }
 }
+
+/* ==========================================================================
+   2026-12-22 홈 화면 스크롤 단축 — 자주 찾는 글 6편 + 전체 글·목록 접기
+   - 첫 화면에는 히어로 · 전체 목차 · 자주 찾는 글 6편 · 계산기만 보이고,
+     지원금 목록 표·카테고리별 세부 둘러보기·주제별 깊이 읽기 나머지 글은
+     <details class="home-more"> 안에 기본 접힘 상태로 둡니다. (지운 링크 없음)
+   - summary는 크림·테라코타·세이지(민트) 톤의 둥근 버튼.
+   ========================================================================== */
+.home-picks { margin: 0 0 6px; }
+.home-picks h2 { margin-top: 0; }
+.home-picks .section-lead { margin-bottom: 12px; }
+.home-picks .home-picks__grid { grid-template-columns: 1fr; margin-bottom: 0; }
+/* 자주 찾는 글은 사진 옆에 글이 붙는 가로 카드로 — 세로 길이를 크게 줄입니다 */
+.home-picks__grid .cat-card--photo { flex-direction: row; align-items: stretch; }
+.home-picks__grid .cat-card--photo .cat-card__thumb {
+  flex: 0 0 36%;
+  width: 36%;
+  aspect-ratio: auto;
+  min-height: 112px;
+}
+.home-picks__grid .cat-card--photo .cat-card__body { padding: 11px 13px 12px; }
+.home-picks__grid .cat-card--photo .cat-card__step { margin-bottom: 4px; font-size: .72rem; }
+.home-picks__grid .cat-card--photo .cat-card__title { margin-bottom: 3px; font-size: .98rem; line-height: 1.42; }
+.home-picks__grid .cat-card--photo .cat-card__desc { font-size: .82rem; line-height: 1.55; }
+@media (min-width: 760px) {
+  .home-picks .home-picks__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .home-picks__grid .cat-card--photo .cat-card__thumb { flex-basis: 30%; width: 30%; }
+  .home-picks__grid .cat-card--photo .cat-card__body { padding: 12px 16px 13px; }
+  .home-picks__grid .cat-card--photo .cat-card__step { font-size: .74rem; }
+  .home-picks__grid .cat-card--photo .cat-card__title { font-size: 1.02rem; }
+  .home-picks__grid .cat-card--photo .cat-card__desc { font-size: .85rem; }
+}
+
+/* ---------- 전체 글·목록 더 보기 (기본 접힘) ---------- */
+.home-more { margin: 18px 0 6px; }
+.home-more + h2 { margin-top: 1.6em; }
+.home-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 20px;
+  border: 1.5px solid var(--accent-line);
+  border-radius: var(--radius);
+  background: linear-gradient(140deg, #FFF7F3 0%, #FFEDE4 100%);
+  box-shadow: 0 1px 2px rgba(184, 124, 102, .05), 0 8px 20px rgba(184, 124, 102, .08);
+  color: var(--accent-dark);
+  cursor: pointer;
+  list-style: none;
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.home-more > summary::-webkit-details-marker { display: none; }
+.home-more > summary:hover,
+.home-more > summary:focus-visible {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-lift);
+  transform: translateY(-1px);
+}
+.home-more__icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1.5px solid #C4E8E0;
+  border-radius: 50%;
+  background: var(--mint-soft);
+  color: var(--mint-ink);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.home-more__icon::before { content: "+"; }
+.home-more[open] > summary .home-more__icon {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+.home-more[open] > summary .home-more__icon::before { content: "−"; }
+.home-more__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.home-more__title {
+  color: var(--accent-dark);
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.home-more__sub { color: var(--muted); font-size: .82rem; line-height: 1.5; }
+.home-more__chev {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
+  border-right: 2.5px solid var(--accent-dark);
+  border-bottom: 2.5px solid var(--accent-dark);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform .2s ease;
+}
+.home-more[open] > summary .home-more__chev { transform: rotate(-135deg) translate(-1px, -1px); }
+.home-more__body { padding: 8px 0 0; }
+.home-more__body > h2 { margin-top: 1.7em; }
+.home-more__body > h2:first-child { margin-top: 1.2em; }
+@media (max-width: 520px) {
+  .home-more > summary { gap: 11px; padding: 13px 14px; }
+  .home-more__icon { width: 36px; height: 36px; font-size: 1.3rem; }
+  .home-more__title { font-size: .99rem; }
+  .home-more__sub { font-size: .77rem; }
+}
