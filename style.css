@@ -180,6 +180,32 @@ main { display: block; padding: 26px 0 56px; }
   background: none;
 }
 
+/* 2026-12-22: 헤더 브랜드 2단 표기 — '작은 손' 아래 세이지 이탤릭 세리프 'Little Hands' */
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  line-height: 1.1;
+}
+.brand__ko {
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.01em;
+  color: inherit;
+}
+.brand__en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: .68rem;
+  line-height: 1.1;
+  letter-spacing: .03em;
+  color: #7A8F7C;
+  white-space: nowrap;
+}
+
 .site-nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -1779,8 +1805,12 @@ body.page-infertility h2::after { background: linear-gradient(90deg, #8C93CC, #F
      조금 줄여 한 줄에 들어가게 합니다. (좁은 화면 ≤520px 규칙은 그대로)
    ========================================================================== */
 @media (min-width: 521px) {
-  .site-nav ul { gap: 4px 12px; }
-  .site-nav a { padding: 5px 10px; }
+  .site-nav ul { gap: 4px 8px; }
+  .site-nav a { padding: 5px 8px; white-space: nowrap; }
+}
+@media (min-width: 1024px) {
+  /* 2026-12-22: 브랜드 2단 표기로 폭이 늘어도 10개 메뉴가 둘째 줄로 떨어지지 않게 한 줄 고정 */
+  .site-nav ul { flex-wrap: nowrap; }
 }
 
 /* ==========================================================================
