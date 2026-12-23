@@ -159,7 +159,7 @@ main { display: block; padding: 26px 0 56px; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   font-size: 1.06rem;
   font-weight: 700;
   color: var(--ink);
@@ -173,7 +173,7 @@ main { display: block; padding: 26px 0 56px; }
 .brand:hover { color: var(--accent-dark); }
 .brand__mark {
   display: block;
-  width: 36px; height: 36px;
+  width: 48px; height: 48px;
   object-fit: contain;
   flex-shrink: 0;
   border-radius: 0;
@@ -189,7 +189,7 @@ main { display: block; padding: 26px 0 56px; }
   line-height: 1.1;
 }
 .brand__ko {
-  font-size: 1.06rem;
+  font-size: 1.45rem;
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -.01em;
@@ -199,7 +199,7 @@ main { display: block; padding: 26px 0 56px; }
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
   font-weight: 400;
-  font-size: .68rem;
+  font-size: .78rem;
   line-height: 1.1;
   letter-spacing: .03em;
   color: #7A8F7C;
@@ -1159,9 +1159,9 @@ body {
   background: url("img/deco-bunting.svg") repeat-x 0 50% / 122px 15px;
   opacity: .95;
 }
-.brand { gap: 9px; }
+.brand { gap: 10px; }
 .brand__mark {
-  width: 36px; height: 36px;
+  width: 48px; height: 48px;
   border-radius: 0;
   background: none;
   box-shadow: none;
@@ -3554,4 +3554,14 @@ caption.sr-only {
 }
 @media print {
   .hero--photo.hero--banner { display: none; }
+}
+
+/* ==========================================================================
+   2026-12-23 헤더 브랜드 로고·글씨 확대 — 로고 36→48px, '작은 손' 1.06→1.45rem, 'Little Hands' .68→.78rem, 간격 8/9→10px
+   - 520px 이하 모바일에서는 로고 44px·'작은 손' 1.36rem·간격 9px 로 살짝 줄여 슬로건 배지·메뉴 칩과 균형을 맞춥니다.
+   ========================================================================== */
+@media (max-width: 520px) {
+  .brand { gap: 9px; }
+  .brand__mark { width: 44px; height: 44px; }
+  .brand__ko { font-size: 1.36rem; }
 }
